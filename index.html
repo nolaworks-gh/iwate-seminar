@@ -79,6 +79,8 @@ label.toggle{font-size:.86rem;display:inline-flex;gap:6px;align-items:center;cur
 .info{font-size:.85rem;color:var(--muted);overflow-wrap:anywhere}
 .links{display:flex;flex-wrap:wrap;gap:14px;font-size:.85rem}
 a{color:var(--ai)}
+.new{display:inline-block;background:var(--ai);color:var(--paper);font-size:.72rem;font-weight:700;line-height:1.5;border-radius:3px;padding:0 6px;margin-right:6px;vertical-align:.1em;letter-spacing:.04em}
+.ev .new{font-size:.66rem;padding:0 4px;margin-right:4px;vertical-align:0}
 .empty{background:var(--paper);border:1px dashed var(--line);border-radius:6px;padding:28px;text-align:center;color:var(--muted)}
 footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:grid;gap:6px;max-width:76ch}
 @media (max-width:560px){.item{grid-template-columns:1fr}.d b{display:inline;margin-right:6px}}
@@ -102,6 +104,7 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
     <div class="row" id="f-area"><span class="lab">地域</span></div>
     <div class="row">
       <label class="toggle"><input type="checkbox" id="openOnly"> 申込受付中のみ</label>
+      <label class="toggle"><input type="checkbox" id="newOnly"> 新着のみ<span id="newCount"></span></label>
       <label class="toggle"><input type="checkbox" id="showPast"> 終了したものも表示</label>
     </div>
   </div>
@@ -122,7 +125,7 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
   </section>
 
   <footer>
-    <div>掲載情報は各機関の公開告知をもとに毎週更新しています。日時・会場・申込方法は変わることがあります。<b>申込の前に必ず「告知ページ」で最新情報をご確認ください。</b></div>
+    <div>掲載情報は各機関の公開告知をもとに毎週更新しています。「新着」は、このサイトに掲載してから7日以内のものです。日時・会場・申込方法は変わることがあります。<b>申込の前に必ず「告知ページ」で最新情報をご確認ください。</b></div>
     <div>掲載の訂正・削除のご依頼、掲載してほしいセミナーの情報は、運営者までお知らせください。</div>
     <div>運営：Nolaworks（岩手県一関市）</div>
   </footer>
@@ -147,6 +150,9 @@ const keyOf=d=>`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;
 let EV=[], cats=new Set(), areas=new Set(), view="cal", calMonth=new Date(TODAY.getFullYear(),TODAY.getMonth(),1);
 
 function isPast(e){return dObj(e.date)<TODAY}
+// 新着：サイトに掲載した日（added）が今日から7日以内のもの
+const NEW_DAYS=7;
+function isNew(e){if(!e.added)return false;const diff=(TODAY-dObj(e.added))/864e5;return diff>=0&&diff<=NEW_DAYS}
 function dlState(e){
   if(!e.deadline) return {cls:"open",txt:"申込：定員まで／随時（告知ページで確認）",open:true};
   const d=dObj(e.deadline), diff=(d-TODAY)/864e5, md=(d.getMonth()+1)+"/"+d.getDate();
@@ -168,7 +174,7 @@ function chip(parent,label,color,onClick){
 }
 Object.entries(CATS).forEach(([k,v])=>chip(document.getElementById("f-cat"),v.label,v.c,()=>cats.has(k)?cats.delete(k):cats.add(k)));
 AREAS.forEach(a=>chip(document.getElementById("f-area"),a,null,()=>areas.has(a)?areas.delete(a):areas.add(a)));
-["q","openOnly","showPast"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+["q","openOnly","newOnly","showPast"].forEach(id=>document.getElementById(id).addEventListener("input",render));
 function setView(v){view=v;document.getElementById("v-list").setAttribute("aria-selected",v==="list");document.getElementById("v-cal").setAttribute("aria-selected",v==="cal");
   document.getElementById("listView").hidden=v!=="list";document.getElementById("calView").hidden=v!=="cal";render()}
 document.getElementById("v-list").onclick=()=>setView("list");
@@ -178,12 +184,13 @@ document.getElementById("next").onclick=()=>{calMonth.setMonth(calMonth.getMonth
 
 function filtered(forCal){
   const q=document.getElementById("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const openOnly=document.getElementById("openOnly").checked, showPast=document.getElementById("showPast").checked;
+  const openOnly=document.getElementById("openOnly").checked, newOnly=document.getElementById("newOnly").checked, showPast=document.getElementById("showPast").checked;
   return EV.filter(e=>{
     if(cats.size&&!cats.has(e.category))return false;
     if(areas.size&&!areas.has(e.area))return false;
     if(!forCal&&!showPast&&isPast(e))return false;
     if(openOnly&&(isPast(e)||!dlState(e).open))return false;
+    if(newOnly&&!isNew(e))return false;
     if(q.length){const hay=[e.title,e.organizer,e.venue,e.area,e.note,CATS[e.category]?.label].join(" ").toLowerCase();if(!q.every(w=>hay.includes(w)))return false}
     return true;
   });
@@ -195,6 +202,7 @@ function card(e){
   <div class="body"><div class="title"></div><div class="tags"><span class="tag cat" style="--cc:${cc}"></span><span class="tag ar"></span><span class="tag fee"></span></div>
   <div class="info"></div><div class="dl ${st.cls}">${st.txt}</div><div class="links"></div></div>`;
   a.querySelector(".title").textContent=e.title;
+  if(isNew(e)){const n=document.createElement("span");n.className="new";n.textContent="新着";a.querySelector(".title").prepend(n)}
   a.querySelector(".cat").textContent=(CATS[e.category]||{label:"その他"}).label;
   a.querySelector(".ar").textContent=e.area;a.querySelector(".fee").textContent=e.fee;
   a.querySelector(".info").textContent=`${e.organizer}｜${e.venue}${e.note?"｜"+e.note:""}`;
@@ -223,6 +231,7 @@ function render(){
       evs.filter(e=>e.date===keyOf(d)).forEach(e=>{
         const b=document.createElement("button");b.className="ev"+(isPast(e)?" past":"");b.style.setProperty("--cc",`var(${(CATS[e.category]||CATS.keiei).c})`);
         b.textContent=(e.start?e.start+" ":"")+e.title;b.title=e.title;
+        if(isNew(e)){const n=document.createElement("span");n.className="new";n.textContent="新着";b.prepend(n);b.title="新着："+e.title}
         b.onclick=()=>{document.getElementById("showPast").checked=true;setView("list");const t=document.getElementById("e-"+e.id);if(t){t.scrollIntoView({behavior:"smooth",block:"center"});t.classList.add("flash");setTimeout(()=>t.classList.remove("flash"),1600)}};
         c.appendChild(b);
       });
@@ -232,6 +241,7 @@ function render(){
 }
 fetch("data/events.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
   EV=j.events.slice().sort((a,b)=>(a.date+(a.start||"")).localeCompare(b.date+(b.start||"")));
+  const nNew=EV.filter(e=>isNew(e)&&!isPast(e)).length;document.getElementById("newCount").textContent=`（${nNew}件）`;
   const u=dObj(j.updated);document.getElementById("updated").textContent=`最終更新：${u.getFullYear()}年${u.getMonth()+1}月${u.getDate()}日　／　掲載 ${EV.length}件`;
   render();
 }).catch(()=>{document.getElementById("updated").textContent="データを読み込めませんでした。時間をおいて再読み込みしてください。"});
