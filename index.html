@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
 <style>
-/* Layout: 県旗のなんど色の帯（題字）→ 検索 → 絞り込み → 一覧／月表示。書体はBIZ UDPゴシックに統一し、色は締切だけ朱で示す */
+/* Layout: 県旗のなんど色の帯（題字）→ 検索 → 絞り込み → 月表示（初期表示）／一覧。書体はBIZ UDPゴシックに統一し、色は締切だけ朱で示す */
 :root{
   --nando:#4a6a67; --nando-deep:#4a6a67; --nando-soft:#e4ecea; --on-nando:#ffffff;
   --bg:#f3f6f5; --paper:#ffffff; --ink:#1f2b2a; --muted:#566664; --line:#d2dcda;
@@ -109,13 +109,13 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
   <section style="display:grid;gap:12px">
     <div class="views">
       <div class="tabs" role="tablist">
-        <button class="tab" role="tab" id="v-list" aria-selected="true">一覧</button>
-        <button class="tab" role="tab" id="v-cal" aria-selected="false">月表示</button>
+        <button class="tab" role="tab" id="v-cal" aria-selected="true">月表示</button>
+        <button class="tab" role="tab" id="v-list" aria-selected="false">一覧</button>
       </div>
       <div class="count" id="count"></div>
     </div>
-    <div id="listView" class="list"></div>
-    <div id="calView" hidden>
+    <div id="listView" class="list" hidden></div>
+    <div id="calView">
       <div class="monthnav"><button id="prev" aria-label="前の月">‹</button><b id="mlabel"></b><button id="next" aria-label="次の月">›</button></div>
       <div class="cal-scroll"><div class="cal" id="cal"></div></div>
     </div>
@@ -144,7 +144,7 @@ const _n=new Date(); const TODAY=new Date(_n.getFullYear(),_n.getMonth(),_n.getD
 const p=n=>String(n).padStart(2,"0");
 const dObj=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
 const keyOf=d=>`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;
-let EV=[], cats=new Set(), areas=new Set(), view="list", calMonth=new Date(TODAY.getFullYear(),TODAY.getMonth(),1);
+let EV=[], cats=new Set(), areas=new Set(), view="cal", calMonth=new Date(TODAY.getFullYear(),TODAY.getMonth(),1);
 
 function isPast(e){return dObj(e.date)<TODAY}
 function dlState(e){
