@@ -674,6 +674,22 @@
       "added": "2026-11-16"
     },
     {
+      "id": "2026-12-03-morioka-shokuba",
+      "date": "2026-12-03",
+      "start": "13:30",
+      "end": "16:00",
+      "title": "働き続けたい職場づくり共創プログラム　取り組み報告会",
+      "organizer": "盛岡市",
+      "venue": "岩手教育会館 多目的ホール（盛岡市）",
+      "area": "盛岡",
+      "fee": "無料",
+      "deadline": null,
+      "category": "jinji",
+      "url": "https://www.city.morioka.iwate.jp/shigoto/koyo_rodo/jinzai/1056612.html",
+      "note": "若者・女性が働き続けられる職場づくりに取り組んだ市内企業約10社が事例を発表する。人事・総務担当者や若手社員の観覧向け。終了後に交流の時間あり。要申込。",
+      "added": "2026-11-30"
+    },
+    {
       "id": "2026-12-04-kitakami-isc-reel",
       "date": "2026-12-04",
       "start": null,
@@ -816,6 +832,22 @@
       "url": "https://direct.jfc.go.jp/w112_SeminarApply?id=a83b1f3b-662c-4f94-b7c4-5c709b015fee",
       "note": "東北6県の地域おこし協力隊経験者が、移住して創業した体験を語るパネル討論と交流会。申込は12/8 0時まで、定員30人。",
       "added": "2026-11-24"
+    },
+    {
+      "id": "2026-12-09-morioka-it-matching",
+      "date": "2026-12-09",
+      "start": "13:30",
+      "end": "16:50",
+      "title": "デジタル化・DXの第一歩　中小企業×IT人材マッチングイベント",
+      "organizer": "盛岡広域産業成長推進協議会",
+      "venue": "盛岡市産学官連携研究センター「コラボMIU」（盛岡市）",
+      "area": "盛岡",
+      "fee": "無料",
+      "deadline": "2026-12-03",
+      "category": "dx",
+      "url": "https://www.ginga.or.jp/2026/11/17/17325/",
+      "note": "盛岡広域の中小企業向け。DXの基礎の話を聞いたあと、IT人材と一緒に自社の困りごとを整理するグループワークを行う。定員30名。",
+      "added": "2026-11-30"
     },
     {
       "id": "2026-12-10-ipu-jidoka",
@@ -1072,6 +1104,22 @@
       "url": "https://direct.jfc.go.jp/w112_SeminarApply?id=b43fdfec-33cc-4824-bd9e-2a1c502558df",
       "note": "全3回の最終回。資金計画・収支計画の立て方と、創業後によくある課題への対処を扱う。定員150人。",
       "added": "2026-11-24"
+    },
+    {
+      "id": "2027-01-13-jfc-tovlab",
+      "date": "2027-01-13",
+      "start": "17:00",
+      "end": "19:00",
+      "title": "身近な困りごとから考える課題解決入門 in TOVLAB",
+      "organizer": "日本政策金融公庫 盛岡支店",
+      "venue": "イーハトーヴ協創ラボ TOVLAB（岩手大学中央食堂2階、盛岡市）",
+      "area": "盛岡",
+      "fee": "無料",
+      "deadline": null,
+      "category": "sogyo",
+      "url": "https://direct.jfc.go.jp/w112_SeminarApply?id=da434039-cd70-44e7-b01a-e9c8f8a607a2",
+      "note": "地域や大学の困りごとをビジネスの種にする考え方をワークショップで学ぶ、起業に関心のある人向けの講座。社会人歓迎。受付は12/1開始、定員20名。",
+      "added": "2026-11-30"
     },
     {
       "id": "2027-01-19-poly-ai",
