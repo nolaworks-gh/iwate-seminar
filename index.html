@@ -105,7 +105,6 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
     <div class="row">
       <label class="toggle"><input type="checkbox" id="openOnly"> 申込受付中のみ</label>
       <label class="toggle"><input type="checkbox" id="newOnly"> 新着のみ<span id="newCount"></span></label>
-      <label class="toggle"><input type="checkbox" id="showPast"> 終了したものも表示</label>
     </div>
   </div>
 
@@ -174,7 +173,7 @@ function chip(parent,label,color,onClick){
 }
 Object.entries(CATS).forEach(([k,v])=>chip(document.getElementById("f-cat"),v.label,v.c,()=>cats.has(k)?cats.delete(k):cats.add(k)));
 AREAS.forEach(a=>chip(document.getElementById("f-area"),a,null,()=>areas.has(a)?areas.delete(a):areas.add(a)));
-["q","openOnly","newOnly","showPast"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+["q","openOnly","newOnly"].forEach(id=>document.getElementById(id).addEventListener("input",render));
 function setView(v){view=v;document.getElementById("v-list").setAttribute("aria-selected",v==="list");document.getElementById("v-cal").setAttribute("aria-selected",v==="cal");
   document.getElementById("listView").hidden=v!=="list";document.getElementById("calView").hidden=v!=="cal";render()}
 document.getElementById("v-list").onclick=()=>setView("list");
@@ -184,11 +183,11 @@ document.getElementById("next").onclick=()=>{calMonth.setMonth(calMonth.getMonth
 
 function filtered(forCal){
   const q=document.getElementById("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const openOnly=document.getElementById("openOnly").checked, newOnly=document.getElementById("newOnly").checked, showPast=document.getElementById("showPast").checked;
+  const openOnly=document.getElementById("openOnly").checked, newOnly=document.getElementById("newOnly").checked;
   return EV.filter(e=>{
     if(cats.size&&!cats.has(e.category))return false;
     if(areas.size&&!areas.has(e.area))return false;
-    if(!forCal&&!showPast&&isPast(e))return false;
+    if(!forCal&&isPast(e))return false; // 終了したものは一覧に出さない（月表示には薄く残す）
     if(openOnly&&(isPast(e)||!dlState(e).open))return false;
     if(newOnly&&!isNew(e))return false;
     if(q.length){const hay=[e.title,e.organizer,e.venue,e.area,e.note,CATS[e.category]?.label].join(" ").toLowerCase();if(!q.every(w=>hay.includes(w)))return false}
@@ -230,9 +229,9 @@ function render(){
       c.innerHTML=`<span class="n">${d.getDate()}</span>`;
       evs.filter(e=>e.date===keyOf(d)).forEach(e=>{
         const b=document.createElement("button");b.className="ev"+(isPast(e)?" past":"");b.style.setProperty("--cc",`var(${(CATS[e.category]||CATS.keiei).c})`);
-        b.textContent=(e.start?e.start+" ":"")+e.title;b.title=e.title;
-        if(isNew(e)){const n=document.createElement("span");n.className="new";n.textContent="新着";b.prepend(n);b.title="新着："+e.title}
-        b.onclick=()=>{document.getElementById("showPast").checked=true;setView("list");const t=document.getElementById("e-"+e.id);if(t){t.scrollIntoView({behavior:"smooth",block:"center"});t.classList.add("flash");setTimeout(()=>t.classList.remove("flash"),1600)}};
+        b.textContent=(e.start?e.start+" ":"")+e.title;b.title=isPast(e)?"終了："+e.title+"（告知ページを開きます）":e.title;
+        if(isNew(e)){const n=document.createElement("span");n.className="new";n.textContent="新着";b.prepend(n);b.title="新着："+b.title}
+        b.onclick=()=>{if(isPast(e)){window.open(e.url,"_blank","noopener");return}setView("list");const t=document.getElementById("e-"+e.id);if(t){t.scrollIntoView({behavior:"smooth",block:"center"});t.classList.add("flash");setTimeout(()=>t.classList.remove("flash"),1600)}};
         c.appendChild(b);
       });
       C.appendChild(c);
