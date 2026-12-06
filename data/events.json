@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "events": [
     {
       "date": "2026-11-11",
@@ -1248,6 +1248,38 @@
       "url": "https://www3.jeed.go.jp/iwate/poly/biz/or3a630000007215-att/a1781231386848.pdf",
       "note": "2/18・19の2日間。Power Automate Desktopで定型業務を自動化する演習。11月の回と同じ内容。事業主の指示による在職者の申込みに限る。",
       "added": "2026-11-16"
+    },
+    {
+      "id": "2027-01-27-cci-tonan-shinshun",
+      "date": "2027-01-27",
+      "start": "15:00",
+      "end": "16:30",
+      "title": "都南地域運営協議会 新春講演会「地域のプロスポーツクラブが、地元企業の未来を変える」",
+      "organizer": "盛岡商工会議所（都南地域運営協議会）",
+      "venue": "ホテルメトロポリタン盛岡 NEW WING 3階",
+      "area": "盛岡",
+      "fee": "講演会無料（懇親会は有料）",
+      "deadline": "2027-01-19",
+      "category": "keiei",
+      "url": "https://www.ccimorioka.or.jp/news/detail?id=397",
+      "note": "いわてグルージャ盛岡の運営会社社長が、地元企業との連携を通じてプロスポーツクラブが地域や企業にもたらす価値を語る。講演後に懇親会あり。",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "2027-02-10-cci-backoffice-ai",
+      "date": "2027-02-10",
+      "start": "14:00",
+      "end": "16:00",
+      "title": "仕事がスピードupする 総務/経理/人事のAI活用",
+      "organizer": "盛岡商工会議所",
+      "venue": "盛岡商工会議所 3階会議室（オンライン併用）",
+      "area": "盛岡",
+      "fee": "無料",
+      "deadline": null,
+      "category": "dx",
+      "url": "https://www.ccimorioka.or.jp/news/detail?id=398",
+      "note": "総務・経理・人事の事務作業を生成AIや低コストのツールで効率化する方法を学ぶ。盛岡市内の小規模事業者向けで、定員になり次第締切。",
+      "added": "2026-12-07"
     }
   ]
 }
