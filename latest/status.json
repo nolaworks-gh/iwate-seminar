@@ -1,0 +1,306 @@
+{
+  "fetched_at": "2026-12-14T17:36+09:00",
+  "targets": [
+    {
+      "slug": "jnet21",
+      "name": "J-Net21 支援情報ヘッドライン（セミナーRSS・岩手県分）",
+      "url": "https://j-net21.smrj.go.jp/snavi/event/event.xml",
+      "ok": true,
+      "pages": 5,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "iwateai",
+      "name": "いわてAI イベント一覧",
+      "url": "https://iwateai.com/events/",
+      "ok": true,
+      "pages": 5,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "ccimorioka-news",
+      "name": "盛岡商工会議所",
+      "url": "https://www.ccimorioka.or.jp/news/",
+      "ok": true,
+      "pages": 16,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "ccimorioka-info",
+      "name": "盛岡商工会議所（関係機関からのお知らせ）",
+      "url": "https://www.ccimorioka.or.jp/information/",
+      "ok": true,
+      "pages": 26,
+      "errors": [],
+      "followed_errors": 2
+    },
+    {
+      "slug": "ichinoseki-cci",
+      "name": "一関商工会議所",
+      "url": "https://ichinoseki-cci.com/",
+      "ok": false,
+      "pages": 0,
+      "errors": [
+        "https://ichinoseki-cci.com/：robots.txt を読めない（SSLError）"
+      ],
+      "followed_errors": 0
+    },
+    {
+      "slug": "kitakamicci",
+      "name": "北上商工会議所",
+      "url": "https://www.kitakamicci.jp/",
+      "ok": true,
+      "pages": 16,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "hanamaki-cci",
+      "name": "花巻商工会議所",
+      "url": "https://hanamaki-cci.or.jp/seminar/",
+      "ok": true,
+      "pages": 12,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "oshucci",
+      "name": "奥州商工会議所",
+      "url": "https://oshucci.com/",
+      "ok": true,
+      "pages": 13,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "kamaishi-cci",
+      "name": "釜石商工会議所",
+      "url": "http://kamaishi-cci.or.jp/",
+      "ok": true,
+      "pages": 8,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "pref-kouza",
+      "name": "岩手県（イベント・講座）",
+      "url": "https://www.pref.iwate.jp/event/kouza/",
+      "ok": true,
+      "pages": 20,
+      "errors": [],
+      "followed_errors": 1
+    },
+    {
+      "slug": "pref-sangyou",
+      "name": "岩手県（産業・雇用）",
+      "url": "https://www.pref.iwate.jp/sangyoukoyou/index.html",
+      "ok": true,
+      "pages": 5,
+      "errors": [],
+      "followed_errors": 1
+    },
+    {
+      "slug": "startup-iwate",
+      "name": "スタートアップいわて（イベント・セミナー一覧）",
+      "url": "https://www.startup-iwate.pref.iwate.jp/support_list/?f=&support-area=&support-town=&support-cat%5B%5D=cat-03",
+      "ok": true,
+      "pages": 12,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "joho-iwate",
+      "name": "いわて産業振興センター（岩手県よろず支援拠点）",
+      "url": "https://www.joho-iwate.or.jp/",
+      "ok": true,
+      "pages": 14,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "moriokaisc",
+      "name": "盛岡市産業支援センター",
+      "url": "https://www.moriokaisc.jp/category/news/",
+      "ok": true,
+      "pages": 13,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "ginga",
+      "name": "岩手県中小企業団体中央会",
+      "url": "https://www.ginga.or.jp/category/event/",
+      "ok": true,
+      "pages": 16,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "kiri",
+      "name": "岩手県工業技術センター",
+      "url": "https://www2.pref.iwate.jp/~kiri/",
+      "ok": true,
+      "pages": 12,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "iwate-hikitsugi",
+      "name": "岩手県事業承継・引継ぎ支援センター",
+      "url": "https://iwate-hikitsugi.go.jp/",
+      "ok": true,
+      "pages": 3,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "iwate-kasseikyo",
+      "name": "岩手県中小企業活性化協議会",
+      "url": "https://iwate-kasseikyo.go.jp/",
+      "ok": true,
+      "pages": 1,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "jetro-iwate",
+      "name": "ジェトロ岩手",
+      "url": "https://www.jetro.go.jp/jetro/japan/iwate/",
+      "ok": true,
+      "pages": 1,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "hatarakikata",
+      "name": "岩手働き方改革推進支援センター",
+      "url": "https://hatarakikatakaikaku.mhlw.go.jp/consultation/iwate",
+      "ok": true,
+      "pages": 8,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "tohoku-meti",
+      "name": "東北経済産業局",
+      "url": "https://www.tohoku.meti.go.jp/index.html",
+      "ok": false,
+      "pages": 0,
+      "errors": [
+        "https://www.tohoku.meti.go.jp/index.html：robots.txt で拒否"
+      ],
+      "followed_errors": 0
+    },
+    {
+      "slug": "iwatebank",
+      "name": "岩手銀行",
+      "url": "https://www.iwatebank.co.jp/",
+      "ok": true,
+      "pages": 5,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "tohoku-bank",
+      "name": "東北銀行",
+      "url": "https://www.tohoku-bank.co.jp/",
+      "ok": true,
+      "pages": 1,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "kitagin",
+      "name": "北日本銀行",
+      "url": "https://www.kitagin.co.jp/",
+      "ok": true,
+      "pages": 7,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "morishin",
+      "name": "盛岡信用金庫",
+      "url": "https://www.shinkin.co.jp/morishin/index.shtml",
+      "ok": true,
+      "pages": 3,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "miyako-shinkin",
+      "name": "宮古信用金庫",
+      "url": "https://www.shinkin.co.jp/i-miyako/",
+      "ok": true,
+      "pages": 1,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "kitakami-shinkin",
+      "name": "北上信用金庫",
+      "url": "https://www.shinkin.co.jp/kitakami/",
+      "ok": true,
+      "pages": 2,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "hanamaki-shinkin",
+      "name": "花巻信用金庫",
+      "url": "https://www.shinkin.co.jp/hanamaki/",
+      "ok": true,
+      "pages": 1,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "jfc",
+      "name": "日本政策金融公庫（セミナー一覧）",
+      "url": "https://direct.jfc.go.jp/w110_SeminarList",
+      "ok": true,
+      "pages": 1,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "doyu",
+      "name": "岩手県中小企業家同友会",
+      "url": "https://iwate.doyu.jp/",
+      "ok": true,
+      "pages": 14,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "iwaken",
+      "name": "岩手県建設業協会 経営支援センター",
+      "url": "https://www.iwaken.or.jp/keieishien/",
+      "ok": true,
+      "pages": 5,
+      "errors": [],
+      "followed_errors": 2
+    },
+    {
+      "slug": "iwate-u-ccrd",
+      "name": "岩手大学 研究支援・産学連携センター／INS",
+      "url": "https://www.ccrd.iwate-u.ac.jp/",
+      "ok": true,
+      "pages": 8,
+      "errors": [],
+      "followed_errors": 0
+    },
+    {
+      "slug": "iwate-pu",
+      "name": "岩手県立大学 地域連携",
+      "url": "https://www.iwate-pu.ac.jp/news/pl-event",
+      "ok": true,
+      "pages": 16,
+      "errors": [],
+      "followed_errors": 0
+    }
+  ]
+}
