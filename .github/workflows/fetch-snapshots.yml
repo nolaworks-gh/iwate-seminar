@@ -1,0 +1,79 @@
+name: 情報源スナップショット取得
+
+# 毎週月曜 6:00（日本時間）に情報源のページを取得し、snapshots ブランチの latest/ に保存する。
+# 7:43 の週次収集（Claude の定期タスク）は、このスナップショットを読んで収集する。
+on:
+  schedule:
+    - cron: "7 21 * * 0" # 日曜 21:07 UTC = 月曜 6:07 JST
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "取得する情報源の slug（カンマ区切り。空欄なら全部）"
+        required: false
+        default: ""
+  pull_request:
+    paths:
+      - scripts/fetch_snapshots.py
+      - data/fetch_targets.json
+      - .github/workflows/fetch-snapshots.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-snapshots
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 依存ライブラリ
+        run: pip install requests==2.32.3 beautifulsoup4==4.12.3 pypdf==5.1.0
+
+      - name: 取得
+        run: python scripts/fetch_snapshots.py --out out ${{ github.event.inputs.only && format('--only {0}', github.event.inputs.only) || '' }}
+
+      - name: 取得内容の抜粋をログに出す（プルリクエストでの試験実行）
+        if: github.event_name == 'pull_request'
+        run: |
+          for f in out/*.md; do
+            [ "$(basename $f)" = index.md ] && continue
+            echo "===== $(basename $f) ($(wc -c < $f) bytes)"
+            awk '/^```text/{f=1;next} /^```/{if(f){exit}} f' "$f" | head -c 700
+            echo
+          done
+
+      - name: 結果を保存（プルリクエストでの試験実行）
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: snapshots
+          path: out/
+          retention-days: 7
+
+      - name: snapshots ブランチへ保存
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin snapshots >/dev/null; then
+            git fetch origin snapshots
+            git worktree add snap origin/snapshots
+            cd snap && git checkout -B snapshots
+          else
+            git worktree add --detach snap
+            cd snap && git checkout --orphan snapshots && git rm -rfq .
+            printf '# snapshots\n\nGitHub Actions が毎週取得した情報源のテキストです。最新は latest/。main にはマージしません。\n' > README.md
+          fi
+          rm -rf latest && mkdir latest && cp -r ../out/. latest/
+          git add -A
+          git commit -qm "スナップショット $(TZ=Asia/Tokyo date +%F)" || echo "変更なし"
+          git push origin snapshots

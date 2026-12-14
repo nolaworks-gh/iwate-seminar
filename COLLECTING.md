@@ -15,6 +15,10 @@
 
 1. リポジトリの最新の `main` を取得し、`collect/YYYY-MM-DD`（日本時間の実行日）ブランチを作る。
 2. `data/sources.json` の各情報源を巡回する。
+   - **まずスナップショットを読む。** GitHub Actions（`.github/workflows/fetch-snapshots.yml`）が毎週月曜 6:07（日本時間）に `data/fetch_targets.json` の33か所を取得し、`snapshots` ブランチの `latest/` にテキストで保存している（`git fetch origin snapshots` → `git show origin/snapshots:latest/index.md`、各情報源は `latest/<slug>.md`）。
+     - `index.md` の取得日時が実行日（日本時間）の当日か前日なら、そのスナップショットを一次情報として使う。各ファイルには一覧ページの本文、たどった個別ページ（PDFは文字を取り出したもの）、ページ内のリンクが入っている。`url` には、スナップショットに記録された告知ページのURLを書く。
+     - スナップショットで「開けなかった」情報源、本文に日時がない告知（チラシ画像のみなど）、スナップショットにない個別ページだけを、下の WebFetch / WebSearch で補う。
+     - スナップショットが古い・ない場合は、従来どおり下の手順で巡回する。PR本文の「開けなかった情報源」には、スナップショットの取得結果も書く。
    - `url` があるものは WebFetch で開き、セミナー告知を探す。
    - `url` が `null` のものは WebSearch で公式サイトを探す。公式サイトが確かなら `sources.json` の `url` を埋める。
    - 集約サイト（J-Net21、いわてAI など）は二次情報。載っていたセミナーは主催者の告知ページを開いて日時・締切を確かめ、`url` には主催者のページを書く。主催者のページを開けなかったものは載せず、PR本文の「迷ったもの」に候補として書く。

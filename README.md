@@ -8,6 +8,7 @@
 - `data/events.json`：掲載しているセミナーのデータ。
 - `data/sources.json`：毎週巡回する情報源の一覧。
 - `COLLECTING.md`：毎週の収集手順と掲載ルール。
+- `data/fetch_targets.json` と `scripts/fetch_snapshots.py`：情報源のページを GitHub Actions で毎週取得する設定とスクリプト。結果は `snapshots` ブランチの `latest/` に保存されます（GitHub の Actions タブの「情報源スナップショット取得」から手動でも実行できます）。
 
 ## 毎週の更新
 
