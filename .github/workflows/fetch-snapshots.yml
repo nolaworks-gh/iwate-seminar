@@ -41,6 +41,16 @@ jobs:
       - name: 取得
         run: python scripts/fetch_snapshots.py --out out ${{ github.event.inputs.only && format('--only {0}', github.event.inputs.only) || '' }}
 
+      - name: 取得内容の抜粋をログに出す（プルリクエストでの試験実行）
+        if: github.event_name == 'pull_request'
+        run: |
+          for f in out/*.md; do
+            [ "$(basename $f)" = index.md ] && continue
+            echo "===== $(basename $f) ($(wc -c < $f) bytes)"
+            awk '/^```text/{f=1;next} /^```/{if(f){exit}} f' "$f" | head -c 700
+            echo
+          done
+
       - name: 結果を保存（プルリクエストでの試験実行）
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v4
