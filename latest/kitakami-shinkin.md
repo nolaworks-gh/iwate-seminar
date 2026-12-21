@@ -1,6 +1,6 @@
 # 北上信用金庫
 
-取得日時：2026-12-14 17:36 JST
+取得日時：2026-12-21 09:18 JST
 一覧URL：https://www.shinkin.co.jp/kitakami/
 
 ## 一覧ページ
@@ -24,10 +24,10 @@ URL: https://www.shinkin.co.jp/kitakami/
 電子記録債権サービス
 ログイン
 重要なお知らせ
+ATM等のサービス臨時休止のお知らせ
 【重要】非通知設定によるお電話へのご対応について
 偽アプリによるバンキングアプリの乗っ取り・不正送金が発生しています
 【注意喚起】信用金庫で検索した結果に悪質なウェブサイトが表示される事象について
-ATM等のサービス臨時休止のお知らせ
 フィッシング（ボイス）詐欺・サポート詐欺に関する注意喚起について
 Instagramの偽アカウントにご注意ください！
 店舗・ATM
@@ -163,10 +163,10 @@ Bank Pay取引規定
 - [当金庫についてTOP](https://www.shinkin.co.jp/kitakami/about/)
 - [採用情報](https://www.shinkin.co.jp/kitakami/recruit/)
 - [（文字なし）](https://www.densai.net/densai-light/)
+- [ATM等のサービス臨時休止のお知らせ](https://www.shinkin.co.jp/kitakami/assets/pdf/top/202612_ATMkyushi.pdf)
 - [【重要】非通知設定によるお電話へのご対応について](https://www.shinkin.co.jp/kitakami/_news/contents/132.html)
 - [偽アプリによるバンキングアプリの乗っ取り・不正送金が発生しています](https://www.shinkin.co.jp/kitakami/_news/contents/131/tyuikanki_niseapp.pdf)
 - [【注意喚起】信用金庫で検索した結果に悪質なウェブサイトが表示される事象について](https://www.shinkin.co.jp/kitakami/_news/contents/130.html)
-- [ATM等のサービス臨時休止のお知らせ](https://www.shinkin.co.jp/kitakami/assets/pdf/top/ATMkyushi.pdf)
 - [フィッシング（ボイス）詐欺・サポート詐欺に関する注意喚起について](https://www.shinkin.co.jp/kitakami/_news/contents/102.html)
 - [Instagramの偽アカウントにご注意ください！](https://www.shinkin.co.jp/kitakami/_news/contents/89.html)
 - [預金金利のご案内](https://www.shinkin.co.jp/kitakami/kinri/index.shtml)

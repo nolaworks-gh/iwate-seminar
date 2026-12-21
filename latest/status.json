@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-14T17:36+09:00",
+  "fetched_at": "2026-12-21T09:18+09:00",
   "targets": [
     {
       "slug": "jnet21",
       "name": "J-Net21 支援情報ヘッドライン（セミナーRSS・岩手県分）",
       "url": "https://j-net21.smrj.go.jp/snavi/event/event.xml",
       "ok": true,
-      "pages": 5,
+      "pages": 1,
       "errors": [],
       "followed_errors": 0
     },
@@ -23,38 +23,42 @@
       "slug": "ccimorioka-news",
       "name": "盛岡商工会議所",
       "url": "https://www.ccimorioka.or.jp/news/",
-      "ok": true,
-      "pages": 16,
-      "errors": [],
+      "ok": false,
+      "pages": 0,
+      "errors": [
+        "https://www.ccimorioka.or.jp/news/：robots.txt を読めない（ConnectTimeout）"
+      ],
       "followed_errors": 0
     },
     {
       "slug": "ccimorioka-info",
       "name": "盛岡商工会議所（関係機関からのお知らせ）",
       "url": "https://www.ccimorioka.or.jp/information/",
-      "ok": true,
-      "pages": 26,
-      "errors": [],
-      "followed_errors": 2
+      "ok": false,
+      "pages": 0,
+      "errors": [
+        "https://www.ccimorioka.or.jp/information/：robots.txt を読めない（ConnectTimeout）"
+      ],
+      "followed_errors": 0
     },
     {
       "slug": "ichinoseki-cci",
       "name": "一関商工会議所",
       "url": "https://ichinoseki-cci.com/",
-      "ok": false,
-      "pages": 0,
-      "errors": [
-        "https://ichinoseki-cci.com/：robots.txt を読めない（SSLError）"
-      ],
+      "ok": true,
+      "pages": 2,
+      "errors": [],
       "followed_errors": 0
     },
     {
       "slug": "kitakamicci",
       "name": "北上商工会議所",
       "url": "https://www.kitakamicci.jp/",
-      "ok": true,
-      "pages": 16,
-      "errors": [],
+      "ok": false,
+      "pages": 0,
+      "errors": [
+        "https://www.kitakamicci.jp/：robots.txt を読めない（ConnectTimeout）"
+      ],
       "followed_errors": 0
     },
     {
@@ -70,9 +74,11 @@
       "slug": "oshucci",
       "name": "奥州商工会議所",
       "url": "https://oshucci.com/",
-      "ok": true,
-      "pages": 13,
-      "errors": [],
+      "ok": false,
+      "pages": 0,
+      "errors": [
+        "https://oshucci.com/：robots.txt を読めない（ConnectTimeout）"
+      ],
       "followed_errors": 0
     },
     {
@@ -89,7 +95,7 @@
       "name": "岩手県（イベント・講座）",
       "url": "https://www.pref.iwate.jp/event/kouza/",
       "ok": true,
-      "pages": 20,
+      "pages": 19,
       "errors": [],
       "followed_errors": 1
     },
@@ -116,7 +122,7 @@
       "name": "いわて産業振興センター（岩手県よろず支援拠点）",
       "url": "https://www.joho-iwate.or.jp/",
       "ok": true,
-      "pages": 14,
+      "pages": 15,
       "errors": [],
       "followed_errors": 0
     },
@@ -270,9 +276,12 @@
       "slug": "doyu",
       "name": "岩手県中小企業家同友会",
       "url": "https://iwate.doyu.jp/",
-      "ok": true,
-      "pages": 14,
-      "errors": [],
+      "ok": false,
+      "pages": 0,
+      "errors": [
+        "https://iwate.doyu.jp/：robots.txt を読めない（ConnectTimeout）",
+        "https://iwate.doyu.jp/schedule/：robots.txt を読めない（ConnectTimeout）"
+      ],
       "followed_errors": 0
     },
     {
@@ -297,9 +306,11 @@
       "slug": "iwate-pu",
       "name": "岩手県立大学 地域連携",
       "url": "https://www.iwate-pu.ac.jp/news/pl-event",
-      "ok": true,
-      "pages": 16,
-      "errors": [],
+      "ok": false,
+      "pages": 0,
+      "errors": [
+        "https://www.iwate-pu.ac.jp/news/pl-event：robots.txt で拒否"
+      ],
       "followed_errors": 0
     }
   ]

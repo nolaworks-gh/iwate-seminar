@@ -1,6 +1,6 @@
 # 東北銀行
 
-取得日時：2026-12-14 17:36 JST
+取得日時：2026-12-21 09:18 JST
 一覧URL：https://www.tohoku-bank.co.jp/
 
 ## 一覧ページ
@@ -148,8 +148,8 @@ IRニュース一覧
 - [預金金利](https://www.tohoku-bank.co.jp/kinri/en-kinri.html)
 - [ローン金利情報](https://www.tohoku-bank.co.jp/kinri/loankinri.html)
 - [手数料](https://www.tohoku-bank.co.jp/commision/index.html)
-- [基準価額等](https://www.wam.abic.co.jp/contents/C130124/portal/h76pjkftlh81.html)
-- [市況情報・株価指数](https://www.wam.abic.co.jp/contents/C130124/portal/erueuyhgimj2.html)
+- [基準価額等](https://www.wam.abic.co.jp/contents/C130124/portal/bwci74cll11g.html)
+- [市況情報・株価指数](https://www.wam.abic.co.jp/contents/C130124/portal/g6aj8kdvylfa.html)
 - [かりる（ローン）](https://www.tohoku-bank.co.jp/personal/loan/)
 - [住宅ローン](https://www.tohoku-bank.co.jp/personal/loan/home/)
 - [リフォームローン](https://www.tohoku-bank.co.jp/personal/loan/reform/)
@@ -173,6 +173,7 @@ IRニュース一覧
 - [投資信託をお持ちの方へ](https://www.tohoku-bank.co.jp/personal/save/investmenttrust/index2.html)
 - [国債](https://www.tohoku-bank.co.jp/personal/save/kokusai/)
 - [知ってトクする お金の話](https://www.tohoku-bank.co.jp/personal/save/money/)
+- [ファンド情報](https://www.wam.abic.co.jp/contents/C130124/portal/h76pjkftlh81.html)
 - [ファンド検索](https://www.wam.abic.co.jp/contents/C130124/portal/nx3a5amq8aci.html)
 - [ランキング情報](https://www.wam.abic.co.jp/contents/C130124/portal/37m9by1d3gyh.html)
 - [マーケット情報](https://t2.jiji.com/linkbox?userID=nttdata-abic&pageID=LB0102_MARKET_COMPOSITE_U4)

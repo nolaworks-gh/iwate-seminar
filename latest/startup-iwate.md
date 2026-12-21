@@ -1,6 +1,6 @@
 # スタートアップいわて（イベント・セミナー一覧）
 
-取得日時：2026-12-14 17:36 JST
+取得日時：2026-12-21 09:18 JST
 一覧URL：https://www.startup-iwate.pref.iwate.jp/support_list/?f=&support-area=&support-town=&support-cat%5B%5D=cat-03
 
 ## 一覧ページ

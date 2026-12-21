@@ -1,6 +1,6 @@
 # 釜石商工会議所
 
-取得日時：2026-12-14 17:36 JST
+取得日時：2026-12-21 09:18 JST
 一覧URL：http://kamaishi-cci.or.jp/
 
 ## 一覧ページ
@@ -43,6 +43,10 @@ URL: https://kamaishi-cci.or.jp/
 2026-08-03
 日本商工会議所第１７３回簿記検定試験（１級）の合格者について
 更新情報
+2026-12-17
+柳家細川流舞踊・佐野よりこ合同リサイタル「新春！民謡と踊りの祭典」のご案内
+2026-12-17
+「さんりくワーク・イノベーションモデル事業『成果報告会』」開催のご案内【沿岸広域振興局からのお知らせ】
 2026-10-02
 いわて花巻空港の令和８年度下期ダイヤのお知らせ
 2026-10-02
@@ -69,24 +73,21 @@ URL: https://kamaishi-cci.or.jp/
 令和８年度障がい者の権利擁護に係る出前講座の実施について
 2026-07-17
 就業環境整備・改善支援セミナーのお知らせ
-2026-07-16
-「２０２６中小企業の働き方改革推進支援事業」実施のお知らせ
-2026-07-16
-金融リテラシー研修・福利厚生セミナーに関するアンケートへのご協力のお願い
 関係機関からのお知らせ
+2026-12-17
+「さんりくワーク・イノベーションモデル事業『成果報告会』」開催のご案内【沿岸広域振興局からのお知らせ】
 2026-10-02
 いわて花巻空港の令和８年度下期ダイヤのお知らせ
 2026-10-02
 仙台出入国在留管理局による無料相談会のお知らせ
-2026-09-30
-【沿岸広域振興局からのお知らせ】「若者向け異業種交流ワークショップ｣開催のご案内
 カテゴリー一覧
 カテゴリー一覧
 カテゴリーを選択
+Uncategorized  (1)
 各種事業  (3)
 検定試験  (3)
 釜石商工会議所  (11)
-関係機関からのお知らせ  (17)
+関係機関からのお知らせ  (18)
 主な事業の関連記事
 ○　「岩手働き方改革推進支援センター」との連携事業
 ○　書籍「成せば為る」
@@ -111,6 +112,7 @@ info@kamaishi-cci.or.jp
 月別アーカイブ
 月別アーカイブ
 月を選択
+2026年12月  (2)
 2026年10月  (2)
 2026年9月  (4)
 2026年8月  (4)
@@ -155,6 +157,8 @@ Copyright © 2016 釜石商工会議所 AllRIGHTS RESERVED
 - [「年次有給休暇取得促進期間」（１０月）のお知らせ](https://kamaishi-cci.or.jp/%e3%80%8c%e5%b9%b4%e6%ac%a1%e6%9c%89%e7%b5%a6%e4%bc%91%e6%9a%87%e5%8f%96%e5%be%97%e4%bf%83%e9%80%b2%e6%9c%9f%e9%96%93%e3%80%8d%ef%bc%88%ef%bc%91%ef%bc%90%e6%9c%88%ef%bc%89%e3%81%ae%e3%81%8a%e7%9f%a5/)
 - [人材確保・雇用管理セミナーのお知らせ](https://kamaishi-cci.or.jp/%e4%ba%ba%e6%9d%90%e7%a2%ba%e4%bf%9d%e3%83%bb%e9%9b%87%e7%94%a8%e7%ae%a1%e7%90%86%e3%82%bb%e3%83%9f%e3%83%8a%e3%83%bc%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/)
 - [日本商工会議所第１７３回簿記検定試験（１級）の合格者について](https://kamaishi-cci.or.jp/%e6%97%a5%e6%9c%ac%e5%95%86%e5%b7%a5%e4%bc%9a%e8%ad%b0%e6%89%80%e7%ac%ac%ef%bc%91%ef%bc%97%ef%bc%93%e5%9b%9e%e7%b0%bf%e8%a8%98%e6%a4%9c%e5%ae%9a%e8%a9%a6%e9%a8%93%ef%bc%88%ef%bc%91%e7%b4%9a%ef%bc%89/)
+- [柳家細川流舞踊・佐野よりこ合同リサイタル「新春！民謡と踊りの祭典」のご案内](https://kamaishi-cci.or.jp/%e6%9f%b3%e5%ae%b6%e7%b4%b0%e5%b7%9d%e6%b5%81%e8%88%9e%e8%b8%8a%e3%83%bb%e4%bd%90%e9%87%8e%e3%82%88%e3%82%8a%e3%81%93%e5%90%88%e5%90%8c%e3%83%aa%e3%82%b5%e3%82%a4%e3%82%bf%e3%83%ab%e3%80%8c%e6%96%b0/)
+- [「さんりくワーク・イノベーションモデル事業『成果報告会』」開催のご案内【沿岸広域振興局からのお知らせ】](https://kamaishi-cci.or.jp/%e3%80%8c%e3%81%95%e3%82%93%e3%82%8a%e3%81%8f%e3%83%af%e3%83%bc%e3%82%af%e3%83%bb%e3%82%a4%e3%83%8e%e3%83%99%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e3%83%a2%e3%83%87%e3%83%ab%e4%ba%8b%e6%a5%ad%e3%80%8e/)
 - [いわて花巻空港の令和８年度下期ダイヤのお知らせ](https://kamaishi-cci.or.jp/%e3%81%84%e3%82%8f%e3%81%a6%e8%8a%b1%e5%b7%bb%e7%a9%ba%e6%b8%af%e3%81%ae%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e4%b8%8b%e6%9c%9f%e3%83%80%e3%82%a4%e3%83%a4%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89/)
 - [仙台出入国在留管理局による無料相談会のお知らせ](https://kamaishi-cci.or.jp/%e4%bb%99%e5%8f%b0%e5%87%ba%e5%85%a5%e5%9b%bd%e5%9c%a8%e7%95%99%e7%ae%a1%e7%90%86%e5%b1%80%e3%81%ab%e3%82%88%e3%82%8b%e7%84%a1%e6%96%99%e7%9b%b8%e8%ab%87%e4%bc%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89/)
 - [【沿岸広域振興局からのお知らせ】「若者向け異業種交流ワークショップ｣開催のご案内](https://kamaishi-cci.or.jp/%e3%80%90%e6%b2%bf%e5%b2%b8%e5%ba%83%e5%9f%9f%e6%8c%af%e8%88%88%e5%b1%80%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e3%80%8c%e8%8b%a5%e8%80%85%e5%90%91%e3%81%91%e7%95%b0/)
@@ -163,8 +167,6 @@ Copyright © 2016 釜石商工会議所 AllRIGHTS RESERVED
 - [早期再就職支援等助成金（雇入れ支援コース・中途採用拡大コース）のお知らせ](https://kamaishi-cci.or.jp/%e6%97%a9%e6%9c%9f%e5%86%8d%e5%b0%b1%e8%81%b7%e6%94%af%e6%8f%b4%e7%ad%89%e5%8a%a9%e6%88%90%e9%87%91%ef%bc%88%e9%9b%87%e5%85%a5%e3%82%8c%e6%94%af%e6%8f%b4%e3%82%b3%e3%83%bc%e3%82%b9%e3%83%bb%e4%b8%ad/)
 - [令和８年度障がい者の権利擁護に係る出前講座の実施について](https://kamaishi-cci.or.jp/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e9%9a%9c%e3%81%8c%e3%81%84%e8%80%85%e3%81%ae%e6%a8%a9%e5%88%a9%e6%93%81%e8%ad%b7%e3%81%ab%e4%bf%82%e3%82%8b%e5%87%ba%e5%89%8d%e8%ac%9b%e5%ba%a7%e3%81%ae/)
 - [就業環境整備・改善支援セミナーのお知らせ](https://kamaishi-cci.or.jp/%e5%b0%b1%e6%a5%ad%e7%92%b0%e5%a2%83%e6%95%b4%e5%82%99%e3%83%bb%e6%94%b9%e5%96%84%e6%94%af%e6%8f%b4%e3%82%bb%e3%83%9f%e3%83%8a%e3%83%bc%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/)
-- [「２０２６中小企業の働き方改革推進支援事業」実施のお知らせ](https://kamaishi-cci.or.jp/%e3%80%8c%ef%bc%92%ef%bc%90%ef%bc%92%ef%bc%96%e4%b8%ad%e5%b0%8f%e4%bc%81%e6%a5%ad%e3%81%ae%e5%83%8d%e3%81%8d%e6%96%b9%e6%94%b9%e9%9d%a9%e6%8e%a8%e9%80%b2%e6%94%af%e6%8f%b4%e4%ba%8b%e6%a5%ad%e3%80%8d/)
-- [金融リテラシー研修・福利厚生セミナーに関するアンケートへのご協力のお願い](https://kamaishi-cci.or.jp/%e9%87%91%e8%9e%8d%e3%83%aa%e3%83%86%e3%83%a9%e3%82%b7%e3%83%bc%e7%a0%94%e4%bf%ae%e3%83%bb%e7%a6%8f%e5%88%a9%e5%8e%9a%e7%94%9f%e3%82%bb%e3%83%9f%e3%83%8a%e3%83%bc%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b/)
 - [○ 書籍「成せば為る」](https://kamaishi-cci.or.jp/192-2/nasebanaru/)
 - [（文字なし）](https://kamaishi-cci.or.jp/%e5%bd%b9%e5%93%a1%e3%83%bb%e8%ad%b0%e5%93%a1%e5%b0%82%e7%94%a8%e3%83%9a%e3%83%bc%e3%82%b8/)
 - [（文字なし）](https://kamaishi-cci.or.jp/32-2/toppage-photo/)
@@ -318,6 +320,73 @@ admin
 - [人材確保・雇用管理セミナーチラシ](https://kamaishi-cci.or.jp/wp_test/wp-content/uploads/2026/08/7073ce2179aee4b89222cc5bb8e7f36a.pdf)
 - [前の記事](https://kamaishi-cci.or.jp/%e7%9b%9b%e5%b2%a1%e5%9c%b0%e6%96%b9%e6%b3%95%e5%8b%99%e5%b1%80%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/)
 - [次の記事](https://kamaishi-cci.or.jp/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e3%80%8c%e3%80%8c%e5%bf%83%e3%81%ab%e5%af%84%e3%82%8a%e6%b7%bb%e3%81%84%e3%80%80%e3%81%84%e3%81%ae%e3%81%a1%e3%82%92%e5%ae%88%e3%82%8b%e3%80%80%e3%81%84/)
+- [○ 書籍「成せば為る」](https://kamaishi-cci.or.jp/192-2/nasebanaru/)
+- [（文字なし）](https://kamaishi-cci.or.jp/%e5%bd%b9%e5%93%a1%e3%83%bb%e8%ad%b0%e5%93%a1%e5%b0%82%e7%94%a8%e3%83%9a%e3%83%bc%e3%82%b8/)
+- [（文字なし）](https://kamaishi-cci.or.jp/32-2/toppage-photo/)
+- [・職員専用ページ](https://kamaishi-cci.or.jp/staff_only/)
+
+</details>
+
+### 「さんりくワーク・イノベーションモデル事業『成果報告会』」開催のご案内【沿岸広域振興局からのお知らせ】 | 釜石商工会議所
+URL: https://kamaishi-cci.or.jp/%E3%80%8C%E3%81%95%E3%82%93%E3%82%8A%E3%81%8F%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%BB%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%A2%E3%83%87%E3%83%AB%E4%BA%8B%E6%A5%AD%E3%80%8E/
+
+```text
+「さんりくワーク・イノベーションモデル事業『成果報告会』」開催のご案内【沿岸広域振興局からのお知らせ】
+2026-12-17
+関係機関からのお知らせ
+by
+admin
+.
+沿岸広域振興局では、若者・女性に選ばれる地域づくりを広域的に推進するため、「さんりくジェンダーギャップ解消プロジェクト」を展開しています。
+この一環として、モデル企業２社を対象に、産業支援機関による伴走支援を受けながら職場環境改善に取り組む「さんりくワーク・イノベーションモデル事業」を実施しておりますが、このたび、モデル企業の取り組み成果を共有し、管内企業における働き方改革や職場環境改善の取り組みを促進し、女性の定着率向上と誰もが働きやすい職場環境づくりにつなげるため「成果報告会」を開催します。
+【日時】令和９年２月２日（火）１３：３０～１５：３０
+【会場】釜石地区合同庁舎　４階大会議室
+【対象者】沿岸広域振興局管内企業の経営者、経営幹部、管理職　等
+【参加料】無料
+【内容】
+チラシ
+をご覧ください
+【申込方法】「
+岩手県電子申請・届出サービス
+」からお申込みください
+【申込期限】令和９年１月２６日（火）１７：００
+【お問合せ先】沿岸広域振興局 経営企画室　TEL 0193-27-5521
+前の記事
+次の記事
+```
+
+<details><summary>ページ内のリンク</summary>
+
+- [（文字なし）](https://kamaishi-cci.or.jp/%E3%80%8C%E3%81%95%E3%82%93%E3%82%8A%E3%81%8F%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%BB%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%A2%E3%83%87%E3%83%AB%E4%BA%8B%E6%A5%AD%E3%80%8E/)
+- [（文字なし）](https://kamaishi-cci.or.jp/)
+- [ホーム](http://kamaishi-cci.or.jp/)
+- [釜石商工会議所について](https://kamaishi-cci.or.jp/32-2/)
+- [商工会議所とは？](https://kamaishi-cci.or.jp/32-2/about_kamacci/)
+- [沿革](https://kamaishi-cci.or.jp/32-2/kamacci_history/)
+- [組織](https://kamaishi-cci.or.jp/32-2/kamacci_organization/)
+- [業務内容](https://kamaishi-cci.or.jp/32-2/gyomu/)
+- [平成２８年度 事業計画](https://kamaishi-cci.or.jp/32-2/gyomu/h28jigyokeikaku/)
+- [会員加入のご案内](https://kamaishi-cci.or.jp/32-2/kamacci_subscription/)
+- [日商関連コンテンツ](https://kamaishi-cci.or.jp/32-2/jcci_content/)
+- [個人情報保護方針](https://kamaishi-cci.or.jp/32-2/privacy/)
+- [情報セキュリティ基本方針](https://kamaishi-cci.or.jp/32-2/security/)
+- [経営支援](https://kamaishi-cci.or.jp/management_support/)
+- [経営支援課からのお知らせ](https://kamaishi-cci.or.jp/management_support/sodanjo/)
+- [各種事業](https://kamaishi-cci.or.jp/192-2/)
+- [「岩手働き方改革推進支援センター」との連携事業](https://kamaishi-cci.or.jp/working_style/)
+- [青年部・女性会](https://kamaishi-cci.or.jp/192-2/yeg-lady/)
+- [検定試験](https://kamaishi-cci.or.jp/192-2/kentei/)
+- [各種共済制度](https://kamaishi-cci.or.jp/192-2/kyosai/)
+- [調査情報](https://kamaishi-cci.or.jp/192-2/investigation-2/)
+- [労働保険事務組合](https://kamaishi-cci.or.jp/192-2/rouho/)
+- [関係機関からのお知らせ](https://kamaishi-cci.or.jp/%e9%96%a2%e4%bf%82%e6%a9%9f%e9%96%a2%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/)
+- [関係機関からのお知らせ](https://kamaishi-cci.or.jp/category/announcement/)
+- [2026-12-17](https://kamaishi-cci.or.jp/%e3%80%8c%e3%81%95%e3%82%93%e3%82%8a%e3%81%8f%e3%83%af%e3%83%bc%e3%82%af%e3%83%bb%e3%82%a4%e3%83%8e%e3%83%99%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e3%83%a2%e3%83%87%e3%83%ab%e4%ba%8b%e6%a5%ad%e3%80%8e/)
+- [admin](https://kamaishi-cci.or.jp/author/admin/)
+- [チラシ](https://kamaishi-cci.or.jp/wp_test/wp-content/uploads/2026/12/e8828b89158c83ffa1f34e5cf7d96fa7.pdf)
+- [岩手県電子申請・届出サービス](https://apply.e-tumo.jp/pref-iwate-u/offer/userLoginDispNon?tempSeq=12656)
+- [前の記事](https://kamaishi-cci.or.jp/%e3%81%84%e3%82%8f%e3%81%a6%e8%8a%b1%e5%b7%bb%e7%a9%ba%e6%b8%af%e3%81%ae%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e4%b8%8b%e6%9c%9f%e3%83%80%e3%82%a4%e3%83%a4%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89/)
+- [次の記事](https://kamaishi-cci.or.jp/%e6%9f%b3%e5%ae%b6%e7%b4%b0%e5%b7%9d%e6%b5%81%e8%88%9e%e8%b8%8a%e3%83%bb%e4%bd%90%e9%87%8e%e3%82%88%e3%82%8a%e3%81%93%e5%90%88%e5%90%8c%e3%83%aa%e3%82%b5%e3%82%a4%e3%82%bf%e3%83%ab%e3%80%8c%e6%96%b0/)
 - [○ 書籍「成せば為る」](https://kamaishi-cci.or.jp/192-2/nasebanaru/)
 - [（文字なし）](https://kamaishi-cci.or.jp/%e5%bd%b9%e5%93%a1%e3%83%bb%e8%ad%b0%e5%93%a1%e5%b0%82%e7%94%a8%e3%83%9a%e3%83%bc%e3%82%b8/)
 - [（文字なし）](https://kamaishi-cci.or.jp/32-2/toppage-photo/)
@@ -601,69 +670,6 @@ admin
 - [セミナーについて](https://shuugyou.mhlw.go.jp/seminar)
 - [前の記事](https://kamaishi-cci.or.jp/%e3%80%8c%ef%bc%92%ef%bc%90%ef%bc%92%ef%bc%96%e4%b8%ad%e5%b0%8f%e4%bc%81%e6%a5%ad%e3%81%ae%e5%83%8d%e3%81%8d%e6%96%b9%e6%94%b9%e9%9d%a9%e6%8e%a8%e9%80%b2%e6%94%af%e6%8f%b4%e4%ba%8b%e6%a5%ad%e3%80%8d/)
 - [次の記事](https://kamaishi-cci.or.jp/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e9%9a%9c%e3%81%8c%e3%81%84%e8%80%85%e3%81%ae%e6%a8%a9%e5%88%a9%e6%93%81%e8%ad%b7%e3%81%ab%e4%bf%82%e3%82%8b%e5%87%ba%e5%89%8d%e8%ac%9b%e5%ba%a7%e3%81%ae/)
-- [○ 書籍「成せば為る」](https://kamaishi-cci.or.jp/192-2/nasebanaru/)
-- [（文字なし）](https://kamaishi-cci.or.jp/%e5%bd%b9%e5%93%a1%e3%83%bb%e8%ad%b0%e5%93%a1%e5%b0%82%e7%94%a8%e3%83%9a%e3%83%bc%e3%82%b8/)
-- [（文字なし）](https://kamaishi-cci.or.jp/32-2/toppage-photo/)
-- [・職員専用ページ](https://kamaishi-cci.or.jp/staff_only/)
-
-</details>
-
-### 金融リテラシー研修・福利厚生セミナーに関するアンケートへのご協力のお願い | 釜石商工会議所
-URL: https://kamaishi-cci.or.jp/%E9%87%91%E8%9E%8D%E3%83%AA%E3%83%86%E3%83%A9%E3%82%B7%E3%83%BC%E7%A0%94%E4%BF%AE%E3%83%BB%E7%A6%8F%E5%88%A9%E5%8E%9A%E7%94%9F%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/
-
-```text
-金融リテラシー研修・福利厚生セミナーに関するアンケートへのご協力のお願い
-2026-07-16
-釜石商工会議所
-関係機関からのお知らせ
-by
-admin
-.
-表題の件につきまして、金融経済教育機構（J-FLEC）より金融リテラシー研修・福利厚生セミナーに関するアンケートについて、お知らせです。
-従業員がお金に関する知識（金融リテラシー）を身に付けることは、
-「従業員のエンゲージメントの向上」や「企業における人材の安定的確保」
-に貢献します。
-その実現に向け、企業における金融経済教育のニーズや課題を把握するため、
-アンケートを実施
-いたします。ご協力くださいますようお願いいたします。
-詳細については、下記のチラシをご覧くださいますようお願い申し上げます。
-アンケートチラシ
-前の記事
-次の記事
-```
-
-<details><summary>ページ内のリンク</summary>
-
-- [（文字なし）](https://kamaishi-cci.or.jp/%E9%87%91%E8%9E%8D%E3%83%AA%E3%83%86%E3%83%A9%E3%82%B7%E3%83%BC%E7%A0%94%E4%BF%AE%E3%83%BB%E7%A6%8F%E5%88%A9%E5%8E%9A%E7%94%9F%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/)
-- [（文字なし）](https://kamaishi-cci.or.jp/)
-- [ホーム](http://kamaishi-cci.or.jp/)
-- [釜石商工会議所について](https://kamaishi-cci.or.jp/32-2/)
-- [商工会議所とは？](https://kamaishi-cci.or.jp/32-2/about_kamacci/)
-- [沿革](https://kamaishi-cci.or.jp/32-2/kamacci_history/)
-- [組織](https://kamaishi-cci.or.jp/32-2/kamacci_organization/)
-- [業務内容](https://kamaishi-cci.or.jp/32-2/gyomu/)
-- [平成２８年度 事業計画](https://kamaishi-cci.or.jp/32-2/gyomu/h28jigyokeikaku/)
-- [会員加入のご案内](https://kamaishi-cci.or.jp/32-2/kamacci_subscription/)
-- [日商関連コンテンツ](https://kamaishi-cci.or.jp/32-2/jcci_content/)
-- [個人情報保護方針](https://kamaishi-cci.or.jp/32-2/privacy/)
-- [情報セキュリティ基本方針](https://kamaishi-cci.or.jp/32-2/security/)
-- [経営支援](https://kamaishi-cci.or.jp/management_support/)
-- [経営支援課からのお知らせ](https://kamaishi-cci.or.jp/management_support/sodanjo/)
-- [各種事業](https://kamaishi-cci.or.jp/192-2/)
-- [「岩手働き方改革推進支援センター」との連携事業](https://kamaishi-cci.or.jp/working_style/)
-- [青年部・女性会](https://kamaishi-cci.or.jp/192-2/yeg-lady/)
-- [検定試験](https://kamaishi-cci.or.jp/192-2/kentei/)
-- [各種共済制度](https://kamaishi-cci.or.jp/192-2/kyosai/)
-- [調査情報](https://kamaishi-cci.or.jp/192-2/investigation-2/)
-- [労働保険事務組合](https://kamaishi-cci.or.jp/192-2/rouho/)
-- [関係機関からのお知らせ](https://kamaishi-cci.or.jp/%e9%96%a2%e4%bf%82%e6%a9%9f%e9%96%a2%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/)
-- [釜石商工会議所](https://kamaishi-cci.or.jp/category/kamaishicci/)
-- [2026-07-16](https://kamaishi-cci.or.jp/%e9%87%91%e8%9e%8d%e3%83%aa%e3%83%86%e3%83%a9%e3%82%b7%e3%83%bc%e7%a0%94%e4%bf%ae%e3%83%bb%e7%a6%8f%e5%88%a9%e5%8e%9a%e7%94%9f%e3%82%bb%e3%83%9f%e3%83%8a%e3%83%bc%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b/)
-- [関係機関からのお知らせ](https://kamaishi-cci.or.jp/category/announcement/)
-- [admin](https://kamaishi-cci.or.jp/author/admin/)
-- [アンケートチラシ](https://kamaishi-cci.or.jp/wp_test/wp-content/uploads/2026/07/fcfac21cf14124e16e97d93d91cfb4a3.pdf)
-- [前の記事](https://kamaishi-cci.or.jp/6341-2/)
-- [次の記事](https://kamaishi-cci.or.jp/%e3%80%8c%ef%bc%92%ef%bc%90%ef%bc%92%ef%bc%96%e4%b8%ad%e5%b0%8f%e4%bc%81%e6%a5%ad%e3%81%ae%e5%83%8d%e3%81%8d%e6%96%b9%e6%94%b9%e9%9d%a9%e6%8e%a8%e9%80%b2%e6%94%af%e6%8f%b4%e4%ba%8b%e6%a5%ad%e3%80%8d/)
 - [○ 書籍「成せば為る」](https://kamaishi-cci.or.jp/192-2/nasebanaru/)
 - [（文字なし）](https://kamaishi-cci.or.jp/%e5%bd%b9%e5%93%a1%e3%83%bb%e8%ad%b0%e5%93%a1%e5%b0%82%e7%94%a8%e3%83%9a%e3%83%bc%e3%82%b8/)
 - [（文字なし）](https://kamaishi-cci.or.jp/32-2/toppage-photo/)

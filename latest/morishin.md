@@ -1,6 +1,6 @@
 # 盛岡信用金庫
 
-取得日時：2026-12-14 17:36 JST
+取得日時：2026-12-21 09:18 JST
 一覧URL：https://www.shinkin.co.jp/morishin/index.shtml
 
 ## 一覧ページ

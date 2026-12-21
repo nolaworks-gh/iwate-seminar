@@ -1,6 +1,6 @@
 # 北日本銀行
 
-取得日時：2026-12-14 17:36 JST
+取得日時：2026-12-21 09:18 JST
 一覧URL：https://www.kitagin.co.jp/
 
 ## 一覧ページ
@@ -271,7 +271,6 @@ IRニュース
 - [リ・キャリア制度](https://www.kitagin.co.jp/recruit/re_carrier/)
 - [パートタイム職員採用情報](https://www.kitagin.co.jp/recruit/part_time/)
 - [（文字なし）](https://www.kitagin.co.jp/loan/lp/asumo/card/)
-- [（文字なし）](https://www.kitagin.co.jp/seminar/detail/261211_inheritance_seminar.html)
 - [（文字なし）](https://www.kitagin.co.jp/savings/teiki/kurashitomori/)
 - [（文字なし）](https://www.kitagin.co.jp/savings/teiki/takarakuji/)
 - [（文字なし）](https://www.kitagin.co.jp/savings/teiki/stepup/)
@@ -319,6 +318,7 @@ IRニュース
 - [顧客保護等管理方針](https://www.kitagin.co.jp/company/corporate/information/customer_protection/)
 - [利益相反管理方針](https://www.kitagin.co.jp/company/corporate/information/conflict_of_interest/)
 - [反社会的勢力への対応](https://www.kitagin.co.jp/company/corporate/information/anti_social/)
+- [特殊詐欺被害などのご相談窓口](https://www.kitagin.co.jp/inquiry/index.html)
 
 </details>
 
@@ -740,13 +740,6 @@ URL: https://www.kitagin.co.jp/seminar/
 法人・事業主のお客さま > 経営支援 > 商談会・セミナー
 」をご覧ください。
 開催・受付中のセミナー情報
-2026年12月11日
-（金）14:00～15:00 開催
-セミナー
-きたぎん 相続・贈与セミナー （北上）
-大切なご家族のために ～ 相続・生前贈与対策について ～
-会場：ANAホリデイ・イン岩手北上　3階「瑞雲の間」
-講師：税理士法人 山田＆パートナーズ 今野 達朗氏
 2026年12月14日
 （月）14:00～15:00 開催
 セミナー
@@ -755,6 +748,13 @@ URL: https://www.kitagin.co.jp/seminar/
 会場：ホテルメトロポリタン盛岡「NEW WING」 3階「星雲東の間」
 講師：辻・本郷 税理士法人 泉谷 ひとみ氏
 終了したセミナー情報
+2026年12月11日
+（金）14:00～15:00 開催
+セミナー
+きたぎん 相続・贈与セミナー （北上）
+大切なご家族のために ～ 相続・生前贈与対策について ～
+会場：ANAホリデイ・イン岩手北上　3階「瑞雲の間」
+講師：税理士法人 山田＆パートナーズ 今野 達朗氏
 2026年9月29日
 （火）14:00～15:30 開催
 セミナー
@@ -958,7 +958,7 @@ URL: https://www.kitagin.co.jp/seminar/
 - [中途採用情報](https://www.kitagin.co.jp/recruit/career/)
 - [リ・キャリア制度](https://www.kitagin.co.jp/recruit/re_carrier/)
 - [パートタイム職員採用情報](https://www.kitagin.co.jp/recruit/part_time/)
-- [2026年12月11日 （金）14:00～15:00 開催 セミナー きたぎん 相続・贈与セミナー （北上） 大切なご家族のために ～ 相続・生前贈与対策について ～ 会場：ANAホリデイ・イン岩手北上 3階「瑞雲の間」 講師：税理士法人 山田＆パートナーズ 今野 達朗氏](https://www.kitagin.co.jp/seminar/detail/261211_inheritance_seminar.html)
+- [2026年12月14日 （月）14:00～15:00 開催 セミナー きたぎん 相続・贈与セミナー （盛岡） 大切なご家族のために ～ 相続・生前贈与対策について ～ 会場：ホテルメトロポリタン盛岡「NEW WING」 3階「星雲東の間」 講師：辻・本郷 税理士法人 泉谷 ひとみ氏](https://www.kitagin.co.jp/seminar/detail/261211_inheritance_seminar.html)
 - [2026年9月29日 （火）14:00～15:30 開催 セミナー きたぎん 投資環境セミナー（盛岡） 申込期間終了となりましたので、受け付けを締め切りました。 開催場所：盛岡マリオス 18階188会議室 足元の市場環境や、のむラップ・ファンドと野村未来トレンド発見ファンドでの分散投資について、運用会社の講師がわかりやすく解説します。 先着順で受け付けいたします。定員に達し次第、お申し込みを締め切らせていただきます。](https://www.kitagin.co.jp/seminar/detail/260928_investment_seminar.html)
 - [2025年2月20日 （木）14:00～15:30 開催 セミナー きたぎん 投資環境セミナー（盛岡） 申込期間終了となりましたので、受付を締め切りました。 開催場所：盛岡マリオス 18階 188会議室](https://www.kitagin.co.jp/seminar/detail/250219_investment_seminar.html)
 - [自分の未来を考えてみませんか](https://www.kitagin.co.jp/my_future/)

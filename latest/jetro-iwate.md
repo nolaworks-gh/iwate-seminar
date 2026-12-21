@@ -1,6 +1,6 @@
 # ジェトロ岩手
 
-取得日時：2026-12-14 17:36 JST
+取得日時：2026-12-21 09:18 JST
 一覧URL：https://www.jetro.go.jp/jetro/japan/iwate/
 
 ## 一覧ページ
@@ -14,6 +14,7 @@ URL: https://www.jetro.go.jp/jetro/japan/iwate/
 Global Site
 アジア経済研究所
 サイト内検索
+マイページ
 サイト内検索
 海外ビジネス情報
 海外ビジネス情報
@@ -26,7 +27,6 @@ Global Site
 「世界は今」
 ウェビナー/WEBセミナー
 世界貿易投資報告
-主要国・地域の貿易投資年報
 海外発トレンドレポート
 マーケティング情報
 出版物
@@ -35,10 +35,13 @@ Global Site
 海外進出に関する基本的な制度
 貿易・投資相談Q&A
 世界各国の関税率
+投資コスト比較
 統計
 統計ナビ
 イベント情報
 イベント一覧
+見本市・展示会情報
+世界の見本市・展示会情報(J-messe)
 引き合い案件情報
 e-Venue（国際ビジネスマッチングサイト)
 政府公共調達データベース
@@ -48,10 +51,14 @@ e-Venue（国際ビジネスマッチングサイト)
 ジェトロのサービス
 ジェトロのサービス
 ジェトロのサービストップ
-支援サービス一覧
-貿易投資相談
-海外ミニ調査サービス
-海外事務所による現地事情ブリーフィング
+相談・調査
+輸出支援
+海外進出支援
+一貫サポート
+スタートアップ支援
+人材活用・育成
+知的財産権保護
+対日投資
 イベント情報（セミナー・展示会）
 ジェトロ・メンバーズ
 貿易実務オンライン講座
@@ -60,6 +67,7 @@ e-Venue（国際ビジネスマッチングサイト)
 メールマガジン
 お問い合わせ窓口一覧
 お客様情報の登録・確認・変更のご案内
+支援サービス一覧
 国・地域別に見る
 国・地域別に見る
 国・地域別に見るトップ
@@ -150,13 +158,13 @@ EPA/FTA、WTO
 越境EC
 輸入
 海外進出
-知的財産権保護
+知的財産保護
 高度外国人材活躍支援
 対日投資
 イノベーション・スタートアップ
 基準・認証、ルール形成戦略
-産業別に見る
-産業別に見る
+産業別にみる
+産業別にみる
 農林水産物・食品
 機械・機器
 ファッション・繊維
@@ -206,12 +214,12 @@ JR盛岡駅西口より徒歩3分（西口自由通路・人工路面を通る�
 いわて花巻空港から空港発リムジンバス「盛岡駅」下車（約50分）徒歩5分
 東北自動車道・盛岡ICから車で約10分
 お知らせ
+2026年11月27日
+「2025年岩手の貿易」を掲載しました。
 2026年7月2日
 東北のものづくり、北欧市場で挑戦へ ―ジェトロによる北欧で学び、売り、磨く実践型海外展開支援プログラム―
 2025年11月25日
 「岩手県貿易関係者名簿」掲載終了のお知らせ
-2025年11月21日
-「2024年岩手の貿易」を掲載しました。
 2023年3月20日
 ジェトロ岩手・データベースサービス提供終了のお知らせ
 2022年4月1日
@@ -222,26 +230,17 @@ JR盛岡駅西口より徒歩3分（西口自由通路・人工路面を通る�
 開催日
 開催場所
 ステータス
+セミナー・講演会
+イベント
+四機関連携アフリカビジネスセミナー in盛岡 ―岩手から成長市場アフリカへ―
+2026年12月11日
+盛岡
+受付終了
 展示会・商談会
 イベント
 ブラジル向け食品輸出商談会2026 Winter in仙台
 2026年12月04日
 仙台
-受付終了
-セミナー・講演会
-ライブ配信のみ
-イベント
-【東北・鹿児島・新潟食品事業者向け】ブラジル食品輸出ウェビナー
-2026年09月29日
-オンライン開催 （宮城発）
-受付終了
-展示会・商談会
-ライブ配信あり
-イベント
-TOHOKU CRAFT JOURNEY ―北欧・欧州デザイン市場から学ぶ 海外マーケティング支援プログラム（クラフト製品）―
-2026年06月25日
-												～2027年03月31日
-仙台（メンタリング会場）、オンライン商談、ミッション派遣予定：北欧 （デンマーク/スウェー デン/フィンランド）、 英国、欧州地域
 受付終了
 もっと見る
 ジェトロについて
@@ -270,6 +269,7 @@ Copyright (C) 1995-2026 Japan External Trade Organization(JETRO). All rights res
 - [Global Site](https://www.jetro.go.jp/en/)
 - [アジア経済研究所](http://www.ide.go.jp/)
 - [（文字なし）](https://www.jetro.go.jp/)
+- [マイページ](https://www.jetro.go.jp/mypage/)
 - [海外ビジネス情報トップ](https://www.jetro.go.jp/biz/)
 - [ビジネス短信](https://www.jetro.go.jp/biznews/)
 - [地域・分析レポート](https://www.jetro.go.jp/biz/areareports/)
@@ -277,7 +277,6 @@ Copyright (C) 1995-2026 Japan External Trade Organization(JETRO). All rights res
 - [国際ビジネス情報番組 「世界は今」](https://www.jetro.go.jp/tv/)
 - [ウェビナー/WEBセミナー](https://www.jetro.go.jp/biz/seminar/)
 - [世界貿易投資報告](https://www.jetro.go.jp/world/gtir/)
-- [主要国・地域の貿易投資年報](https://www.jetro.go.jp/world/gtirs.html)
 - [海外発トレンドレポート](https://www.jetro.go.jp/biz/trendreports/)
 - [マーケティング情報](https://www.jetro.go.jp/world/marketing/)
 - [出版物](https://www.jetro.go.jp/publications/)
@@ -285,24 +284,31 @@ Copyright (C) 1995-2026 Japan External Trade Organization(JETRO). All rights res
 - [海外進出に関する基本的な制度](https://www.jetro.go.jp/world/invest.html)
 - [貿易・投資相談Q&A](https://www.jetro.go.jp/world/qa/)
 - [世界各国の関税率](https://www.jetro.go.jp/theme/export/tariff/)
+- [投資コスト比較](https://www.jetro.go.jp/world/search/cost.html)
 - [統計ナビ](https://www.jetro.go.jp/world/statistics.html)
 - [イベント一覧](https://www.jetro.go.jp/events/)
+- [世界の見本市・展示会情報(J-messe)](https://www.jetro.go.jp/j-messe/)
 - [e-Venue（国際ビジネスマッチングサイト)](https://e-venue.jetro.go.jp/bizportal/s/?language=jp)
 - [政府公共調達データベース](https://www.jetro.go.jp/gov_procurement/)
-- [米国関税措置への対応](https://www.jetro.go.jp/world/us_tariff/)
-- [ウクライナ情勢に係る各国・地域の見方とビジネスに関する相談窓口](https://www.jetro.go.jp/biznews/feature/ukraine2022/)
+- [米国関税措置への対応](https://www.jetro.go.jp/world/us_tariff.html)
+- [ウクライナ情勢に係る各国・地域の見方とビジネスに関する相談窓口](https://www.jetro.go.jp/biznews/feature/ukraine2022.html)
 - [ジェトロのサービストップ](https://www.jetro.go.jp/services/)
-- [支援サービス一覧](https://www.jetro.go.jp/services/list.html)
-- [貿易投資相談](https://www.jetro.go.jp/services/advice/)
-- [海外ミニ調査サービス](https://www.jetro.go.jp/services/quick_info/)
-- [海外事務所による現地事情ブリーフィング](https://www.jetro.go.jp/services/briefing/)
+- [相談・調査](https://www.jetro.go.jp/services/consultation/)
+- [輸出支援](https://www.jetro.go.jp/services/export/)
+- [海外進出支援](https://www.jetro.go.jp/services/fdi/)
+- [一貫サポート](https://www.jetro.go.jp/services/ikkan/)
+- [スタートアップ支援](https://www.jetro.go.jp/services/startup/)
+- [人材活用・育成](https://www.jetro.go.jp/services/hr/)
+- [知的財産権保護](https://www.jetro.go.jp/services/ip/)
+- [対日投資](https://www.jetro.go.jp/invest/)
 - [ジェトロ・メンバーズ](https://www.jetro.go.jp/members/)
 - [貿易実務オンライン講座](https://www.jetro.go.jp/elearning/)
 - [ジェトロ活用事例](https://www.jetro.go.jp/case_study/)
 - [ジェトロ・トピックス](https://www.jetro.go.jp/jetro/topics/)
-- [メールマガジン](https://www.jetro.go.jp/mail/)
+- [メールマガジン](https://www.jetro.go.jp/mail.html)
 - [お問い合わせ窓口一覧](https://www.jetro.go.jp/services/contact.html)
 - [お客様情報の登録・確認・変更のご案内](https://www.jetro.go.jp/events/inform/)
+- [支援サービス一覧](https://www.jetro.go.jp/services/list.html)
 - [国・地域別に見るトップ](https://www.jetro.go.jp/world/)
 - [アジア](https://www.jetro.go.jp/world/asia/)
 - [ASEAN](https://www.jetro.go.jp/world/asia/asean/)
@@ -328,7 +334,7 @@ Copyright (C) 1995-2026 Japan External Trade Organization(JETRO). All rights res
 - [オセアニア](https://www.jetro.go.jp/world/oceania/)
 - [オーストラリア](https://www.jetro.go.jp/world/oceania/au/)
 - [ニュージーランド](https://www.jetro.go.jp/world/oceania/nz/)
-- [北米](https://www.jetro.go.jp/world/n_america/)
+- [北米](https://www.jetro.go.jp/en/news/)
 - [カナダ](https://www.jetro.go.jp/world/n_america/ca/)
 - [米国](https://www.jetro.go.jp/world/n_america/us/)
 - [中南米](https://www.jetro.go.jp/world/cs_america/)
@@ -388,9 +394,8 @@ Copyright (C) 1995-2026 Japan External Trade Organization(JETRO). All rights res
 - [越境EC](https://www.jetro.go.jp/themetop/crossborder_ec/)
 - [輸入](https://www.jetro.go.jp/themetop/import/)
 - [海外進出](https://www.jetro.go.jp/themetop/fdi/)
-- [知的財産権保護](https://www.jetro.go.jp/themetop/ip/)
+- [知的財産保護](https://www.jetro.go.jp/themetop/ip/)
 - [高度外国人材活躍支援](https://www.jetro.go.jp/hrportal/)
-- [対日投資](https://www.jetro.go.jp/invest/)
 - [イノベーション・スタートアップ](https://www.jetro.go.jp/themetop/innovation/)
 - [基準・認証、ルール形成戦略](https://www.jetro.go.jp/themetop/standards/)
 - [農林水産物・食品](https://www.jetro.go.jp/industrytop/foods/)
@@ -413,13 +418,12 @@ Copyright (C) 1995-2026 Japan External Trade Organization(JETRO). All rights res
 - [岩手県の貿易関係企業](https://www.jetro.go.jp/jetro/japan/iwate/company.html)
 - [東日本大震災からの復興に向けて](https://www.jetro.go.jp/jetro/message.html)
 - [関連リンク集](https://www.jetro.go.jp/jetro/japan/iwate/link.html)
+- [「2025年岩手の貿易」を掲載しました。](https://www.jetro.go.jp/jetro/japan/iwate/info/20251121.html)
 - [東北のものづくり、北欧市場で挑戦へ ―ジェトロによる北欧で学び、売り、磨く実践型海外展開支援プログラム―](https://www.jetro.go.jp/jetro/japan/iwate/info/20260702.html)
 - [「岩手県貿易関係者名簿」掲載終了のお知らせ](https://www.jetro.go.jp/jetro/japan/iwate/info/20251125.html)
-- [「2024年岩手の貿易」を掲載しました。](https://www.jetro.go.jp/jetro/japan/iwate/info/20251121.html)
 - [事務所名称の改称について](https://www.jetro.go.jp/jetro/japan/iwate/info/rename.html)
+- [四機関連携アフリカビジネスセミナー in盛岡 ―岩手から成長市場アフリカへ―](https://www.jetro.go.jp/events/mor/fefaaff0b2240eef.html)
 - [ブラジル向け食品輸出商談会2026 Winter in仙台](https://www.jetro.go.jp/events/sen/e8e2c1b6f7a61626.html)
-- [【東北・鹿児島・新潟食品事業者向け】ブラジル食品輸出ウェビナー](https://www.jetro.go.jp/events/sen/d86369aa50aeee2c.html)
-- [TOHOKU CRAFT JOURNEY ―北欧・欧州デザイン市場から学ぶ 海外マーケティング支援プログラム（クラフト製品）―](https://www.jetro.go.jp/events/mor/5658d57a8141544c.html)
 - [（文字なし）](https://twitter.com/jetro_info)
 - [（文字なし）](https://www.linkedin.com/company/13316587/admin/page-posts/published/)
 - [（文字なし）](https://www.instagram.com/jetro_insta_official/)
