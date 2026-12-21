@@ -176,8 +176,25 @@ AREAS.forEach(a=>chip(document.getElementById("f-area"),a,null,()=>areas.has(a)?
 ["q","openOnly","newOnly"].forEach(id=>document.getElementById(id).addEventListener("input",render));
 function setView(v){view=v;document.getElementById("v-list").setAttribute("aria-selected",v==="list");document.getElementById("v-cal").setAttribute("aria-selected",v==="cal");
   document.getElementById("listView").hidden=v!=="list";document.getElementById("calView").hidden=v!=="cal";render()}
-document.getElementById("v-list").onclick=()=>setView("list");
-document.getElementById("v-cal").onclick=()=>setView("cal");
+// 表示の切り替え（月表示⇔一覧）をブラウザの履歴に残し、戻るボタンで前の表示・月・スクロール位置に戻れるようにする
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+const stateNow=()=>({view,m:calMonth.getFullYear()*12+calMonth.getMonth(),y:window.scrollY});
+function go(v){
+  if(v===view)return;
+  history.replaceState(stateNow(),"");      // いまの表示（月とスクロール位置）を記録してから
+  setView(v);
+  history.pushState(stateNow(),"",v==="list"?"#list":location.pathname+location.search);
+}
+window.addEventListener("popstate",ev=>{
+  const s=ev.state;
+  if(!s){setView(location.hash==="#list"?"list":"cal");return}
+  calMonth=new Date(Math.floor(s.m/12),s.m%12,1);
+  setView(s.view);
+  requestAnimationFrame(()=>window.scrollTo(0,s.y||0));
+});
+let _st;window.addEventListener("scroll",()=>{clearTimeout(_st);_st=setTimeout(()=>history.replaceState(stateNow(),""),200)},{passive:true});
+document.getElementById("v-list").onclick=()=>go("list");
+document.getElementById("v-cal").onclick=()=>go("cal");
 document.getElementById("prev").onclick=()=>{calMonth.setMonth(calMonth.getMonth()-1);render()};
 document.getElementById("next").onclick=()=>{calMonth.setMonth(calMonth.getMonth()+1);render()};
 
@@ -231,13 +248,15 @@ function render(){
         const b=document.createElement("button");b.className="ev"+(isPast(e)?" past":"");b.style.setProperty("--cc",`var(${(CATS[e.category]||CATS.keiei).c})`);
         b.textContent=(e.start?e.start+" ":"")+e.title;b.title=isPast(e)?"終了："+e.title+"（告知ページを開きます）":e.title;
         if(isNew(e)){const n=document.createElement("span");n.className="new";n.textContent="新着";b.prepend(n);b.title="新着："+b.title}
-        b.onclick=()=>{if(isPast(e)){window.open(e.url,"_blank","noopener");return}setView("list");const t=document.getElementById("e-"+e.id);if(t){t.scrollIntoView({behavior:"smooth",block:"center"});t.classList.add("flash");setTimeout(()=>t.classList.remove("flash"),1600)}};
+        b.onclick=()=>{if(isPast(e)){window.open(e.url,"_blank","noopener");return}go("list");const t=document.getElementById("e-"+e.id);if(t){t.scrollIntoView({behavior:"smooth",block:"center"});t.classList.add("flash");setTimeout(()=>t.classList.remove("flash"),1600)}};
         c.appendChild(b);
       });
       C.appendChild(c);
     }
   }
 }
+if(location.hash==="#list")setView("list");
+history.replaceState(stateNow(),"");
 fetch("data/events.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
   EV=j.events.slice().sort((a,b)=>(a.date+(a.start||"")).localeCompare(b.date+(b.start||"")));
   const nNew=EV.filter(e=>isNew(e)&&!isPast(e)).length;document.getElementById("newCount").textContent=`（${nNew}件）`;
