@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "events": [
     {
       "date": "2026-11-11",
@@ -1520,6 +1520,70 @@
       "url": "https://hatarakikatakaikaku.mhlw.go.jp/consultation/iwate",
       "note": "定年延長や継続雇用の拡大に使える65歳超雇用推進助成金の要件と使い方を解説する。",
       "added": "2026-12-14"
+    },
+    {
+      "id": "2027-01-15-trail-kamaishi",
+      "date": "2027-01-15",
+      "start": "13:30",
+      "end": "16:00",
+      "title": "みちのく潮風トレイル受入態勢整備ワークショップ（釜石会場）「宿泊への対応」",
+      "organizer": "岩手県（みちのく潮風トレイル受入態勢整備事業）",
+      "venue": "釜石市民ホールTETTO",
+      "area": "沿岸",
+      "fee": null,
+      "deadline": "2027-01-12",
+      "category": "sangyo",
+      "url": "https://www.pref.iwate.jp/sangyoukoyou/kankou/1103951.html",
+      "note": "トレイル利用者の受け入れに向け、当日予約や多言語対応など宿泊面の課題を事業者どうしで話し合う。対象は宿泊・飲食などの観光事業者や市町村、DMOなど。",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "2027-02-01-ilc5",
+      "date": "2027-02-01",
+      "start": "13:30",
+      "end": "15:30",
+      "title": "第5回ILC技術セミナー",
+      "organizer": "いわて加速器関連産業研究会・岩手県立大学",
+      "venue": "キオクシアアイーナ 8階 812研修室",
+      "area": "盛岡",
+      "fee": null,
+      "deadline": null,
+      "category": "sangyo",
+      "url": "https://www.joho-iwate.or.jp/news/17264",
+      "note": "ILC計画と県内企業の役割、加速器関連産業研究会の歩みについての講演。会員外・個人も申込可で、後日アーカイブ配信あり（同時配信なし）。",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "2027-02-02-sanriku-work",
+      "date": "2027-02-02",
+      "start": "13:30",
+      "end": "15:30",
+      "title": "さんりくワーク・イノベーションモデル事業「成果報告会」",
+      "organizer": "岩手県 沿岸広域振興局",
+      "venue": "釜石地区合同庁舎 4階大会議室",
+      "area": "沿岸",
+      "fee": "無料",
+      "deadline": "2027-01-26",
+      "category": "jinji",
+      "url": "https://kamaishi-cci.or.jp/%E3%80%8C%E3%81%95%E3%82%93%E3%82%8A%E3%81%8F%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%BB%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%A2%E3%83%87%E3%83%AB%E4%BA%8B%E6%A5%AD%E3%80%8E/",
+      "note": "伴走支援を受けて職場環境の改善に取り組んだモデル企業2社が成果を報告する。沿岸広域振興局管内の経営者・管理職向け。",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "2027-02-10-trail-kuji",
+      "date": "2027-02-10",
+      "start": "13:30",
+      "end": "16:00",
+      "title": "みちのく潮風トレイル受入態勢整備ワークショップ（久慈会場）「冬季誘客に向けて」",
+      "organizer": "岩手県（みちのく潮風トレイル受入態勢整備事業）",
+      "venue": "久慈市情報交流センターYOMUNOSU（オンライン併用）",
+      "area": "県北",
+      "fee": null,
+      "deadline": "2027-02-07",
+      "category": "sangyo",
+      "url": "https://www.pref.iwate.jp/sangyoukoyou/kankou/1103951.html",
+      "note": "冬場の誘客をテーマに、旅行会社やメディアなどを招いて意見交換するワークショップ。観光事業者や市町村、DMOなど向け。",
+      "added": "2026-12-21"
     }
   ]
 }
