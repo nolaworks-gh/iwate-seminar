@@ -1,6 +1,6 @@
 # 岩手県（産業・雇用）
 
-取得日時：2026-12-21 09:18 JST
+取得日時：2026-12-28 09:49 JST
 一覧URL：https://www.pref.iwate.jp/sangyoukoyou/index.html
 
 ## 一覧ページ
@@ -82,7 +82,7 @@ TPP
 いわての森林づくり県民税
 岩手県林業技術センター
 森林整備
-経営体育成
+経営体育成　担い手育成・支援　労働安全
 普及・指導
 県有林
 森林保全
@@ -343,7 +343,7 @@ Other Language
 - [いわての森林づくり県民税](https://www.pref.iwate.jp/sangyoukoyou/ringyou/shinrinzei/index.html)
 - [岩手県林業技術センター](https://www.pref.iwate.jp/sangyoukoyou/ringyou/gijutsucenter/index.html)
 - [森林整備](https://www.pref.iwate.jp/sangyoukoyou/ringyou/seibi/index.html)
-- [経営体育成](https://www.pref.iwate.jp/sangyoukoyou/ringyou/keiei/index.html)
+- [経営体育成 担い手育成・支援 労働安全](https://www.pref.iwate.jp/sangyoukoyou/ringyou/keiei/index.html)
 - [普及・指導](https://www.pref.iwate.jp/sangyoukoyou/ringyou/fukyuushidou/index.html)
 - [県有林](https://www.pref.iwate.jp/sangyoukoyou/ringyou/kenyuurin/index.html)
 - [森林保全](https://www.pref.iwate.jp/sangyoukoyou/ringyou/hozen/index.html)

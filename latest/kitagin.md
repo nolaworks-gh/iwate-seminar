@@ -1,6 +1,6 @@
 # 北日本銀行
 
-取得日時：2026-12-21 09:18 JST
+取得日時：2026-12-28 09:49 JST
 一覧URL：https://www.kitagin.co.jp/
 
 ## 一覧ページ
@@ -35,6 +35,8 @@ PPAPメール受信廃止のお知らせ
 選択してください
 キャンペーン
 Campaign
+こども口座＆NISAデビュー
+キャンペーン
 東北のごちそう
 キャンペーン
 ライフコンサルプラザ
@@ -271,6 +273,8 @@ IRニュース
 - [リ・キャリア制度](https://www.kitagin.co.jp/recruit/re_carrier/)
 - [パートタイム職員採用情報](https://www.kitagin.co.jp/recruit/part_time/)
 - [（文字なし）](https://www.kitagin.co.jp/loan/lp/asumo/card/)
+- [（文字なし）](https://www.kitagin.co.jp/corporation/loan/fix5/)
+- [（文字なし）](https://www.kitagin.co.jp/seminar/detail/270130_housingloan_seminar.html)
 - [（文字なし）](https://www.kitagin.co.jp/savings/teiki/kurashitomori/)
 - [（文字なし）](https://www.kitagin.co.jp/savings/teiki/takarakuji/)
 - [（文字なし）](https://www.kitagin.co.jp/savings/teiki/stepup/)
@@ -290,6 +294,7 @@ IRニュース
 - [インボイス制度（適格請求書等保存方式）の対応状況について](https://www.kitagin.co.jp/information/20231020_2.pdf)
 - [当行やEBサポートセンターを騙る電話等（自動音声含む）にご注意ください](https://www.kitagin.co.jp/information/250313_1.html)
 - [いわてのごちそうキャンペーン 特産品・おこめ券発送のご案内](https://www.kitagin.co.jp/campaign/2511_gochisou/)
+- [こども口座＆NISAデビュー キャンペーン](https://www.kitagin.co.jp/campaign/2701_kodomokoza_nisadebut)
 - [東北のごちそう キャンペーン](https://www.kitagin.co.jp/campaign/gochisou)
 - [ライフコンサルプラザ スタートキャンペーン](https://www.kitagin.co.jp/campaign/2610_lifeconsultingplaza_start/)
 - [Wallet+ お友達紹介プログラム](https://www.ibank.co.jp/referral-cp/?utm_source=bank&utm_medium=display&utm_campaign=event&utm_term=program&utm_content=kitagin)
@@ -316,9 +321,6 @@ IRニュース
 - [個人情報の取り扱いについて](https://www.kitagin.co.jp/company/corporate/information/privacypolicy/)
 - [特定個人情報等取扱方針](https://www.kitagin.co.jp/company/corporate/information/specific_personal_info/)
 - [顧客保護等管理方針](https://www.kitagin.co.jp/company/corporate/information/customer_protection/)
-- [利益相反管理方針](https://www.kitagin.co.jp/company/corporate/information/conflict_of_interest/)
-- [反社会的勢力への対応](https://www.kitagin.co.jp/company/corporate/information/anti_social/)
-- [特殊詐欺被害などのご相談窓口](https://www.kitagin.co.jp/inquiry/index.html)
 
 </details>
 
@@ -740,6 +742,21 @@ URL: https://www.kitagin.co.jp/seminar/
 法人・事業主のお客さま > 経営支援 > 商談会・セミナー
 」をご覧ください。
 開催・受付中のセミナー情報
+2027年1月30日
+（土）10:00～11:00 開催
+セミナー
+きたぎん 住宅ローン控除・家計見直しセミナー （盛岡）
+～ 控除手続きと家計のポイント ～
+会場：盛岡マリオス18階「181会議室」
+講師：辻・本郷 税理士法人 泉谷 ひとみ氏
+2027年2月6日
+（土）10:00～11:00 開催
+セミナー
+きたぎん 住宅ローン控除・家計見直しセミナー （仙台）
+～ 控除手続きと家計のポイント ～
+会場：トラストシティカンファレンス・仙台　「Room2＋3会議室」
+講師：辻・本郷 税理士法人 泉谷 ひとみ氏
+終了したセミナー情報
 2026年12月14日
 （月）14:00～15:00 開催
 セミナー
@@ -747,7 +764,6 @@ URL: https://www.kitagin.co.jp/seminar/
 大切なご家族のために ～ 相続・生前贈与対策について ～
 会場：ホテルメトロポリタン盛岡「NEW WING」 3階「星雲東の間」
 講師：辻・本郷 税理士法人 泉谷 ひとみ氏
-終了したセミナー情報
 2026年12月11日
 （金）14:00～15:00 開催
 セミナー
@@ -958,6 +974,7 @@ URL: https://www.kitagin.co.jp/seminar/
 - [中途採用情報](https://www.kitagin.co.jp/recruit/career/)
 - [リ・キャリア制度](https://www.kitagin.co.jp/recruit/re_carrier/)
 - [パートタイム職員採用情報](https://www.kitagin.co.jp/recruit/part_time/)
+- [2027年1月30日 （土）10:00～11:00 開催 セミナー きたぎん 住宅ローン控除・家計見直しセミナー （盛岡） ～ 控除手続きと家計のポイント ～ 会場：盛岡マリオス18階「181会議室」 講師：辻・本郷 税理士法人 泉谷 ひとみ氏](https://www.kitagin.co.jp/seminar/detail/270130_housingloan_seminar.html)
 - [2026年12月14日 （月）14:00～15:00 開催 セミナー きたぎん 相続・贈与セミナー （盛岡） 大切なご家族のために ～ 相続・生前贈与対策について ～ 会場：ホテルメトロポリタン盛岡「NEW WING」 3階「星雲東の間」 講師：辻・本郷 税理士法人 泉谷 ひとみ氏](https://www.kitagin.co.jp/seminar/detail/261211_inheritance_seminar.html)
 - [2026年9月29日 （火）14:00～15:30 開催 セミナー きたぎん 投資環境セミナー（盛岡） 申込期間終了となりましたので、受け付けを締め切りました。 開催場所：盛岡マリオス 18階188会議室 足元の市場環境や、のむラップ・ファンドと野村未来トレンド発見ファンドでの分散投資について、運用会社の講師がわかりやすく解説します。 先着順で受け付けいたします。定員に達し次第、お申し込みを締め切らせていただきます。](https://www.kitagin.co.jp/seminar/detail/260928_investment_seminar.html)
 - [2025年2月20日 （木）14:00～15:30 開催 セミナー きたぎん 投資環境セミナー（盛岡） 申込期間終了となりましたので、受付を締め切りました。 開催場所：盛岡マリオス 18階 188会議室](https://www.kitagin.co.jp/seminar/detail/250219_investment_seminar.html)

@@ -1,6 +1,6 @@
 # いわて産業振興センター（岩手県よろず支援拠点）
 
-取得日時：2026-12-21 09:18 JST
+取得日時：2026-12-28 09:49 JST
 一覧URL：https://www.joho-iwate.or.jp/
 
 ## 一覧ページ
@@ -36,14 +36,16 @@ ILC関連
 お知らせ
 関連機関からの
 お知らせ
+2026年12月28日
+Webフォーム申込の一時停止について
+2026年12月22日
+【令和９年１月29日(金)〆切】令和８年度 第２回 新規発注動向調査（ものづくり…
 2026年12月11日
 第5回ILC技術セミナー(27/2/1盛岡市)
 2026年12月09日
 【１月14日開催】実地研修（自動運転技術セミナー）のご案内
 2026年12月03日
 令和９年度いわて希望応援ファンド地域活性化支援事業の公募について（令和９年1月2…
-2026年11月04日
-第4回ILC技術セミナー(26/12/1盛岡市)
 2026年10月23日
 産業情報いわて2026年10・11月号を発行しました
 2026年10月23日
@@ -64,8 +66,6 @@ ILC関連
 【9月16日(水)〆切 】令和８年度組込みシステム研修（名古屋大学eラーニング研…
 2026年08月28日
 産業情報いわて2026年8・9月号を発行しました
-2026年08月28日
-【10/8〜10】中日ビル「岩手県の観光と物産展」を開催します
 センターからのお知らせ一覧
 2026年12月18日
 先端大型加速器シンポジウム（27/1/15東京都）
@@ -132,9 +132,10 @@ DVD貸出
 - [（文字なし）](http://www.joho-iwate.or.jp/scho21)
 - [新型コロナウイルス感染症関連支援策（経済産業省）](https://www.meti.go.jp/covid-19/index.html)
 - [産業情報いわて10・11月号](https://www.joho-iwate.or.jp/wp/assets/uploads/2026/10/2026年1011月号.pdf)
+- [2026年12月28日 Webフォーム申込の一時停止について](https://www.joho-iwate.or.jp/news/17371)
+- [2026年12月22日 【令和９年１月29日(金)〆切】令和８年度 第２回 新規発注動向調査（ものづくり…](https://www.joho-iwate.or.jp/news/17242)
 - [2026年12月11日 第5回ILC技術セミナー(27/2/1盛岡市)](https://www.joho-iwate.or.jp/news/17264)
 - [2026年12月09日 【１月14日開催】実地研修（自動運転技術セミナー）のご案内](https://www.joho-iwate.or.jp/news/17247)
-- [2026年11月04日 第4回ILC技術セミナー(26/12/1盛岡市)](https://www.joho-iwate.or.jp/news/17021)
 - [2026年10月23日 令和８年度 自動車部品分解展示場見学研修の開催について](https://www.joho-iwate.or.jp/news/16955)
 - [2026年10月13日 【追加募集開始】令和８年度いわて産業人材奨学金返還支援候補者募集について](https://www.joho-iwate.or.jp/scho21)
 - [2026年10月09日 【配信期間10/7～1/29】令和８年度次世代自動車業界動向セミナー（オンデマン…](https://www.joho-iwate.or.jp/news/16837)
@@ -144,7 +145,6 @@ DVD貸出
 - [2026年09月28日 「岩手県よろず支援拠点の専門家の募集」のご案内](https://yorozu-iwate.go.jp/news/260729/)
 - [2026年09月11日 【9月16日(水)〆切 】令和８年度組込みシステム研修（名古屋大学eラーニング研…](https://www.joho-iwate.or.jp/news/16621)
 - [2026年08月28日 産業情報いわて2026年8・9月号を発行しました](https://www.joho-iwate.or.jp/wp/assets/uploads/2026/08/2026年89月号.pdf)
-- [2026年08月28日 【10/8〜10】中日ビル「岩手県の観光と物産展」を開催します](https://www.joho-iwate.or.jp/news/16537)
 - [センターからのお知らせ一覧](https://www.joho-iwate.or.jp/info-cat/center)
 - [2026年12月18日 先端大型加速器シンポジウム（27/1/15東京都）](https://www.joho-iwate.or.jp/wp/assets/uploads/2026/12/20270115ilc.pdf)
 - [2026年11月09日 【1/21(木)、22(金)】とうほく・北海道新パートナー／新事業創生展示会開催…](https://tohoku-hokkaido-mobility-expo.jp/)
@@ -187,6 +187,158 @@ DVD貸出
 </details>
 
 ## たどったページ
+
+### Webフォーム申込の一時停止について | いわて産業振興センター
+URL: https://www.joho-iwate.or.jp/news/17371
+
+```text
+相談したい
+（よろず支援相談）
+設備を導入したい
+(設備貸与制度他)
+取引を拡大したい
+(製造業受発注取引)
+I-SPARK
+(いわて半導体関連
+人材育成施設)
+人材育成したい
+（人材育成研修事業）
+助成を受けたい
+(ファンド事業)
+ILC関連
+デジタル化支援事業
+次世代自動車チャレンジ支援事業
+賛助会事業
+センターの各種事業
+次世代自動車チャレンジ支援事業
+いわて半導体関連人材育成施設
+地域産業デジタル化支援事業
+海外市場展開支援事業
+ILC関連
+いわて産業人材奨学金返還支援制度
+プロフェッショナル人材戦略拠点
+アパレル関連産業支援
+海外出願支援事業
+被災企業向け高度化スキーム貸付
+Webフォーム申込の一時停止について
+下記期間において、お問い合わせ・お申込みフォームを一時停止いたします。
+停止期間中のお申込みは、下記メールアドレスで受付をおこないます。
+停止期間：R8年12月28日（月）〜R9年1月4日（月）
+受付メールアドレスは下記のとおりになります。
+・当センターへのお問い合わせ　joho@joho-iwate.or.jp
+・プロフェッショナル人材戦略拠点
+プロ人材調査票及び副業・兼業人材調査票　pro@joho-iwate.or.jp
+・ILC関連　見学申込　joho＠joho-iwate.or.jp
+ご不便をおかけしますが、何卒よろしくお願いいたします。
+```
+
+<details><summary>ページ内のリンク</summary>
+
+- [（文字なし）](https://www.joho-iwate.or.jp/)
+- [アクセス](https://www.joho-iwate.or.jp/map)
+- [お問い合わせ](https://www.joho-iwate.or.jp/contact)
+- [経営相談](https://www.joho-iwate.or.jp/sodan)
+- [設備貸与](https://www.joho-iwate.or.jp/setsubi)
+- [受発注取引](https://www.joho-iwate.or.jp/torihiki)
+- [人材育成](https://www.joho-iwate.or.jp/kenshu)
+- [ファンド](https://www.joho-iwate.or.jp/fund)
+- [プロ人材](https://www.joho-iwate.or.jp/prof)
+- [相談したい （よろず支援相談）](http://www.joho-iwate.or.jp/sodan)
+- [I-SPARK (いわて半導体関連 人材育成施設)](https://www.joho-iwate.or.jp/i-spark)
+- [ILC関連](https://www.joho-iwate.or.jp/ilc)
+- [デジタル化支援事業](https://www.joho-iwate.or.jp/dx)
+- [次世代自動車チャレンジ支援事業](https://iwatemobi.meti.go.jp/mibi/)
+- [賛助会事業](https://www.joho-iwate.or.jp/sanjo)
+- [ホーム](https://www.joho-iwate.or.jp)
+- [お知らせ【センターからのお知らせ】](https://www.joho-iwate.or.jp/info-cat/center)
+- [海外市場展開支援事業](https://www.joho-iwate.or.jp/wp/assets/uploads/2022/02/a-2.pdf)
+- [いわて産業人材奨学金返還支援制度](http://www.joho-iwate.or.jp/scho21)
+- [プロフェッショナル人材戦略拠点](http://www.joho-iwate.or.jp/prof/)
+- [アパレル関連産業支援](https://www.joho-iwate.or.jp/apparel)
+- [海外出願支援事業](https://www.joho-iwate.or.jp/fipr)
+- [被災企業向け高度化スキーム貸付](https://www.joho-iwate.or.jp/hck)
+- [（文字なし）](https://www.joho-iwate.or.jp/news/17371)
+- [パンフレット](https://www.joho-iwate.or.jp/pamphlet/iipc.pdf)
+- [センターの沿革](https://www.joho-iwate.or.jp/ci/history.pdf)
+- [共催・後援等申込](https://www.joho-iwate.or.jp/iipckkm.doc)
+- [いわて産業振興センターについて（情報公開）](https://www.joho-iwate.or.jp/disclosure)
+
+</details>
+
+### 【令和９年１月29日(金)〆切】令和８年度 第２回 新規発注動向調査（ものづくり）への回答のお願い | いわて産業振興センター
+URL: https://www.joho-iwate.or.jp/news/17242
+
+```text
+相談したい
+（よろず支援相談）
+設備を導入したい
+(設備貸与制度他)
+取引を拡大したい
+(製造業受発注取引)
+I-SPARK
+(いわて半導体関連
+人材育成施設)
+人材育成したい
+（人材育成研修事業）
+助成を受けたい
+(ファンド事業)
+ILC関連
+デジタル化支援事業
+次世代自動車チャレンジ支援事業
+賛助会事業
+センターの各種事業
+次世代自動車チャレンジ支援事業
+いわて半導体関連人材育成施設
+地域産業デジタル化支援事業
+海外市場展開支援事業
+ILC関連
+いわて産業人材奨学金返還支援制度
+プロフェッショナル人材戦略拠点
+アパレル関連産業支援
+海外出願支援事業
+被災企業向け高度化スキーム貸付
+【令和９年１月29日(金)〆切】令和８年度 第２回 新規発注動向調査（ものづくり）への回答のお願い
+発注企業ご担当者　各位
+いわて産業振興センターでは、全国の企業様と岩手県内事業者との取引斡旋を目的として、新規発注動向調査の回答をお願いしております。
+回答用往復はがきを送付させていただいておりますが、こちらのWebページからも回答が可能となっておりますので、ご協力のほどお願い申し上げます。
+なお、往復はがきが送付されていない企業様で、岩手県内の企業に発注する可能性がある場合も、こちらから回答にご協力いただけますと幸いです。
+【いわて産業振興センター】新規発注動向調査R8 ② – Google フォーム
+問い合わせ先　ものづくり振興部　担当　吉田　浩平　電話 019-631-3822
+```
+
+<details><summary>ページ内のリンク</summary>
+
+- [（文字なし）](https://www.joho-iwate.or.jp/)
+- [アクセス](https://www.joho-iwate.or.jp/map)
+- [お問い合わせ](https://www.joho-iwate.or.jp/contact)
+- [経営相談](https://www.joho-iwate.or.jp/sodan)
+- [設備貸与](https://www.joho-iwate.or.jp/setsubi)
+- [受発注取引](https://www.joho-iwate.or.jp/torihiki)
+- [人材育成](https://www.joho-iwate.or.jp/kenshu)
+- [ファンド](https://www.joho-iwate.or.jp/fund)
+- [プロ人材](https://www.joho-iwate.or.jp/prof)
+- [相談したい （よろず支援相談）](http://www.joho-iwate.or.jp/sodan)
+- [I-SPARK (いわて半導体関連 人材育成施設)](https://www.joho-iwate.or.jp/i-spark)
+- [ILC関連](https://www.joho-iwate.or.jp/ilc)
+- [デジタル化支援事業](https://www.joho-iwate.or.jp/dx)
+- [次世代自動車チャレンジ支援事業](https://iwatemobi.meti.go.jp/mibi/)
+- [賛助会事業](https://www.joho-iwate.or.jp/sanjo)
+- [ホーム](https://www.joho-iwate.or.jp)
+- [お知らせ【センターからのお知らせ】](https://www.joho-iwate.or.jp/info-cat/center)
+- [海外市場展開支援事業](https://www.joho-iwate.or.jp/wp/assets/uploads/2022/02/a-2.pdf)
+- [いわて産業人材奨学金返還支援制度](http://www.joho-iwate.or.jp/scho21)
+- [プロフェッショナル人材戦略拠点](http://www.joho-iwate.or.jp/prof/)
+- [アパレル関連産業支援](https://www.joho-iwate.or.jp/apparel)
+- [海外出願支援事業](https://www.joho-iwate.or.jp/fipr)
+- [被災企業向け高度化スキーム貸付](https://www.joho-iwate.or.jp/hck)
+- [【いわて産業振興センター】新規発注動向調査R8 ② – Google フォーム](https://docs.google.com/forms/d/1TNYA0yU32KTx82gJPc8oxtX6Z_sooRSJXNkWUis4zuY/edit)
+- [（文字なし）](https://www.joho-iwate.or.jp/news/17242)
+- [パンフレット](https://www.joho-iwate.or.jp/pamphlet/iipc.pdf)
+- [センターの沿革](https://www.joho-iwate.or.jp/ci/history.pdf)
+- [共催・後援等申込](https://www.joho-iwate.or.jp/iipckkm.doc)
+- [いわて産業振興センターについて（情報公開）](https://www.joho-iwate.or.jp/disclosure)
+
+</details>
 
 ### 第5回ILC技術セミナー(27/2/1盛岡市) | いわて産業振興センター
 URL: https://www.joho-iwate.or.jp/news/17264
@@ -396,115 +548,6 @@ E-mail：iwatemobi@iwatemobi.meti.go.jp
 - [自動運転技術セミナー 参加申込フォーム](https://forms.gle/xtqzpPXJ3HT2JTU87)
 - [案内チラシ](https://www.joho-iwate.or.jp/wp/assets/uploads/2026/12/11-自動運転技術セミナーチラシ.pdf)
 - [（文字なし）](https://www.joho-iwate.or.jp/news/17247)
-- [パンフレット](https://www.joho-iwate.or.jp/pamphlet/iipc.pdf)
-- [センターの沿革](https://www.joho-iwate.or.jp/ci/history.pdf)
-- [共催・後援等申込](https://www.joho-iwate.or.jp/iipckkm.doc)
-- [いわて産業振興センターについて（情報公開）](https://www.joho-iwate.or.jp/disclosure)
-
-</details>
-
-### 第4回ILC技術セミナー(26/12/1盛岡市) | いわて産業振興センター
-URL: https://www.joho-iwate.or.jp/news/17021
-
-```text
-相談したい
-（よろず支援相談）
-設備を導入したい
-(設備貸与制度他)
-取引を拡大したい
-(製造業受発注取引)
-I-SPARK
-(いわて半導体関連
-人材育成施設)
-人材育成したい
-（人材育成研修事業）
-助成を受けたい
-(ファンド事業)
-ILC関連
-デジタル化支援事業
-次世代自動車チャレンジ支援事業
-賛助会事業
-センターの各種事業
-次世代自動車チャレンジ支援事業
-いわて半導体関連人材育成施設
-地域産業デジタル化支援事業
-海外市場展開支援事業
-ILC関連
-いわて産業人材奨学金返還支援制度
-プロフェッショナル人材戦略拠点
-アパレル関連産業支援
-海外出願支援事業
-被災企業向け高度化スキーム貸付
-第4回ILC技術セミナー(26/12/1盛岡市)
-会場参加を締切りました。アーカイブ配信は引き続き申込可能です。
-いわて加速器関連産業研究会
-では、加速器関連産業参入促進支援の一環として、下記のとおり、
-岩手医科大学
-と共同で第4回ILC技術セミナーを開催することといたしました。
-ご多忙の折とは存じますが、ぜひご参加下さいますようご案内申し上げます。
-※終了後、WEB上でセミナーのアーカイブをご覧いただけます
-（
-同時配信はありません。
-URLはお申込みいただいた方へお知らせします）。研究会会員でなくても、また個人の方でもお申し込み可能です。お気軽にお申し込みください。
-開催日時　令和8年12月1日（火）13:30～15:25（予定）
-開催場所
-プラザおでって(盛岡市)2階大会議室
-（盛岡市）
-プログラム
-13:30～13:35
-開会挨拶 岩手医科大学 理事（研究担当）・副学長  仲 哲治氏
-13:35～14:30
-講演「
-放射光・AIで拓くいわて発の革新的創薬の取り組み
-」
-【講師】岩手医科大学 薬学部薬科学講座構造生物薬学分野 教授 阪本 泰光氏
-14:35～15:05
-講演「
-TOLICのライフサイエンス機器・産業集積化への取組み
-」
-【講師】（株）アイカムス・ラボ、（株）TOLIMS 代表取締役 片野 圭二氏
-15:05～15:20
-講話「
-ますます重要になる医工理連携
-」
-【講師】高エネルギー加速器研究機構 名誉教授 吉岡 正和氏
-15:20～15:25
-閉会挨拶 いわて加速器関連産業研究会　会長　水戸谷　剛
-15:25
-閉会
-申込はこちらから
-・問い合わせ先…いわて加速器関連産業研究会事務局（いわて産業振興センター産学連携部）
-TEL019-631-3825 joho ＠ joho-iwate.or.jp
-```
-
-<details><summary>ページ内のリンク</summary>
-
-- [（文字なし）](https://www.joho-iwate.or.jp/)
-- [アクセス](https://www.joho-iwate.or.jp/map)
-- [お問い合わせ](https://www.joho-iwate.or.jp/contact)
-- [経営相談](https://www.joho-iwate.or.jp/sodan)
-- [設備貸与](https://www.joho-iwate.or.jp/setsubi)
-- [受発注取引](https://www.joho-iwate.or.jp/torihiki)
-- [人材育成](https://www.joho-iwate.or.jp/kenshu)
-- [ファンド](https://www.joho-iwate.or.jp/fund)
-- [プロ人材](https://www.joho-iwate.or.jp/prof)
-- [相談したい （よろず支援相談）](http://www.joho-iwate.or.jp/sodan)
-- [I-SPARK (いわて半導体関連 人材育成施設)](https://www.joho-iwate.or.jp/i-spark)
-- [ILC関連](https://www.joho-iwate.or.jp/ilc)
-- [デジタル化支援事業](https://www.joho-iwate.or.jp/dx)
-- [次世代自動車チャレンジ支援事業](https://iwatemobi.meti.go.jp/mibi/)
-- [賛助会事業](https://www.joho-iwate.or.jp/sanjo)
-- [ホーム](https://www.joho-iwate.or.jp)
-- [お知らせ【センターからのお知らせ】](https://www.joho-iwate.or.jp/info-cat/center)
-- [海外市場展開支援事業](https://www.joho-iwate.or.jp/wp/assets/uploads/2022/02/a-2.pdf)
-- [いわて産業人材奨学金返還支援制度](http://www.joho-iwate.or.jp/scho21)
-- [プロフェッショナル人材戦略拠点](http://www.joho-iwate.or.jp/prof/)
-- [アパレル関連産業支援](https://www.joho-iwate.or.jp/apparel)
-- [海外出願支援事業](https://www.joho-iwate.or.jp/fipr)
-- [被災企業向け高度化スキーム貸付](https://www.joho-iwate.or.jp/hck)
-- [プラザおでって(盛岡市)2階大会議室](https://www.odette.or.jp/plaza-odette/)
-- [（文字なし）](https://www.joho-iwate.or.jp/wp/assets/uploads/2026/11/r8_4ilc.pdf)
-- [（文字なし）](https://www.joho-iwate.or.jp/news/17021)
 - [パンフレット](https://www.joho-iwate.or.jp/pamphlet/iipc.pdf)
 - [センターの沿革](https://www.joho-iwate.or.jp/ci/history.pdf)
 - [共催・後援等申込](https://www.joho-iwate.or.jp/iipckkm.doc)
@@ -1067,127 +1110,6 @@ Reskill科目受講 | enPiT-Reskill Emb リカレント教育 | 文部科学省�
 - [概要 | enPiT-Reskill Emb リカレント教育 | 文部科学省「成長分野を支える情報技術人材の育成拠点の形成」採択事業 – 組込みシステム技術者のための技術展開力育成プログラム](https://enpit-emb.nces.i.nagoya-u.ac.jp/enpit-reskill-emb/overview/index.html)
 - [Reskill科目受講 | enPiT-Reskill Emb リカレント教育 | 文部科学省「成長分野を支える情報技術人材の育成拠点の形成」採択事業 – 組込みシステム技術者のための技術展開力育成プログラム](https://enpit-emb.nces.i.nagoya-u.ac.jp/enpit-reskill-emb/subject/index.html)
 - [（文字なし）](https://www.joho-iwate.or.jp/news/16621)
-- [パンフレット](https://www.joho-iwate.or.jp/pamphlet/iipc.pdf)
-- [センターの沿革](https://www.joho-iwate.or.jp/ci/history.pdf)
-- [共催・後援等申込](https://www.joho-iwate.or.jp/iipckkm.doc)
-- [いわて産業振興センターについて（情報公開）](https://www.joho-iwate.or.jp/disclosure)
-
-</details>
-
-### 【10/8〜10】中日ビル「岩手県の観光と物産展」を開催します | いわて産業振興センター
-URL: https://www.joho-iwate.or.jp/news/16537
-
-```text
-相談したい
-（よろず支援相談）
-設備を導入したい
-(設備貸与制度他)
-取引を拡大したい
-(製造業受発注取引)
-I-SPARK
-(いわて半導体関連
-人材育成施設)
-人材育成したい
-（人材育成研修事業）
-助成を受けたい
-(ファンド事業)
-ILC関連
-デジタル化支援事業
-次世代自動車チャレンジ支援事業
-賛助会事業
-センターの各種事業
-次世代自動車チャレンジ支援事業
-いわて半導体関連人材育成施設
-地域産業デジタル化支援事業
-海外市場展開支援事業
-ILC関連
-いわて産業人材奨学金返還支援制度
-プロフェッショナル人材戦略拠点
-アパレル関連産業支援
-海外出願支援事業
-被災企業向け高度化スキーム貸付
-【10/8〜10】中日ビル「岩手県の観光と物産展」を開催します
-愛知県名古屋市の中日ビルにて、岩手県内の食品事業者、工芸事業者９社と共同で物産展を開催します。
-お近くにお住まいの方は、是非とも足をお運びください。
-物産展概要
-物産展名：中日ビル「岩手県の観光と物産展」
-日　　時：２０２６年１０月８日(木)～１０日(土) 午前10時～午後5時
-場　　所：
-中日ビル５F全国センター広場（名古屋市中区栄四丁目１番１号）
-５階フロアマップ
-共同出展企業９社（あいうえお順）
-大井漁業部
-氷頭
-久慈琥珀
-ミラーペンダント
-さいとう製菓
-かもめの玉子
-佐々木製菓
-名代　三色せんべい
-大黒醤油
-ひえ味噌
-竹屋製菓
-黒豆ケーキ
-びはんコーポレーション
-山田の醤油
-藤原養蜂場
-日本在来種みつばちの蜂蜜
-特産品ぷらざ
-らら・いわて
-国産サバのオリーブオイル漬け
-主催
-岩手県、いわての物産展等実行員会
-後援
-愛知県、名古屋市、名古屋商工会議所　（R8.8.28現在）
-問合せ・アポイント先
-岩手県産株式会社
-営業部営業課　山本
-Tel：019-637-9676
-Fax：019-638-6890
-（公財）いわて産業振興センター
-産業支援部　東
-Tel：019-631-3823
-Fax：019-631-3830
-E-mail：joho@joho-iwate.or.jp
-```
-
-<details><summary>ページ内のリンク</summary>
-
-- [（文字なし）](https://www.joho-iwate.or.jp/)
-- [アクセス](https://www.joho-iwate.or.jp/map)
-- [お問い合わせ](https://www.joho-iwate.or.jp/contact)
-- [経営相談](https://www.joho-iwate.or.jp/sodan)
-- [設備貸与](https://www.joho-iwate.or.jp/setsubi)
-- [受発注取引](https://www.joho-iwate.or.jp/torihiki)
-- [人材育成](https://www.joho-iwate.or.jp/kenshu)
-- [ファンド](https://www.joho-iwate.or.jp/fund)
-- [プロ人材](https://www.joho-iwate.or.jp/prof)
-- [相談したい （よろず支援相談）](http://www.joho-iwate.or.jp/sodan)
-- [I-SPARK (いわて半導体関連 人材育成施設)](https://www.joho-iwate.or.jp/i-spark)
-- [ILC関連](https://www.joho-iwate.or.jp/ilc)
-- [デジタル化支援事業](https://www.joho-iwate.or.jp/dx)
-- [次世代自動車チャレンジ支援事業](https://iwatemobi.meti.go.jp/mibi/)
-- [賛助会事業](https://www.joho-iwate.or.jp/sanjo)
-- [ホーム](https://www.joho-iwate.or.jp)
-- [お知らせ【センターからのお知らせ】](https://www.joho-iwate.or.jp/info-cat/center)
-- [海外市場展開支援事業](https://www.joho-iwate.or.jp/wp/assets/uploads/2022/02/a-2.pdf)
-- [いわて産業人材奨学金返還支援制度](http://www.joho-iwate.or.jp/scho21)
-- [プロフェッショナル人材戦略拠点](http://www.joho-iwate.or.jp/prof/)
-- [アパレル関連産業支援](https://www.joho-iwate.or.jp/apparel)
-- [海外出願支援事業](https://www.joho-iwate.or.jp/fipr)
-- [被災企業向け高度化スキーム貸付](https://www.joho-iwate.or.jp/hck)
-- [中日ビル５F全国センター広場（名古屋市中区栄四丁目１番１号）](https://chunichi-building.jp/access/)
-- [５階フロアマップ](https://chunichi-building.jp/shop/floor/5f/)
-- [大井漁業部](https://www.ooigyogyoubu.com/)
-- [久慈琥珀](https://www.kuji.co.jp/)
-- [さいとう製菓](https://saitoseika.co.jp/)
-- [佐々木製菓](https://www.sasaki-seika.com/)
-- [大黒醤油](https://daikoku-soy.com/)
-- [竹屋製菓](https://www.e-takeya.net/)
-- [びはんコーポレーション](https://yamadabihan.jp/)
-- [藤原養蜂場](https://fujiwara-yoho.co.jp/)
-- [特産品ぷらざ](https://www.iwatekensan.co.jp/shop/)
-- [（文字なし）](https://www.joho-iwate.or.jp/news/16537)
 - [パンフレット](https://www.joho-iwate.or.jp/pamphlet/iipc.pdf)
 - [センターの沿革](https://www.joho-iwate.or.jp/ci/history.pdf)
 - [共催・後援等申込](https://www.joho-iwate.or.jp/iipckkm.doc)

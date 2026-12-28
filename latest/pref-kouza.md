@@ -1,6 +1,6 @@
 # 岩手県（イベント・講座）
 
-取得日時：2026-12-21 09:18 JST
+取得日時：2026-12-28 09:49 JST
 一覧URL：https://www.pref.iwate.jp/event/kouza/
 
 ## 一覧ページ
@@ -13,6 +13,7 @@ URL: https://www.pref.iwate.jp/event/kouza/
 ページ番号1001812
 印刷
 大きな文字で印刷
+未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～
 令和8年度北いわて生成AI活用実践研修
 岩手県人口減少対策フォーラムin三陸
 岩手県人口減少対策フォーラムin北いわて
@@ -118,6 +119,7 @@ AI実装促進に向けたキックオフセミナー
 - [（文字なし）](https://twitter.com/intent/tweet?text=%E8%AC%9B%E5%BA%A7%E3%83%BB%E8%AC%9B%E6%BC%94%E4%BC%9A%ef%bd%9c%E5%B2%A9%E6%89%8B%E7%9C%8C&url=https%3A%2F%2Fwww.pref.iwate.jp%2Fevent%2Fkouza%2Findex.html)
 - [（文字なし）](https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.pref.iwate.jp%2Fevent%2Fkouza%2Findex.html&t=%E8%AC%9B%E5%BA%A7%E3%83%BB%E8%AC%9B%E6%BC%94%E4%BC%9A%ef%bd%9c%E5%B2%A9%E6%89%8B%E7%9C%8C)
 - [（文字なし）](https://line.me/R/msg/text/?%E8%AC%9B%E5%BA%A7%E3%83%BB%E8%AC%9B%E6%BC%94%E4%BC%9A%ef%bd%9c%E5%B2%A9%E6%89%8B%E7%9C%8C%0d%0ahttps%3A%2F%2Fwww.pref.iwate.jp%2Fevent%2Fkouza%2Findex.html)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -398,6 +400,249 @@ URL: https://www.pref.iwate.jp/event/index.html
 
 </details>
 
+### 岩手県 - 未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～
+URL: https://www.pref.iwate.jp/event/kouza/1104202.html
+
+```text
+未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～
+ページ番号1104202
+更新日
+令和8年12月23日
+印刷
+大きな文字で印刷
+イベントカテゴリ：
+歴史・文化・芸術
+講座・講演会
+開催日
+令和9年2月7日（日曜日）
+開催時間
+午後2時
+から
+午後4時
+まで
+（受付開始　午後1時15分）
+開催場所
+アートホテル盛岡　3階　鳳凰の間（盛岡市大通3丁目3-18）
+内容
+1　主催者挨拶
+岩手県知事　達増　拓也
+2　報　　　告
+「新しい岩手県史編さんの方向性」
+報告者：岩手県史の在り方検討懇話会 会長 (盛岡大学 名誉教授) 　熊谷 常正 氏
+3　講　　　演
+「史料を集めて読み解き、歴史を伝える―新たな岩手県史の編さん開始に当たって－」
+講　師：東京大学史料編纂所 所長　尾上 陽介 氏
+申し込み
+事前申し込みが必要です。
+下記のいずれかの方法により、お申し込み下さい。
+（1）QRコード：チラシのQRコードを読み取り、必要事項を入力して下さい。
+（2）メール：件名を「講演会 参加申込」とし、本文に所属・氏名（ふりがな）・連絡先等を記載し、下記アドレスに送信して下さい。
+【送信先アドレス：AH0008@pref.iwate.jp】
+（3）FAX：上記（1）または（2）による申込が難しい場合、件名を「講演会 参加申込」とし、本文に所属・氏名（ふりがな）・連絡先等を記載し、下記FAX番号に送信して下さい。
+【FAX番号：019-629-6229】
+申し込み締切日：令和9年1月20日（水曜日）
+参加申込フォーム
+（外部リンク）
+定員
+150名程度
+申込制（先着）
+費用
+不要
+主催
+岩手県
+添付ファイル
+【周知用チラシ】未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～（2／7(日)開催） （PDF 1.1MB）
+イベント情報をiPhone・iPad端末のカレンダーに取り込めます。
+現在、Googleカレンダーの取り込みができない不具合が生じています。これは、Googleの仕様の変更によるもので、復旧時期については未定です。ご迷惑をおかけして申し訳ございません。
+カレンダーへの取り込みについて説明を読む
+PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が必要です。お持ちでない方は
+アドビシステムズ社のサイト（新しいウィンドウ）
+からダウンロード（無料）してください。
+このページに関する
+お問い合わせ
+総務部
+行政経営推進課　行財政企画担当
+〒020-8570　岩手県盛岡市内丸10-1
+電話番号：019-629-6888　ファクス番号：019-629-6229
+お問い合わせは専用フォームをご利用ください。
+```
+
+<details><summary>ページ内のリンク</summary>
+
+- [エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。](https://www.pref.iwate.jp/event/kouza/1104202.html)
+- [（文字なし）](https://www.pref.iwate.jp/)
+- [サイトマップ](https://www.pref.iwate.jp/sitemap.html)
+- [文字サイズ・配色の変更](https://www.pref.iwate.jp/about/site/usability.html)
+- [English](https://translate.google.com/translate?hl=en&sl=ja&tl=en&u=https://www.pref.iwate.jp/event/kouza/1104202.html)
+- [中文（简体字）](https://translate.google.com/translate?hl=zh-CN&sl=ja&tl=zh-CN&u=https://www.pref.iwate.jp/event/kouza/1104202.html)
+- [中文（繁體字）](https://translate.google.com/translate?hl=zh-TW&sl=ja&tl=zh-TW&u=https://www.pref.iwate.jp/event/kouza/1104202.html)
+- [한국어](https://translate.google.com/translate?hl=ko&sl=ja&tl=ko&u=https://www.pref.iwate.jp/event/kouza/1104202.html)
+- [ページ番号検索](https://www.pref.iwate.jp/about/site/idsearch.html)
+- [使い方](https://www.pref.iwate.jp/about/site/search.html)
+- [県政情報 トップ](https://www.pref.iwate.jp/kensei/index.html)
+- [岩手県プロフィール](https://www.pref.iwate.jp/kensei/profile/index.html)
+- [広聴広報](https://www.pref.iwate.jp/kensei/kouchoukouhou/index.html)
+- [入札・コンペ・公募情報](https://www.pref.iwate.jp/kensei/nyuusatsu/index.html)
+- [採用・資格](https://www.pref.iwate.jp/kensei/saiyou/index.html)
+- [人事](https://www.pref.iwate.jp/kensei/jinji/index.html)
+- [予算](https://www.pref.iwate.jp/kensei/yosan/index.html)
+- [県法規集・県報・宗教法人・行政手続・不服審査](https://www.pref.iwate.jp/kensei/houkikenpou/index.html)
+- [情報公開・個人情報保護](https://www.pref.iwate.jp/kensei/jouhoukoukai/index.html)
+- [公文書管理](https://www.pref.iwate.jp/kensei/1059746/index.html)
+- [県税（けんぜいねっと）](https://www.pref.iwate.jp/kensei/zei/index.html)
+- [管財・庁舎管理](https://www.pref.iwate.jp/kensei/kanzai/index.html)
+- [政策](https://www.pref.iwate.jp/kensei/seisaku/index.html)
+- [ILC推進](https://www.pref.iwate.jp/kensei/ilc/index.html)
+- [いわて県民計画（2019～2028）](https://www.pref.iwate.jp/kensei/seisaku/suishin/1018014/index.html)
+- [行政経営](https://www.pref.iwate.jp/kensei/gyoseikeiei/index.html)
+- [審議会](https://www.pref.iwate.jp/kensei/shingikai/index.html)
+- [統計情報](https://www.pref.iwate.jp/kensei/toukei/index.html)
+- [各種手続](https://www.pref.iwate.jp/kensei/tetsuzuki/index.html)
+- [くらし・環境 トップ](https://www.pref.iwate.jp/kurashikankyou/index.html)
+- [保健・福祉全般](https://www.pref.iwate.jp/kurashikankyou/hokenfukushi/index.html)
+- [医療](https://www.pref.iwate.jp/kurashikankyou/iryou/index.html)
+- [子育て](https://www.pref.iwate.jp/kurashikankyou/kosodate/index.html)
+- [福祉](https://www.pref.iwate.jp/kurashikankyou/fukushi/index.html)
+- [安全・安心](https://www.pref.iwate.jp/kurashikankyou/anzenanshin/index.html)
+- [住まい・建築・土地](https://www.pref.iwate.jp/kurashikankyou/kenchiku/index.html)
+- [NPO・ボランティア・協働](https://www.pref.iwate.jp/kurashikankyou/npo/index.html)
+- [地域振興](https://www.pref.iwate.jp/kurashikankyou/chiiki/index.html)
+- [移住定住](https://www.pref.iwate.jp/kurashikankyou/1021252/index.html)
+- [青少年育成・男女共同](https://www.pref.iwate.jp/kurashikankyou/seishounendanjo/index.html)
+- [消費生活](https://www.pref.iwate.jp/kurashikankyou/shouhiseikatsu/index.html)
+- [自然](https://www.pref.iwate.jp/kurashikankyou/shizen/index.html)
+- [地球温暖化対策・脱炭素](https://www.pref.iwate.jp/kurashikankyou/gx/index.html)
+- [環境](https://www.pref.iwate.jp/kurashikankyou/kankyou/index.html)
+- [産業・雇用 トップ](https://www.pref.iwate.jp/sangyoukoyou/index.html)
+- [農林水産業一般](https://www.pref.iwate.jp/sangyoukoyou/nourinsuisan/index.html)
+- [農業](https://www.pref.iwate.jp/sangyoukoyou/nougyou/index.html)
+- [林業](https://www.pref.iwate.jp/sangyoukoyou/ringyou/index.html)
+- [水産業](https://www.pref.iwate.jp/sangyoukoyou/suisan/index.html)
+- [農業農村整備](https://www.pref.iwate.jp/sangyoukoyou/nouson/index.html)
+- [ものづくり産業](https://www.pref.iwate.jp/sangyoukoyou/monozukuri/index.html)
+- [産業振興](https://www.pref.iwate.jp/sangyoukoyou/sangyoushinkou/index.html)
+- [観光産業](https://www.pref.iwate.jp/sangyoukoyou/kankou/index.html)
+- [雇用・労働](https://www.pref.iwate.jp/sangyoukoyou/koyouroudou/index.html)
+- [県土づくり トップ](https://www.pref.iwate.jp/kendozukuri/index.html)
+- [県土整備総合](https://www.pref.iwate.jp/kendozukuri/kendoseibi/index.html)
+- [道路](https://www.pref.iwate.jp/kendozukuri/douro/index.html)
+- [交通](https://www.pref.iwate.jp/kendozukuri/koutsuu/index.html)
+- [港湾・空港](https://www.pref.iwate.jp/kendozukuri/kouwankuukou/index.html)
+- [河川・砂防・土砂災害](https://www.pref.iwate.jp/kendozukuri/kasensabou/index.html)
+- [都市計画・下水道](https://www.pref.iwate.jp/kendozukuri/toshigesui/index.html)
+- [建設業](https://www.pref.iwate.jp/kendozukuri/kensetsu/index.html)
+- [教育・文化 トップ](https://www.pref.iwate.jp/kyouikubunka/index.html)
+- [教育](https://www.pref.iwate.jp/kyouikubunka/kyouiku/index.html)
+- [生涯学習](https://www.pref.iwate.jp/kyouikubunka/shougaigakushuu/index.html)
+- [文化・芸術](https://www.pref.iwate.jp/kyouikubunka/bunka/index.html)
+- [国際・多文化共生](https://www.pref.iwate.jp/kyouikubunka/kokusai/index.html)
+- [スポーツ・健康](https://www.pref.iwate.jp/kyouikubunka/sports/index.html)
+- [岩手の3つの世界遺産](https://www.pref.iwate.jp/kyouikubunka/1059148/index.html)
+- [震災復興 トップ](https://www.pref.iwate.jp/shinsaifukkou/index.html)
+- [復興の動き](https://www.pref.iwate.jp/shinsaifukkou/fukkounougoki/index.html)
+- [安全の確保](https://www.pref.iwate.jp/shinsaifukkou/anzen/index.html)
+- [暮らしの再建](https://www.pref.iwate.jp/shinsaifukkou/saiken/index.html)
+- [なりわいの再生](https://www.pref.iwate.jp/shinsaifukkou/nariwai/index.html)
+- [未来のための伝承・発信](https://www.pref.iwate.jp/shinsaifukkou/densho/index.html)
+- [復興計画等](https://www.pref.iwate.jp/shinsaifukkou/fukkoukeikaku/index.html)
+- [復興委員会](https://www.pref.iwate.jp/shinsaifukkou/fukkoiinkai/index.html)
+- [復興特区](https://www.pref.iwate.jp/shinsaifukkou/fukkoutokku/index.html)
+- [支援する](https://www.pref.iwate.jp/shinsaifukkou/shien/index.html)
+- [市町村情報](https://www.pref.iwate.jp/shinsaifukkou/shichouson/index.html)
+- [トップページ](https://www.pref.iwate.jp/index.html)
+- [イベント・募集](https://www.pref.iwate.jp/event/index.html)
+- [講座・講演会](https://www.pref.iwate.jp/event/kouza/index.html)
+- [参加申込フォーム （外部リンク）](https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?prevorigin=shell&origin=NeoPortalPage&subpage=design&id=Jn7HjgZND0uw4gmqIKg6Bv6DeEa-_KxKo_F-UlzcVbBUNElVNlVOMkcwV1NaQjg5TkdRRjIyMzM5RS4u)
+- [【周知用チラシ】未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～（2／7(日)開催） （PDF 1.1MB）](https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/104/202/promotional_flyer_final.pdf)
+- [カレンダーへの取り込みについて説明を読む](https://www.pref.iwate.jp/about/site/eventinput/index.html)
+- [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
+- [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C01170301)
+- [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
+- [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
+- [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
+- [「水産業を守る」政策パッケージ及びALPS処理水の損害賠償請求に係る説明会の開催について](https://www.pref.iwate.jp/event/kouza/1077712.html)
+- [【盛岡市】令和6年度女性活躍推進セミナー～アンコンシャス・バイアスの解消に向けて～](https://www.pref.iwate.jp/event/kouza/1075509.html)
+- [令和8年度岩手県捕獲の担い手研修会の開催について](https://www.pref.iwate.jp/event/kouza/1076314.html)
+- [サイクルツーリズム講演会の開催](https://www.pref.iwate.jp/event/kouza/1062227.html)
+- [インバウンド受入のためのセミナーを実施します](https://www.pref.iwate.jp/event/kouza/1059986.html)
+- [「第10回グリーンILCセミナー」の参加者を募集します](https://www.pref.iwate.jp/kensei/ilc/1066880/1061472.html)
+- [令和5年度岩手県ヤングケアラー支援セミナー](https://www.pref.iwate.jp/event/kouza/1068980.html)
+- [令和6年度岩手県ヤングケアラー支援セミナー](https://www.pref.iwate.jp/event/kouza/1078290.html)
+- [令和7年度岩手県ヤングケアラー支援セミナー](https://www.pref.iwate.jp/event/kouza/1091833.html)
+- [令和8年度岩手県ヤングケアラー支援セミナー](https://www.pref.iwate.jp/event/kouza/1100879.html)
+- [AI実装促進に向けたキックオフセミナー](https://www.pref.iwate.jp/event/kouza/1026097.html)
+- [岩手日報インバウンドセミナー](https://www.pref.iwate.jp/event/kouza/1022205.html)
+- [令和7年公益通報者保護法の改正内容に関する説明会（事業者等用）](https://www.pref.iwate.jp/event/kouza/1090415.html)
+- [いわて防災情報](https://iwate-bousai.my.salesforce-sites.com/)
+- [イベント](https://www.pref.iwate.jp/event_calendar.html)
+- [クマ](https://www.pref.iwate.jp/kurashikankyou/shizen/yasei/1049881/1056087.html)
+- [ふるさと納税](https://www.pref.iwate.jp/kensei/seisaku/furusato.html)
+- [移住](https://www.pref.iwate.jp/kurashikankyou/1021252/1019670.html)
+- [組織から探す](https://www.pref.iwate.jp/soshiki/index.html)
+- [直通電話番号一覧](https://www.pref.iwate.jp/soshiki/tel/index.html)
+- [岩手県庁へのアクセス](https://www.pref.iwate.jp/kensei/profile/1000663.html)
+- [県庁舎のご案内](https://www.pref.iwate.jp/kensei/kanzai/kenchou/index.html)
+- [施設案内](https://www.pref.iwate.jp/shisetsu/index.html)
+- [いわてけんキッズページ](https://www.pref.iwate.jp/kids/index.html)
+- [各振興局のご案内](https://www.pref.iwate.jp/kensei/kanzai/shinkoukyoku/index.html)
+- [盛岡広域振興局](https://www.pref.iwate.jp/morioka/index.html)
+- [県南広域振興局](https://www.pref.iwate.jp/kennan/index.html)
+- [沿岸広域振興局](https://www.pref.iwate.jp/engan/index.html)
+- [県北広域振興局](https://www.pref.iwate.jp/kenpoku/index.html)
+- [県外事務所](https://www.pref.iwate.jp/kengai/index.html)
+- [医療局](https://www.pref.iwate.jp/iryoukyoku/index.html)
+- [企業局](https://www.pref.iwate.jp/kigyoukyoku/index.html)
+- [公安委員会・県警本部](https://www.pref.iwate.jp/kenkei/index.html)
+- [各種委員会](https://www.pref.iwate.jp/iinkai/index.html)
+- [広聴広報課ツイッター](https://twitter.com/pref_iwate)
+- [岩手県公式動画チャンネル（YouTube）](https://www.youtube.com/user/prefiwate)
+- [パスポート・旅券](https://www.pref.iwate.jp/kensei/tetsuzuki/passport/index.html)
+- [パブリック・コメント](https://www.pref.iwate.jp/public_comment/index.html)
+- [様式ダウンロード](https://s-kantan.jp/pref-iwate-d/downloadForm/downloadFormList_initDisplay.action)
+- [岩手県道路情報提供サービス](http://www.douro.com/)
+- [電子申請・届出サービス](https://www.pref.iwate.jp/kensei/seisaku/jouhouka/1053777/1055840/1012017.html)
+- [ペイジーを利用した電子納付](https://www.pref.iwate.jp/kensei/tetsuzuki/1102069/noufu/index.html)
+- [いわてデジタルマップ](https://www.sonicweb-asp.jp/iwate)
+- [いわてユニバーサルデザイン電子マップ](http://igis.pref.iwate.jp/udmap/)
+- [岩手県オープンデータサイト](https://www.pref.iwate.jp/opendata/1000081/index.html)
+- [県への御意見・御提言の受付](https://www.pref.iwate.jp/kensei/kouchoukouhou/teigen/1000810.html)
+- [相談窓口](https://www.pref.iwate.jp/soudan/index.html)
+- [生活相談](https://www.pref.iwate.jp/shinsaifukkou/saiken/soudan/index.html)
+- [岩手県福祉総合相談センター](https://www.pref.iwate.jp/fukushisoudan/index.html)
+- [教育相談窓口一覧](https://www.pref.iwate.jp/soudan/1002080.html)
+- [岩手県宮古児童相談所](https://www.pref.iwate.jp/kurashikankyou/kosodate/kikan/miyako/index.html)
+- [岩手県一関児童相談所](https://www.pref.iwate.jp/kurashikankyou/kosodate/kikan/ichinoseki/index.html)
+- [消費生活相談窓口・問い合わせ先](https://www.pref.iwate.jp/soudan/1002085.html)
+- [労働相談（岩手県労働委員会）](https://www.pref.iwate.jp/iinkai/roudou/index.html)
+- [県営建設工事入札](https://www.pref.iwate.jp/kensei/nyuusatsu/kouji/index.html)
+- [建設関連業務入札](https://www.pref.iwate.jp/kensei/nyuusatsu/gyoumu/index.html)
+- [物品入札](https://www.pref.iwate.jp/kensei/nyuusatsu/buppin/index.html)
+- [IT関連入札](https://www.pref.iwate.jp/kensei/nyuusatsu/it/index.html)
+- [コンペ](https://www.pref.iwate.jp/kensei/nyuusatsu/compe/index.html)
+- [その他入札情報](https://www.pref.iwate.jp/kensei/nyuusatsu/sonota/index.html)
+- [その他公募情報](https://www.pref.iwate.jp/kensei/nyuusatsu/1010807/index.html)
+- [補助・融資](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/index.html)
+- [ふるさと振興部](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/1012245/index.html)
+- [文化スポーツ部](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/1012253/index.html)
+- [環境生活部](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/kankyo/index.html)
+- [保健福祉部](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/hokenfukushi/index.html)
+- [商工労働観光部](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/shoko/index.html)
+- [農林水産部](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/nourin/index.html)
+- [県土整備部](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/kendoseibi/index.html)
+- [復興防災部](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/1012306/index.html)
+- [企業局](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/1012308/index.html)
+- [教育委員会事務局](https://www.pref.iwate.jp/kensei/tetsuzuki/hojo/kyouiku/index.html)
+- [県内各市町村](https://www.pref.iwate.jp/kensei/profile/links/1000665.html)
+- [個人情報の取り扱い](https://www.pref.iwate.jp/about/privacy.html)
+- [ウェブアクセシビリティ](https://www.pref.iwate.jp/about/accessibility/accessibility.html)
+- [サイトの利用ガイド](https://www.pref.iwate.jp/about/site/howtouse.html)
+- [リンクについて](https://www.pref.iwate.jp/about/link.html)
+- [（文字なし）](https://www.library.pref.iwate.jp/)
+- [（文字なし）](https://www.ima.or.jp/)
+- [（文字なし）](https://www2.pref.iwate.jp/~hp0910/index.html)
+
+</details>
+
 ### 岩手県 - 令和8年度北いわて生成AI活用実践研修
 URL: https://www.pref.iwate.jp/event/kouza/1100259.html
 
@@ -529,6 +774,7 @@ URL: https://www.pref.iwate.jp/event/kouza/1100259.html
 - [講座・講演会](https://www.pref.iwate.jp/event/kouza/index.html)
 - [カレンダーへの取り込みについて説明を読む](https://www.pref.iwate.jp/about/site/eventinput/index.html)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C02240101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
 - [「水産業を守る」政策パッケージ及びALPS処理水の損害賠償請求に係る説明会の開催について](https://www.pref.iwate.jp/event/kouza/1077712.html)
@@ -762,6 +1008,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [カレンダーへの取り込みについて説明を読む](https://www.pref.iwate.jp/about/site/eventinput/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C02020701)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
 - [「水産業を守る」政策パッケージ及びALPS処理水の損害賠償請求に係る説明会の開催について](https://www.pref.iwate.jp/event/kouza/1077712.html)
@@ -996,6 +1243,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [カレンダーへの取り込みについて説明を読む](https://www.pref.iwate.jp/about/site/eventinput/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C02020701)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [「水産業を守る」政策パッケージ及びALPS処理水の損害賠償請求に係る説明会の開催について](https://www.pref.iwate.jp/event/kouza/1077712.html)
@@ -1228,6 +1476,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [カレンダーへの取り込みについて説明を読む](https://www.pref.iwate.jp/about/site/eventinput/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C01310101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -1473,6 +1722,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [カレンダーへの取り込みについて説明を読む](https://www.pref.iwate.jp/about/site/eventinput/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C05010101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -1721,6 +1971,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [カレンダーへの取り込みについて説明を読む](https://www.pref.iwate.jp/about/site/eventinput/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C03160401)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -1948,6 +2199,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [カレンダーへの取り込みについて説明を読む](https://www.pref.iwate.jp/about/site/eventinput/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C10100101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -2206,6 +2458,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [食の多様性への対応セミナー（応用編） チラシ （PDF 1010.9KB）](https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/059/986/ouyou.pdf)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C04040101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -2679,6 +2932,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [岩手県ヤングケアラー支援体制強化事業](https://www.pref.iwate.jp/kurashikankyou/fukushi/jidou/1003877/1060184/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C03590101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -2917,6 +3171,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [岩手県ヤングケアラー支援体制強化事業](https://www.pref.iwate.jp/kurashikankyou/fukushi/jidou/1003877/1060184/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C03590101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -3157,6 +3412,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [岩手県ヤングケアラー支援体制強化事業](https://www.pref.iwate.jp/kurashikankyou/fukushi/jidou/1003877/1060184/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C03590101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -3403,6 +3659,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [岩手県ヤングケアラー支援体制強化事業](https://www.pref.iwate.jp/kurashikankyou/fukushi/jidou/1003877/1060184/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C03590101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -3614,6 +3871,7 @@ AI実装促進に向けたキックオフセミナー
 - [講座・講演会](https://www.pref.iwate.jp/event/kouza/index.html)
 - [開催チラシ （PPT 229.3KB）](https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/026/097/kaisaichirasi.pptx)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C04010101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -3848,6 +4106,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [カレンダーへの取り込みについて説明を読む](https://www.pref.iwate.jp/about/site/eventinput/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C04040101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)
@@ -4092,6 +4351,7 @@ PDFファイルをご覧いただくには、「Adobe（R） Reader（R）」が
 - [カレンダーへの取り込みについて説明を読む](https://www.pref.iwate.jp/about/site/eventinput/index.html)
 - [アドビシステムズ社のサイト（新しいウィンドウ）](http://get.adobe.com/jp/reader/)
 - [お問い合わせは専用フォームをご利用ください。](https://www.pref.iwate.jp/cgi-bin/contacts/C02050101)
+- [未来へつなぐいわての歴史講演会～新しい岩手県史編さんキックオフイベント～](https://www.pref.iwate.jp/event/kouza/1104202.html)
 - [令和8年度北いわて生成AI活用実践研修](https://www.pref.iwate.jp/event/kouza/1100259.html)
 - [岩手県人口減少対策フォーラムin三陸](https://www.pref.iwate.jp/event/kouza/1089274.html)
 - [岩手県人口減少対策フォーラムin北いわて](https://www.pref.iwate.jp/event/kouza/1102632.html)

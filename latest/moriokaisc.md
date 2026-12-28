@@ -1,6 +1,6 @@
 # 盛岡市産業支援センター
 
-取得日時：2026-12-21 09:18 JST
+取得日時：2026-12-28 09:49 JST
 一覧URL：https://www.moriokaisc.jp/category/news/
 
 ## 一覧ページ

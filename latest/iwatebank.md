@@ -1,6 +1,6 @@
 # 岩手銀行
 
-取得日時：2026-12-21 09:18 JST
+取得日時：2026-12-28 09:49 JST
 一覧URL：https://www.iwatebank.co.jp/
 
 ## 一覧ページ
@@ -422,19 +422,26 @@ English
 のお客さま
 ログイン
 重要なお知らせ
+2026年12月23日
+【注意喚起】ニセ警察詐欺にご注意ください
+重要なお知らせ
+2026年12月22日
+【重要】スマートフォンのOSを最新の状態にしてご利用ください
+重要なお知らせ
 2026年10月19日
 【10月19日更新】「岩手銀行」「いわぎんデビットカード」をかたるフィッシングSMS（ショートメッセージ）にご注意ください
 重要なお知らせ
 2026年09月16日
 【9月17日更新】サポート詐欺・不審アプリによる不正送金にご注意ください！
-重要なお知らせ
 2026年08月10日
 法人口座の不正利用に関する注意喚起について
-重要なお知らせ
 2025年12月19日
 不正利用被害に関する重要な注意喚起とお願い
+重要なお知らせを見る
 いわぎんからの
 お知らせ
+年末年始の窓口営業について
+年末年始のATMの営業について
 【本人確認の厳格化】ソラ支店の新規口座開設における本人確認方法の変更について
 【ご注意ください】特殊詐欺の被害が大幅に増加しています
 インターネットバンキングを悪用した犯罪にご注意ください
@@ -495,6 +502,7 @@ iDeCo（個人型確定拠出年金）
 ブランドデビットカード
 もっと見る
 おすすめTOPICS
+いわぎんマネーガイド
 10代、20代の方へ
 はじめてのいわぎん
 金融商品仲介についてはこちら
@@ -504,49 +512,56 @@ WEB完結ローン
 サポート
 キャンペーン情報
 ニュースリリース
-2026年12月07日
-2026年12月07日
-セミナー・相談会
-「いわて親子応援企業共創プロジェクト」企業向け子育て支援セミナー開催について
-PDF
-PDF
-2026年12月07日
-2026年12月07日
+2026年12月25日
+2026年12月25日
 商品・サービス
-「星の王子さまフランス版発刊80周年記念コイン」の取次委託販売の実施について
-2026年12月07日
-2026年12月07日
+円預金金利の改定について
+PDF
+PDF
+2026年12月24日
+2026年12月24日
+商品・サービス
+震災時元本免除特約付き融資「バックアップ・プラン」の実行について
+PDF
+PDF
+2026年12月24日
+2026年12月24日
 SDGs
-「いわぎんSDGs私募債」（寄付貢献型私募債）の引受けおよび寄贈式の開催について（株式会社株式会社藤森測量設計）
+「いわぎん脱炭素経営支援サービス」による脱炭素宣言書の策定について（共栄運輸株式会社）
 PDF
 PDF
-2026年12月04日
-2026年12月04日
+2026年12月24日
+2026年12月24日
 商品・サービス
-「いわぎん脱炭素応援ローン」の実行について（キタノトーヨー住器有限会社）
+「いわぎん脱炭素応援ローン」の実行について（有限会社寿工業）
 PDF
 PDF
-2026年12月01日
-2026年12月01日
-キャンペーン
-目的預金 貯蓄プラスキャンペーンの実施について
+2026年12月24日
+2026年12月24日
+商品・サービス
+「〈いわぎん〉寄付型定期預金」にかかる寄付金の贈呈式について
 PDF
 PDF
 ニュースリリース一覧
 お知らせ
+2026年12月28日
+2026年12月28日
+法人キャッシュカードによる振込限度額変更のお知らせ
+PDF
+PDF
 2026年11月21日
 2026年11月21日
 当行Eメールの利用再開について
 2026年11月20日
 2026年11月20日
 当行Eメールの利用停止について
-2026年11月02日
-2026年11月02日
-「いわぎんカードローン〈エルパス〉規定」の改定について
-PDF
-PDF
 お知らせ一覧
 IR情報
+2026年12月23日
+2026年12月23日
+連結子会社の合併および商号変更について
+PDF
+PDF
 2026年11月24日
 2026年11月24日
 企業・IR
@@ -554,11 +569,6 @@ IR情報
 2026年11月12日
 2026年11月12日
 第145期中間配当に関する取締役会決議のお知らせ
-PDF
-PDF
-2026年11月12日
-2026年11月12日
-2027年3月期第2四半期（中間期）決算のお知らせ
 PDF
 PDF
 IR情報一覧
@@ -748,10 +758,14 @@ COPYRIGHT © THE BANK OF IWATE, LIMITED. ALL RIGHTS RESERVED.
 - [口座開設](https://www.iwatebank.co.jp/business/corporate_account.html)
 - [移動する](https://www.daiwa.jp/products/fund/?id_subnav_fund)
 - [移動する](http://www.daiwa.jp/market/stock/jp/?ric=8345.T)
+- [2026年12月23日 【注意喚起】ニセ警察詐欺にご注意ください](https://www.iwatebank.co.jp/20261223_scam.html)
+- [2026年12月22日 【重要】スマートフォンのOSを最新の状態にしてご利用ください](https://www.iwatebank.co.jp/update.html)
 - [2026年10月19日 【10月19日更新】「岩手銀行」「いわぎんデビットカード」をかたるフィッシングSMS（ショートメッセージ）にご注意ください](https://www.iwatebank.co.jp/important-notice/sms_1.html)
 - [2026年09月16日 【9月17日更新】サポート詐欺・不審アプリによる不正送金にご注意ください！](https://www.iwatebank.co.jp/important-notice/post_25.html)
 - [2026年08月10日 法人口座の不正利用に関する注意喚起について](https://www.iwatebank.co.jp/important-notice/post_24.html)
 - [2025年12月19日 不正利用被害に関する重要な注意喚起とお願い](https://www.iwatebank.co.jp/attention_hojin_ib.html)
+- [年末年始の窓口営業について](https://www.iwatebank.co.jp/branch/holiday_business-hours.html)
+- [年末年始のATMの営業について](https://www.iwatebank.co.jp/branch/holiday_business-hours_atm.html)
 - [【本人確認の厳格化】ソラ支店の新規口座開設における本人確認方法の変更について](https://www.iwatebank.co.jp/sora_identification.html)
 - [【ご注意ください】特殊詐欺の被害が大幅に増加しています](https://www.iwatebank.co.jp/202609_phonefraud.html)
 - [インターネットバンキングを悪用した犯罪にご注意ください](https://www.iwatebank.co.jp/warning_phishingwebsite_2.html)
@@ -763,6 +777,7 @@ COPYRIGHT © THE BANK OF IWATE, LIMITED. ALL RIGHTS RESERVED.
 - [初回登録](https://www.iwatebank.co.jp/personal/service/internetbanking/application_flow.html)
 - [ログイン](https://www.0123.houjinportal.anser.ne.jp/)
 - [いわぎんアプリ](https://www.iwatebank.co.jp/personal/service/appbanking/index.html)
+- [いわぎんマネーガイド](https://www.iwatebank.co.jp/money-guide/index.html)
 - [10代、20代の方へ はじめてのいわぎん](https://www.iwatebank.co.jp/special/hajimete/)
 - [来店不要！ WEB完結ローン](https://www.iwatebank.co.jp/personal/loan/webloan/)
 - [（文字なし）](https://www.iwatebank.co.jp/202610_lpass.html)
@@ -770,18 +785,18 @@ COPYRIGHT © THE BANK OF IWATE, LIMITED. ALL RIGHTS RESERVED.
 - [（文字なし）](https://www.iwatebank.co.jp/iwagin_wintercp2026.html)
 - [（文字なし）](https://www.iwatebank.co.jp/202612_mokutekicp.html)
 - [（文字なし）](https://www2.cr.mufg.jp/newsplus/campaign/c01/20181206_1.html)
-- [「いわて親子応援企業共創プロジェクト」企業向け子育て支援セミナー開催について PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261207_child.pdf)
-- [「星の王子さまフランス版発刊80周年記念コイン」の取次委託販売の実施について](https://www.iwatebank.co.jp/coin_prince80_26.html)
-- [「いわぎんSDGs私募債」（寄付貢献型私募債）の引受けおよび寄贈式の開催について（株式会社株式会社藤森測量設計） PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261207_sdgs.pdf)
-- [「いわぎん脱炭素応援ローン」の実行について（キタノトーヨー住器有限会社） PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261204_decarbonization.pdf)
-- [目的預金 貯蓄プラスキャンペーンの実施について PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261201_campaign_2.pdf)
+- [円預金金利の改定について PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261225_rate.pdf)
+- [震災時元本免除特約付き融資「バックアップ・プラン」の実行について PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261224_BackupPlan.pdf)
+- [「いわぎん脱炭素経営支援サービス」による脱炭素宣言書の策定について（共栄運輸株式会社） PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261224_decarbms.pdf)
+- [「いわぎん脱炭素応援ローン」の実行について（有限会社寿工業） PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261224_decarbonization.pdf)
+- [「〈いわぎん〉寄付型定期預金」にかかる寄付金の贈呈式について PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261224_donationdepo.pdf)
 - [ニュースリリース一覧](https://www.iwatebank.co.jp/news/)
+- [法人キャッシュカードによる振込限度額変更のお知らせ PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261228_transferlimit.pdf)
 - [当行Eメールの利用再開について](https://www.iwatebank.co.jp/20261121_email.html)
 - [当行Eメールの利用停止について](https://www.iwatebank.co.jp/20261120_email.html)
-- [「いわぎんカードローン〈エルパス〉規定」の改定について PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261102_lpass.pdf)
 - [お知らせ一覧](https://www.iwatebank.co.jp/bank_news/)
+- [連結子会社の合併および商号変更について PDF PDF](https://www.iwatebank.co.jp/assets/pdf/20261223_subsidiary2.pdf)
 - [第145期中間配当に関する取締役会決議のお知らせ PDF PDF](https://www.iwatebank.co.jp/assets/pdf/pr261112_interim-dividend.pdf)
-- [2027年3月期第2四半期（中間期）決算のお知らせ PDF PDF](https://www.iwatebank.co.jp/assets/pdf/pr20261112_interim_settlement.pdf)
 - [IR情報一覧](https://www.iwatebank.co.jp/ir_news/)
 - [規定一覧](https://www.iwatebank.co.jp/regulation/)
 - [サイトマップ](https://www.iwatebank.co.jp/sitemap/)
@@ -800,11 +815,6 @@ COPYRIGHT © THE BANK OF IWATE, LIMITED. ALL RIGHTS RESERVED.
 - [当行が加盟する信用情報機関について](https://www.iwatebank.co.jp/credit_information.html)
 - [利益相反管理方針](https://www.iwatebank.co.jp/conflict_of_interest.html)
 - [電子決済等代行業者との連携及び協働について](https://www.iwatebank.co.jp/electronic_settlement_list.html)
-- [金銭債権等と預金等との誤認防止について](https://www.iwatebank.co.jp/risk_note.html)
-- [カスタマーハラスメントへの対応方針](https://www.iwatebank.co.jp/customer_harassment_policy.html)
-- [サイバーセキュリティ基本方針](https://www.iwatebank.co.jp/cybersecurity_policy.html)
-- [銀行代理業のお取扱いについて](https://www.iwatebank.co.jp/bank_agency.html)
-- [AIポリシー](https://www.iwatebank.co.jp/ai_policy.html)
 
 </details>
 
@@ -1244,6 +1254,7 @@ English
 第二の人生。元気にゆとりある生活を送るためには、前もった準備をしておきましょう。
 相続・贈与
 大切なご家族のために、大切な資産を争うことなく遺す準備をしましょう。
+いわぎんマネーガイドはこちら
 店舗・Webで
 相談する
 岩手銀行なら
@@ -1436,6 +1447,7 @@ COPYRIGHT © THE BANK OF IWATE, LIMITED. ALL RIGHTS RESERVED.
 - [マイホーム 人生最大の買い物。 生活費を圧迫しないようにしっかりと計画を持って購入しましょう。](https://www.iwatebank.co.jp/personal/life_event/house.html)
 - [セカンドライフ 第二の人生。元気にゆとりある生活を送るためには、前もった準備をしておきましょう。](https://www.iwatebank.co.jp/personal/life_event/retirement.html)
 - [相続・贈与 大切なご家族のために、大切な資産を争うことなく遺す準備をしましょう。](https://www.iwatebank.co.jp/personal/life_event/descent.html)
+- [（文字なし）](https://www.iwatebank.co.jp/money-guide/card-loan/index.html)
 - [規定一覧](https://www.iwatebank.co.jp/regulation/)
 - [サイトマップ](https://www.iwatebank.co.jp/sitemap/)
 - [サイトのご利用にあたって](https://www.iwatebank.co.jp/sitepolicy.html)
@@ -2254,155 +2266,3 @@ COPYRIGHT © THE BANK OF IWATE, LIMITED. ALL RIGHTS RESERVED.
 - [ネット・アプリで完結！ いわぎんのカードローン 申込みは こちら](https://iwatebank.my.salesforce-sites.com/loanapp/termsInfo?loantype=cardloan&appcategory)
 
 </details>
-
-### https://www.iwatebank.co.jp/assets/pdf/20261207_child.pdf
-URL: https://www.iwatebank.co.jp/assets/pdf/20261207_child.pdf
-（PDF）
-
-```text
-NEWS RELEASE 
- ２０２ ６年１２月７日 
-株式会社岩手銀 行 
- 
-「いわて親子応援企業共創プロジェクト」企業向け子育て支援セミナー開催について 
-家族も会社も幸せになる～共育て時代の組織づくり～ 
- 
-岩手銀行（頭取：岩山徹）は、manorda いわて株式会社と共催で、企業向けの子育て
-支援セミナーを開催します。 
-本セミナーは、当行が取組む「いわて親子応援企業共創プロジェクト」の一環として開
-催するものです。同プロジェクトでは、地域の企業や自治体、支援団体などとの共創を通
-じて、企業による子ども・子育て支援の取組みを後押しし、地域全体で子どもや子育て家
-庭を支える仕組みづくりを目指しています。 
-本セミナーでは、仕事と育児の両立を個人任せにせず、職場全体で支え合う組織づくり
-について考えます。子育て支援の取組みは、社員の働きやすさや人材の定着・採用に加
-え、社員の力を生かした事業成長、企業規模の拡大、売上の向上にもつながることが期待
-されます。 
-当行は、令和 8 年度「『こどもとともに成長する企業』構想推進事業」において、「こ
-どもまんなかリーディングバンク」として採択されました。地域の多様な主体との連携を
-進めるとともに行内でも仕事と育児の両立を支援する職場環境づくりに取組んでいます。
-本プロジェクトを通じて、企業の取組みと地域のつながりを育み、持続可能な地域社会の
-実現を目指します。 
-記 
-開催内容 
-項  目 内    容 
-日  時 2026 年 12 月 11 日（金）13:30～15:45（受付 13:00～） 
-会  場 岩手銀行 9 階 大会議室（盛岡市中央通 1 丁目 2 番 3 号） 
-内  容 基調講演、パネルディスカッション 
-申込締切 2026 年 12 月 9 日（水） 
-申込方法 添付チラシの二次元コードからお申し込みください 
-※会場に駐車場はございません。近隣の有料駐車場をご利用ください。 
-以 上 
-【本件に関するお問い合わせ先】 
-地域貢献部 下舘、大沢  電話：019－623－1111（代表） 
-Ϗδωε։ൃ෦
-ʣ
-˔ɹ˔ࣾ
-˔ख
-˔ݝ
-ΈϑΥʔϜ
-Έ͍ͩ͘͞ɻ
-Έํ๏
-র͍ͩ͘͞ɻ
-ʹ͍ͭͯ ɿ IUUQTXXXJXBUFCBOLDPKQQFSTPOBM@JOGPSNBUJPO@QSPUFDUJPOIUNM
-ʹ͍ͭͯ ɿ IUUQTXXXNBOPSEBJXBUFDPKQQSJWBDZIUNM
-ʹ͍ͭͯ ɿ IUUQTDPNQBOZJXBUFOQDPKQQSJWBDZ
-༻͍ͩ͘͞ɻ
-ΈకΊ੾Γʜ೔ ʢਫʣ
-͚
- ʙɹۚʗ
-৔ॴʗ
-˔
-ࣨٞ߸
-һҰਓͻͱ
-ࣾ
-͑·͠ΐ͏ɻ
-͍ΘͯϥΠϑΩϟϦΞϥϘ୅දɻ ΩϟϦΞίϯαϧλϯτͳͲ
-ܗ
-ҭͯʹ
-ͷཱ྆΍ɺ
-ફతͳϫʔΫ
-୅ʹ͓͍ͯɺ Ո଒ΈΜͳ͕
-Ͱաͤ͝ΔϥΠϑσβΠϯΛఏҊ͍ͯ͠Δɻ
-ࢯࢠ 
-ࢯ
-ࢯ
-ࢣߨ
-ࢯ
-ͯɺ
-ͰϦϙʔλʔ΍ ʮ͓͹ΜͰ͢
-ʹϑϦʔ
-఺ʹɺ ςϨϏ ɾ ϥδ
-छΠϕϯ
-ݧܦ
-Λੜ͔͠ɺ ֆຊηϥϐετͱͯ͠ಡΈฉ͔ͤʹ΋औΓ૊Ήɻ
-ҭͯʹฃಆதɻ
-ࢯࢠ
-ύωϦετ
-ɿ 
- ɿ 
-։ɹɹձ
-ดɹɹձ
- ɿ 
-ୈ̍෦  ɿ 
-ʣ
-໿෼
-ୈ̎෦ ໿෼ ɿ 
-ύωϧσΟεΧογϣϯ
-λΠϜεέδϡʔϧ
-ɿ ʙ ʢ໿෼ʣ
-ͷಋೖͰ৬৔͸Ͳ͏มΘͬͨ ʁ
-಺ͷมԽ
-ྫɺ
-͏৬৔ͮ͘Γʹ͍ͭͯ
-΋
-ͤʹͳΔ
-୅ͷ
-૊৫ͮ͘Γ
-΋
-ͤʹͳΔ
-୅ͷ
-૊৫ͮ͘Γ
-ςʔϚ
-೥
-```
-
-### https://www.iwatebank.co.jp/assets/pdf/20261207_sdgs.pdf
-URL: https://www.iwatebank.co.jp/assets/pdf/20261207_sdgs.pdf
-（PDF）
-
-```text
-NEWS RELEASE 
-２０２ ６年１２月７日 
-株式会社岩手銀 行 
-「いわぎんＳＤＧｓ私募債」 （寄付貢献型私募債）の引受けおよび寄贈式の開催について 
-（ 株式会社 藤森 測量 設計 ） 
-岩手銀行（頭取 岩山 徹）では、株式会社藤森測量設計（代表取締役 小倉 利之）が発
-行した「いわぎんＳＤＧｓ私募債」を引受けし、当行が受取る私募債発行手数料の一部を
-もとに、日本赤十字社岩手県支部に対し、下記のとおり寄贈しましたのでお知らせいたし
-ます。 
-今後も本商品を通じて、お取引先企業とともに地域貢献および地方創生の推進に取組ん
-で参ります。 
-記 
-１．私募債の内容 
-発 行 企業 株式会社藤森測量設計 代表取締役 小倉 利之 
-本 社 岩手県久慈市新井田４－１３－１ 
-保 証 当行１００％保証 発行 額 ５０百万円 
-発行 日 ２０２６年７月２７日（月） 期 間 ５年 
-資 金 使途 長期運転資金 
-関連するＳＤＧｓのゴール 
-     
- 
-発行企業の概要 
-⚫ 当社は１９７２年１２月１８日創業の建設測量・地質調査の企業です。工事測量を
-通じて地域企業や市民に信頼される企業として創業５５年を迎えます。 
-⚫ ＩＳＯ９００１：２０１５認証、いわて女性活躍認定企業の認定など、地域の安全
-安心と社会資本整備に貢献している企業です。 
-２．寄贈式の内容 
-開 催 日時 ２０２６年１２月４日（金）  
-寄贈 先 日本赤十字社岩手県支部 
-開 催 場所 同支部事務所 
-寄 付 金額 １００，０００円 
-以 上 
-【本件に関するお問い合わせ先】 
-営業戦略部 法人企画グループ 電話：019－623－1111
-```

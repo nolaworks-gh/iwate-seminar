@@ -1,6 +1,6 @@
 # 岩手県工業技術センター
 
-取得日時：2026-12-21 09:18 JST
+取得日時：2026-12-28 09:49 JST
 一覧URL：https://www2.pref.iwate.jp/~kiri/
 
 ## 一覧ページ
@@ -186,6 +186,10 @@ URL: https://www5.pref.iwate.jp/~kiri/news.php?cat=1
 1
 2
 » 次へ
+2026年12月21日
+セミナー
+「デジタル式万能材料試験機講習会」開催のご案内
+岩手県工業技術センターでは、公益財団法人JKAの補助により、デジタル式万能材料試験機を最新の機種に更新し、令和９年１月から供用を開始いたします。つきましては、「デジタル式万能材料試験機」に関する講習...
 2026年11月16日
 セミナー
 IIRI DESIGN LAB（De.i）デザインセミナー
@@ -222,10 +226,6 @@ IIRI DESIGN LAB（De.i）デザインセミナー
 セミナー
 IIRI DESIGN LAB（De.i）「漆工技術の活用拡大及び他産業との連携促進講座」を開催いたします
 【日　時】●第１回　セミナー「漆工技術と他産業連携のコトづくり」令和８年10月５日（月）13:30～17:00●第２回　ワークショップ① 発散編「コトを実現するためのアイデア展開」10月26日（月）13:30～17:00●第３回...
-2026年7月6日
-セミナー
-※定員に達したため募集終了　技術講習会「デジタルはじめの一歩！市販デジタルツールの活用体験会 in 北上」開催の御案内
-時下ますます御清祥のこととお喜び申し上げます。さて、この度、県内企業のデジタル化・ＤＸ導入支援のため、技術講習会を開催いたします。本講習会は、市販のデジタルツールを実際に操作しながら学ぶハンズオン...
 1
 2
 » 次へ
@@ -293,6 +293,7 @@ FAX: 019-635-0311
 - [1](https://www5.pref.iwate.jp/~kiri/news.php?page=1&cat=1)
 - [2](https://www5.pref.iwate.jp/~kiri/news.php?page=2&cat=1)
 - [セミナー](https://www5.pref.iwate.jp/~kiri/news.php?cat=1)
+- [「デジタル式万能材料試験機講習会」開催のご案内 岩手県工業技術センターでは、公益財団法人JKAの補助により、デジタル式万能材料試験機を最新の機種に更新し、令和９年１月から供用を開始いたします。つきましては、「デジタル式万能材料試験機」に関する講習...](https://www5.pref.iwate.jp/~kiri/news-detail.php?id=607)
 - [IIRI DESIGN LAB（De.i）デザインセミナー 地域産業×デザイン～取組み事例と中川政七商店『地産地匠アワード』説明会」を開催します！【日 時】令和８年11月27日(金) 14：00～16：30 ※受付は13時30分から【場 所】岩手県工業技術センター 中ホール（...](https://www5.pref.iwate.jp/~kiri/designlab/news-detail.php?id=265)
 - [「ワイヤー放電加工技術向上セミナー（第２回）」の御案内 時下ますます御清祥のこととお喜び申し上げます。さて、この度、ワイヤー放電加工技術向上セミナー（第２回）を開催いたします。本セミナーでは、最新のワイヤー放電加工機とＣＡＤ／ＣＡＭを用いて、設計・ツー...](https://www5.pref.iwate.jp/~kiri/news-detail.php?id=602)
 - [食産業におけるナノテラス利活用促進セミナー ～ナノの世界が照らす、食の可能性～ 巨大な顕微鏡と言われる次世代放射光施設NanoTerasu（ナノテラス）は、「おいしさと食品素材の関係」、「製法や保存方法による食味の違い」など、これまで目に見えなかった食品の構造や特性を科学的に捉えるこ...](https://www5.pref.iwate.jp/~kiri/news-detail.php?id=600)
@@ -302,7 +303,6 @@ FAX: 019-635-0311
 - [「金型加工における最新加工技術と生産性向上」セミナーの御案内 時下ますます御清祥のこととお喜び申し上げます。さて、この度、「金型加工における最新加工技術と生産性向上」セミナーを開催いたします。本セミナーではＣＡＤ/ＣＡＭを活用した生産性向上につながる設計方法、...](https://www5.pref.iwate.jp/~kiri/news-detail.php?id=593)
 - [「分析技術講習会（放射光、FT-IR、蛍光X線分析）」 ～放射光分析の産業応用例と，弊所保有機器（FT-IR・蛍光X線）のご紹介～ 開催の御案内 この度、岩手県工業技術センターでは「分析技術講習会（放射光、FT-IR、蛍光X線分析）～放射光分析の産業応用例と、弊所保有機器（FT-IR・蛍光X線）のご紹介～」を開催いたします。本講習会では、放射光による分...](https://www5.pref.iwate.jp/~kiri/news-detail.php?id=591)
 - [IIRI DESIGN LAB（De.i）「漆工技術の活用拡大及び他産業との連携促進講座」を開催いたします 【日 時】●第１回 セミナー「漆工技術と他産業連携のコトづくり」令和８年10月５日（月）13:30～17:00●第２回 ワークショップ① 発散編「コトを実現するためのアイデア展開」10月26日（月）13:30～17:00●第３回...](https://www5.pref.iwate.jp/~kiri/designlab/news-detail.php?id=260)
-- [※定員に達したため募集終了 技術講習会「デジタルはじめの一歩！市販デジタルツールの活用体験会 in 北上」開催の御案内 時下ますます御清祥のこととお喜び申し上げます。さて、この度、県内企業のデジタル化・ＤＸ導入支援のため、技術講習会を開催いたします。本講習会は、市販のデジタルツールを実際に操作しながら学ぶハンズオン...](https://www5.pref.iwate.jp/~kiri/news-detail.php?id=583)
 - [ものづくりイノベーションセンター ・EMC評価ラボ ・次世代ものづくりラボ](https://www2.pref.iwate.jp/~kiri/innovationcenter/index.html)
 - [（文字なし）](https://www2.pref.iwate.jp/~kiri/designlab/)
 - [職員採用情報](https://www2.pref.iwate.jp/~kiri/about/recruit.html)
@@ -346,6 +346,149 @@ URL: https://www2.pref.iwate.jp/~kiri/training/seminar/index.html
 <details><summary>ページ内のリンク</summary>
 
 - [こちらのページをご覧ください。](https://www5.pref.iwate.jp/~kiri/news.php?cat=1)
+
+</details>
+
+### 「デジタル式万能材料試験機講習会」開催のご案内｜岩手県工業技術センター
+URL: https://www5.pref.iwate.jp/~kiri/news-detail.php?id=607
+
+```text
+岩手県工業技術センターは県内のものづくりに関わる方々の技術支援を行っています
+岩手県内のものづくりに関わる方々の技術支援を行っています
+センターについて
+お問い合わせ
+アクセス
+センターに
+ついて
+お問い合わせ
+アクセス
+ホーム
+技術相談
+研究開発
+試験・分析
+機器・設備
+貸出
+人材育成
+情報発信
+技術相談
+研究開発
+試験・分析
+機器・設備貸出
+人材育成
+情報発信
+ホーム
+新着情報一覧
+セミナー
+「デジタル式万能材料試験機講習会」開催のご案内
+「デジタル式万能材料試験機講習会」開催のご案内
+2026年12月21日
+岩手県工業技術センターでは、公益財団法人JKAの補助により、デジタル式万能材料試験機を最新の機種に更新し、令和９年１月から
+供用を
+開始いたします。つきましては、「デジタル式万能材料試験機」に関する講習会を開催することとしましたのでご案内いたします。
+デジタル式万能材料試験機は、材料に引張・圧縮などの力を加え、強度や変形特性を評価する装置です。様々な製品・部材の品質確認や材料選定などに活用されています。本セミナーではデジタル式万能材料試験機の基礎解説に加え、試験片の取り付けから試験の実施までを体験いただけます。初めて装置を利用する方にもわかりやすい内容です。是非ご参加ください。
+日時　：令和９年１月22日（金）13時30分から16時まで
+場所　：岩手県工業技術センター　小ホール
+参加費：無料
+定員　：20名（先着順）
+対象者：県内に事業所を有する企業
+内容の詳細及び申込方法は以下をご覧ください。
+開催案内・参加申込書（PDF/562 KB）
+PDFファイル
+参加申込書（word/36 KB）
+ワードファイル（docx）
+戻る
+機器・設備貸出
+試験・分析
+ものづくりイノベーションセンター
+・EMC評価ラボ
+・次世代ものづくりラボ
+職員採用情報
+入札情報
+公開情報
+ページTOPへ
+ホーム
+センターについて
+お問い合わせ
+アクセス
+技術相談
+研究開発
+研究報告
+成果集
+技術ロードマップ
+保有知的財産
+試験・分析
+試験・分析一覧
+試験・分析のお申込
+加工・デザイン一覧
+加工・デザインのお申込
+機器・設備貸出
+機器貸出のお申込
+保有設備検索
+人材育成
+セミナー開催予定
+研究開発型人材育成
+研究会活動
+情報発信
+パンフレット（要覧）
+支援メニュー
+技術情報
+業務年報
+プレスリリース
+成果発表会
+一般公開
+顧客満足度調査
+見学のご案内
+〒020-0857
+岩手県盛岡市北飯岡2-4-25
+TEL: 019-635-1115
+FAX: 019-635-0311
+© Iwate Industrial Research Institute. All rights reserved.
+```
+
+<details><summary>ページ内のリンク</summary>
+
+- [（文字なし）](https://www2.pref.iwate.jp/~kiri/)
+- [センターについて](https://www2.pref.iwate.jp/~kiri/about/index.html)
+- [お問い合わせ](https://www2.pref.iwate.jp/~kiri/toiawase/index.html)
+- [アクセス](https://www2.pref.iwate.jp/~kiri/access/index.html)
+- [技術相談](https://www2.pref.iwate.jp/~kiri/support/index.html)
+- [研究開発](https://www2.pref.iwate.jp/~kiri/study/index.html)
+- [試験・分析](https://www2.pref.iwate.jp/~kiri/exam/index.html)
+- [機器・設備 貸出](https://www2.pref.iwate.jp/~kiri/facility/index.html)
+- [人材育成](https://www2.pref.iwate.jp/~kiri/training/index.html)
+- [情報発信](https://www2.pref.iwate.jp/~kiri/info/index.html)
+- [新着情報一覧](https://www5.pref.iwate.jp/~kiri/news.php)
+- [セミナー](https://www5.pref.iwate.jp/~kiri/news.php?cat=1)
+- [PDFファイル](https://www5.pref.iwate.jp/~kiri/pkobo_news/upload/607-1.pdf)
+- [ワードファイル（docx）](https://www5.pref.iwate.jp/~kiri/pkobo_news/upload/607-2.docx)
+- [ものづくりイノベーションセンター ・EMC評価ラボ ・次世代ものづくりラボ](https://www2.pref.iwate.jp/~kiri/innovationcenter/index.html)
+- [（文字なし）](https://www2.pref.iwate.jp/~kiri/designlab/)
+- [職員採用情報](https://www2.pref.iwate.jp/~kiri/about/recruit.html)
+- [入札情報](https://www5.pref.iwate.jp/~kiri/news.php?cat=2)
+- [公開情報](https://www2.pref.iwate.jp/~kiri/public_info/index.html)
+- [（文字なし）](https://www.youtube.com/channel/UCkPLglu_ajVIISi1_aYEmLw)
+- [ページTOPへ](https://www5.pref.iwate.jp/~kiri/news-detail.php?id=607)
+- [研究報告](https://www2.pref.iwate.jp/~kiri/study/report/index.html)
+- [成果集](https://www2.pref.iwate.jp/~kiri/study/newreport/index.html)
+- [技術ロードマップ](https://www2.pref.iwate.jp/~kiri/study/roadmap/roadmap.pdf)
+- [保有知的財産](https://www2.pref.iwate.jp/~kiri/study/chizai/index.html)
+- [試験・分析一覧](https://www2.pref.iwate.jp/~kiri/exam/bunseki/pdf/irai_tanka.pdf)
+- [試験・分析のお申込](https://www2.pref.iwate.jp/~kiri/exam/bunseki/order.html)
+- [加工・デザイン一覧](https://www2.pref.iwate.jp/~kiri/exam/kakou/index.html)
+- [加工・デザインのお申込](https://www2.pref.iwate.jp/~kiri/exam/kakou/order.html)
+- [機器貸出のお申込](https://www2.pref.iwate.jp/~kiri/facility/tool/index.html)
+- [保有設備検索](https://www5.pref.iwate.jp/~kiri/cgi-bin/search_top.cgi)
+- [研究開発型人材育成](https://www2.pref.iwate.jp/~kiri/training/pdf/kenkyu_jinzai_annai.pdf)
+- [研究会活動](https://www2.pref.iwate.jp/~kiri/training/kenkyukai/index.html)
+- [パンフレット（要覧）](https://www2.pref.iwate.jp/~kiri/info/handbook/pamphlet.pdf)
+- [支援メニュー](https://www2.pref.iwate.jp/~kiri/info/handbook/bsnss.pdf)
+- [技術情報](https://www2.pref.iwate.jp/~kiri/info/tech/index.html)
+- [業務年報](https://www2.pref.iwate.jp/~kiri/info/report/index.html)
+- [プレスリリース](https://www2.pref.iwate.jp/~kiri/info/pressrelease/index.html)
+- [成果発表会](https://www2.pref.iwate.jp/~kiri/info/symposium/index.html)
+- [一般公開](https://www2.pref.iwate.jp/~kiri/info/open/index.html)
+- [顧客満足度調査](https://www2.pref.iwate.jp/~kiri/info/questionary/index.html)
+- [見学のご案内](https://www2.pref.iwate.jp/~kiri/info/visitor/index.html)
 
 </details>
 
@@ -1435,87 +1578,5 @@ FAX: 019-635-0311
 - [一般公開](https://www2.pref.iwate.jp/~kiri/info/open/index.html)
 - [顧客満足度調査](https://www2.pref.iwate.jp/~kiri/info/questionary/index.html)
 - [見学のご案内](https://www2.pref.iwate.jp/~kiri/info/visitor/index.html)
-
-</details>
-
-### IIRI DESIGN LAB（De.i）「漆工技術の活用拡大及び他産業との連携促進講座」を開催いたします｜IIRI DESIGN LAB
-URL: https://www5.pref.iwate.jp/~kiri/designlab/news-detail.php?id=260
-
-```text
-HOME
-IIRI DESIGN LAB とは
-デザインの普及啓発
-商品開発支援
-研究開発
-HOME
-デザインの普及啓発
-デザインセミナー
-セミナー概要
-デザインの普及啓発
-デザインセミナー
-IIRI DESIGN LAB（De.i）
-「漆工技術の活用拡大及び他産業との連携促進講座」
-を開催いたします
-2026.08.20
-このたび、岩手県工業技術センターでは、岩手県の漆工技術者の皆様及び漆の利活用を検討している事業者の皆様を対象にセミナー及びワークショップを開催いたします。
-この講座は、漆工技術を軸とし、新たな商品展開や販路拡大に必要となる知識を得られると共に事業検討の機会になると考えます。
-ご多忙中とは存じますが、ぜひご出席ください。
-【日　時】
-●第１回　セミナー「漆工技術と他産業連携のコトづくり」
-令和８年10月５日（月）13:30～17:00
-●第２回　ワークショップ① 発散編「コトを実現するためのアイデア展開」
-令和８年10月26日（月）13:30～17:00
-●第３回　ワークショップ② 収束編「コトを実現するための協業展開」
-令和８年11月９日（月）13:30～17:00
-【場　所】
-岩手県工業技術センター　３階　中ホール（〒020－0857　岩手県盛岡市北飯岡2-4-25）
-【参加費】
-無料
-【定員】
-●第１回　セミナー　40名（セミナーのみの参加も可能です）
-●第２回・第３回　ワークショップ　各20名（第１回～第３回全ての参加を原則としますが、状況に応じてご相談ください）
-【対象者】
-漆工技術者および漆に関心がある事業者
-【内　容】
-●第１回　セミナー
-漆工と他産業の連携を見据え、他産地での活動・協業事例の紹介やその効果、デザインの活用について講演いただきます。
-講師：長野大学　地域経営学部、起業情報学部　石川義宗 教授
-●第２回　ワークショップ①〔発散編〕
-「漆工技術と他産業の連携に向けた個々の業務の視覚化と発信」をテーマにアイデア創出法を実践します。
-●第３回　ワークショップ②〔収束編〕
-第２回 ワークショップ① で発散させたアイデアを収束と、会場内でのアイデア共有から他産業連携への可能性を模索します。
-【申込方法】
-Eメールにて、次の事項を記入の上、申込先あてにお申込みください。
-・Eメールのタイトル：漆工技術の活用拡大及び他産業との連携促進講座申込
-・Eメールの本文：①氏名、②所属、③連絡先（電話番号またはメールアドレス）、④参加内容（セミナー参加　または　セミナー＆ワークショップ参加）　を記載してください。
-申込先 E-mail：iiri-design（アットマーク）pref.iwate.jp
-【申込期限】
-●第１回　セミナー：令和８年９月30日(水)
-●第２回・第３回　ワークショップ：令和８年10月21日(水)
-【問い合わせ】
-地方独立行政法人岩手県工業技術センター　産業デザイン部　永山
-〒020-0857　岩手県盛岡市北飯岡2-4-25
-TEL:019-635-1115、FAX:019-635-0311
-E-mail : iiri-design（アットマーク）pref.iwate.jp
-開催案内
-PDFファイル
-戻る
-019-635-1115（代表）
-CD0002@pref.iwate.jp
-地方独立行政法人岩手県工業技術センター
-デザインラボ
-〒020-0857 岩手県盛岡市北飯岡2-4-25 3F
-TEL: 019-635-1115（代表）
-FAX: 019-635-0311
-copyright(C) IIRI DESIGN LAB All Rights Reserved.
-```
-
-<details><summary>ページ内のリンク</summary>
-
-- [（文字なし）](https://www2.pref.iwate.jp/~kiri/designlab/index.html)
-- [（文字なし）](https://www2.pref.iwate.jp/~kiri/)
-- [HOME](https://www2.pref.iwate.jp/~kiri/designlab/)
-- [デザインセミナー](https://www5.pref.iwate.jp/~kiri/designlab/news-design-seminar.php)
-- [PDFファイル](https://www5.pref.iwate.jp/~kiri/designlab/pkobo_news/upload/260-2.pdf)
 
 </details>

@@ -1,6 +1,6 @@
 # いわてAI イベント一覧
 
-取得日時：2026-12-21 09:18 JST
+取得日時：2026-12-28 09:49 JST
 一覧URL：https://iwateai.com/events/
 
 ## 一覧ページ
@@ -131,14 +131,13 @@ HOME
 研修設計
 すべて
 業務改善
-230
+237
 研修設計
 10
 補助金
 25
 導入事例
 92
-New
 2026/12/8
 研修設計
 盛岡・岩手でAI導入支援・生成AI研修を頼める会社の一覧
@@ -146,7 +145,7 @@ New
 いわてAI編集部
 2026/8/7
 研修設計
-岩手の接客業のカスハラ対策×AI｜2026年10月義務化への備え方
+岩手の接客業のカスハラ対策×AI｜10月に義務化・企業がやること
 2026年10月1日、カスタマーハラスメント対策が全事業主の法的義務に。岩手の宿泊・飲食・小売業が今から準備すべき方針・相談窓口・対応マニュアルの作り方をAI活用で解説します。
 いわてAI編集部
 2026/6/11
@@ -200,12 +199,12 @@ AI研修前に決める利用ルール完全ガイド｜入力禁止情報・確
 - [セミナー・イベント](https://iwateai.com/events/)
 - [お問い合わせ](https://iwateai.com/contact/)
 - [（文字なし）](https://iwateai.com/?s=)
-- [業務改善 230](https://iwateai.com/category/workflow/)
+- [業務改善 237](https://iwateai.com/category/workflow/)
 - [研修設計 10](https://iwateai.com/category/training/)
 - [補助金 25](https://iwateai.com/category/grants/)
 - [導入事例 92](https://iwateai.com/category/case-study/)
-- [New 2026/12/8 研修設計 盛岡・岩手でAI導入支援・生成AI研修を頼める会社の一覧 盛岡・岩手でAI導入支援や生成AI研修を法人向けに掲げる11の会社・団体を、2026年12月7日に公式サイトで確認した事実だけで一覧にしました。研修・実装・助成金の目的別に、頼む先の選び方もまとめています。 いわてAI編集部](https://iwateai.com/articles/morioka-iwate-ai-dounyu-shien-kaisha-ichiran/)
-- [2026/8/7 研修設計 岩手の接客業のカスハラ対策×AI｜2026年10月義務化への備え方 2026年10月1日、カスタマーハラスメント対策が全事業主の法的義務に。岩手の宿泊・飲食・小売業が今から準備すべき方針・相談窓口・対応マニュアルの作り方をAI活用で解説します。 いわてAI編集部](https://iwateai.com/articles/iwate-customer-harassment-ai-guide-2026/)
+- [2026/12/8 研修設計 盛岡・岩手でAI導入支援・生成AI研修を頼める会社の一覧 盛岡・岩手でAI導入支援や生成AI研修を法人向けに掲げる11の会社・団体を、2026年12月7日に公式サイトで確認した事実だけで一覧にしました。研修・実装・助成金の目的別に、頼む先の選び方もまとめています。 いわてAI編集部](https://iwateai.com/articles/morioka-iwate-ai-dounyu-shien-kaisha-ichiran/)
+- [2026/8/7 研修設計 岩手の接客業のカスハラ対策×AI｜10月に義務化・企業がやること 2026年10月1日、カスタマーハラスメント対策が全事業主の法的義務に。岩手の宿泊・飲食・小売業が今から準備すべき方針・相談窓口・対応マニュアルの作り方をAI活用で解説します。 いわてAI編集部](https://iwateai.com/articles/iwate-customer-harassment-ai-guide-2026/)
 - [2026/6/11 研修設計 岩手でAIを学ぶ高校生・大学生の進路マップ｜大学・高専・独学・地元就職【2026】 岩手でAIを学べる進学先（岩手県立大・岩手大・一関高専）と独学ロードマップ、地元IT就職・コミュニティ参加までを1枚の進路マップに整理。高校生・大学生・保護者向けに公式情報ベースで解説します。 いわてAI編集部](https://iwateai.com/articles/iwate-students-ai-learning-career-path-map-2026/)
 - [2026/6/8 研修設計 岩手のAI研修・社内勉強会を始める完全ガイド2026 岩手の中小企業が外部研修に頼らずAI活用人材を育てる方法を解説。月1回少人数の社内勉強会の設計ステップ、教材選び、人材開発支援助成金の活用まで、地域の実情に合わせた現実的な始め方。 いわてAI編集部](https://iwateai.com/articles/iwate-sme-ai-training-workshop-guide-2026/)
 - [2026/6/1 研修設計 盛岡・岩手の生成AI研修・セミナー比較｜県の講座と法人向け研修 盛岡・岩手で生成AIを学ぶ方法を、県の無料講座、単発のセミナー、法人向けの研修の3つで比べました。申込の前に確かめる点と、盛岡で受けられる催しを一次情報で整理します。 いわてAI編集部](https://iwateai.com/articles/iwate-generative-ai-school-morioka-2026/)
@@ -227,27 +226,30 @@ AI研修前に決める利用ルール完全ガイド｜入力禁止情報・確
 URL: https://uravation.com/
 
 ```text
-法人向け生成AI研修・開発
-生成AIを、
-毎日の仕事に。
+生成AIを、毎日の
+仕事に。
 株式会社Uravation - AIエージェント研修・開発・コンサルティング
-研修・顧問・開発で
-100社以上
-を支援。社内資料の検索や商談の準備など、実際の業務に合わせて研修を設計し、AIエージェントを開発します。
+社内資料の検索や商談の準備など、
+実際の業務に合わせて
+研修を設計し、
+AIエージェントを開発します。
 無料相談（30分）
 AI社員62体を見る
 研修コース
 導入事例
 料金の目安
 商談前リサーチAIを体験
-登壇実績
-AI活用実践セミナー（2026年7月）
-登壇実績
-金融機関主催 生成AI活用セミナー（2025年7月・京都）
-登壇実績
-AI EXPO 特別企画ステージ（2024年11月・幕張メッセ）
-登壇実績
-青山学院大学 特別講演「学生起業と生成AI」（2024年12月）
+研修・セミナー延べ参加者
+6,000
+名以上
+法人の支援実績
+100
+社以上
+公式SNSのフォロワー
+10万
+人以上
+代表・佐藤傑の著書
+※当社実績の社内集計（集計期間：2024年2月〜2026年3月、最終更新日：2026年3月5日）
 研修・顧問・開発で、上場企業を含む100社以上を支援しています
 TRUSTED BY — 実績・取引・登壇先等企業
 MEDIA
@@ -358,7 +360,7 @@ ADVISORY
 向いている会社
 研修は終えたが、現場から出る質問に毎月答えてくれる相手がいない
 料金目安
-月額 50,000円から（税別・最低3ヶ月）
+月額 150,000円から（税別・最低3ヶ月）
 月額制
 チャット対応
 詳しく見る →
@@ -429,11 +431,14 @@ CONSULT
 1枚に整理します
 研修・顧問・代行のどこから始めるかは、任せたい業務で変わります。伺った業務を、AIと人の分担・合う進め方・気をつける点まで1枚の整理シートにしてお送りします。
 無料で相談する →
+代表の佐藤か担当メンバーが、1営業日以内に返信します。
 整理シートの見本を見る
 先に AI活用度診断を試す（6問2分）
 ※料金はすべて税別の公開価格で、内容・人数・期間により個別にお見積りします。※累計支援実績は研修・ウェビナー・セミナー等の延べ参加人数を当社の実施記録から集計（集計期間：2024年2月〜2026年3月、最終更新日：2026年3月5日）。助成率は2026年3月時点の公表資料に基づく制度上限で、制度要件・審査等により変動し、支給を保証するものではありません。結果は環境により異なります。
 more
 - 事業内容
+一緒に働く営業メンバーを探しています
+正社員・在宅パート・業務委託で募集中
 実績数値
 6,000
 名以上
@@ -504,7 +509,7 @@ SANGO株式会社
 研修終了から実運用へ
 コンサルティング・M&A
 株式会社ダブルブリッジアドバイザリー
-「0から学ぶ生成AI研修」を全3日間・対面集中形式で実施。生成AIの基礎からプロンプト設計、Claude Code、主要AIツールの使い分けまでハンズオン中心に構成し、受講者アンケートをもとに第2回「AIエージェント実践編」（2026年9月予定）へ継続。
+「0から学ぶ生成AI研修」を全3日間・対面集中形式で実施。生成AIの基礎からプロンプト設計、Claude Code、主要AIツールの使い分けまでハンズオン中心に構成し、受講者アンケートをもとに第2回「AIエージェント実践編」へ継続。
 事例の詳細を読む
 →
 11名
@@ -683,16 +688,37 @@ Sato Suguru
 Wada Hozumi
 CTO / AIエージェント開発・マーケティング統括
 03
+永嶋 梓
+Nagashima Azusa
+研修・仕組みづくり
+04
+中村 尚真
+Nakamura Shoma
+研修・業務の自動化
+05
 川島 陸
 Kawashima Riku
 研修設計
-04
-河原 将太
-Kawahara Shota
-法人研修 / アライアンス
+06
+澁江 周真
+Shibue Shuma
+研修支援
 大手コンサルティングファーム出身や大学院でAIを研究してきたメンバーなど、
 さまざまな強みを持ったメンバーが、あなたの業務をAIでアップデートします。
 メンバー紹介を見る →
+営業メンバーと
+Copilot 講師を募集しています
+営業は、Copilot や Claude Code の研修とAI社員の構築を、法人に提案して受注まで担当します。講師は、企業向けの Copilot 研修に登壇します。
+法人営業（正社員）
+年収500万円〜800万円。リモート可、法人営業の経験が3年以上ある方
+在宅パートの法人営業（事業推進）
+時給2,000円〜2,500円（目安）＋成果報酬。
+月50時間前後、時間と曜日は自由
+AI営業パートナー（業務委託）
+法人営業の受注実績が3年以上ある方。受注に応じた報酬、副業可
+Microsoft Copilot 講師（業務委託）
+法人研修の登壇実績があり、Copilot を業務で日常的に使っている方。副業可
+募集中の職種を見る
 MAIN STAGES 2024–2026
 展示会・カンファレンス・大学・公開講座で、
 登壇しています
@@ -750,7 +776,6 @@ FabCafe MTRL
 イメージ
 生成AI協会（GAIS）
 2024・GPTs／Dify／o1 の勉強会 3回
-イメージ
 DXPO東京・横浜
 2026.11 東京・講演／2027.01 横浜（予定）
 イメージ
@@ -809,7 +834,6 @@ FabCafe MTRL
 イメージ
 生成AI協会（GAIS）
 2024・GPTs／Dify／o1 の勉強会 3回
-イメージ
 DXPO東京・横浜
 2026.11 東京・講演／2027.01 横浜（予定）
 イメージ
@@ -866,14 +890,29 @@ ChatGPT
 ビジネス活用大全
 Amazonで見る
 →
-NOW HIRING
-Claude Code 講師・個別指導コーチを募集しています
-法人研修（2日間・12時間前後）の登壇と、週1回60分の1on1 伴走。Claude Code を業務で日常運用している実践者の方へ。業務委託・正社員、フルリモート可。
-募集ページを見る
-→
 News
 ニュース
 プレスリリース・調査・メディア掲載・登壇の最新のお知らせです。
+2026.12.27
+調査
+【国の補助金3つの採択15,934件を調査】事業計画名にAIの語があるのは1,213件（7.6%）。AIの使い道は事務・管理が最多で、東京都は24.5%と東京都以外の4.9倍
+詳しく見る
+2026.12.26
+調査
+【敬語変換・文章校正の利用10,649回を調査・第2弾】敬語変換は31.6%が1回で終わらず続けて変換。次の変換までの間隔は中央値85秒で、42.5%は文字数の差が5字以内
+詳しく見る
+2026.12.25
+調査
+【「生成AI」を含む官公需の公告545件を調査】調達に関わって出た公告は前年同期の3.5倍の308件。その6割は受注者が生成AIを使う時の決まりでした
+詳しく見る
+2026.12.23
+プレスリリース
+【AI活用度診断1,088人を利用頻度別に分析】毎日1～2回使う人の70%は繰り返し作業をAI化しておらず、週に数回の人（76%）と大きくは変わらず。1日中使う人では47%に
+詳しく見る
+2026.12.21
+調査
+【地方銀行95行を調査】公式サイトでAIの方針を確かめられたのは23行（24.2%）。日付のある9行のうち7行は2026年の公表で、14行は体制まで記載
+詳しく見る
 2026.12.18
 調査
 【全国の中核市62市を調査】職員向けの生成AIの指針、公式サイトで本文を確認できたのは6市（9.7%）。策定の記載だけを確認できた13市を合わせると19市（30.6%）
@@ -886,48 +925,28 @@ News
 調査
 【AI資料を申し込んだ531人の回答を集計】「会社で導入・研修を検討中」は8%、65%は「個人の学習・調べもの」。経営層・部長級でも半数が「個人の学習」と回答
 詳しく見る
-2026.12.11
-調査
-【日本私立大学連盟の加盟大学115校を調査】生成AIの利用の指針の公開ページを確認できたのは81校（70.4%）。課題・レポートの扱いは71.3%が授業担当の教員に委ねる
-詳しく見る
-2026.12.09
-調査
-【AI画像チェッカーの判定約4.9万件を調査・第2弾】11月の判定は前月の1.8倍。来歴情報「C2PA」付きの画像は7.5%に増えた一方、85.6%は記録が無く見た目の分析だけで判定
-詳しく見る
-2026.12.07
-調査
-【日経225構成銘柄の公式サイトを定点調査・1か月後】llms.txtを新しく置いた社は0社、外した社も0社。AIクローラーを名指しする社は1社増えて1社減り、9社のまま
-詳しく見る
-2026.12.05
-資料公開
-【資料を無料公開】「画像生成AI 業務プロンプト集 50」を公開。バナー・資料の図・商品写真・SNS の画像を頼む50本のうち、10本は Gemini で実際に試した画像を載せました
-詳しく見る
-2026.12.04
-調査
-【47都道府県を調査】職員向けの生成AIの利用指針、公式サイトで本文を確認できたのは17都道府県（36.2%）。策定の記載だけの12都道府県を合わせると29都道府県（61.7%）
-詳しく見る
 ニュース一覧へ
 新着記事
-12/21
-Claudeの上限リセットとは｜リセット権の使い方・期限【2026年12月】
-12/21
-GitHub Copilot研修4社を比較｜単体テストとPRレビューを試す
-12/20
-AIの利用料が膨らむ理由と上限設定｜月90万円の例【2026年12月】
-12/20
-Muse Video 2・Image 2とは｜料金と使える国【2026年12月】
-12/20
-Power AutomateでExcelが256行まで？改ページと月末集計の実習
-12/20
-ChatGPT Intelligent UIの使い方｜2026年12月20日時点
-12/19
-ClaudeとCopilotの法人研修｜同じ商談メモで比べる方法
-12/19
-Copilot Studio研修4社を比較｜SharePointの規程で試す3問
-12/19
-Microsoft 365 Copilotの法人研修｜6社の費用と実習を比較
-12/19
-GPT-Live-1.2の動画活用｜使い方と料金【2026年12月19日】
+12/28
+Power Automateを10人で使うといくら？手動・自動・無人の費用
+12/27
+NotebookLM（Gemini Notebook）の上限とリセット【2026年12月】
+12/27
+SuperGrokとは｜料金・5プランの違いと上限【2026年12月】
+12/27
+Power Automate DesktopでWebの表示を待つ｜在庫照会4例
+12/26
+Codexの持続モードで何が作れる？6時間任せた記録【2026年12月】
+12/26
+Kling 4.5 Previewの値段と無料で作れる回数【2026年12月】
+12/26
+Claude APIの課金トリックとは｜同じ単価で4倍の理由【2026年12月】
+12/25
+freeeとMuseの連携とは｜確定申告でできること・料金【2026年12月】
+12/25
+OpenAI dotsの議事録機能が提供開始｜使い方と対象【2026年12月】
+12/25
+VOICEPEAKとは｜料金・商用利用・使い方【2026年12月】
 記事一覧を見る →
 代表・佐藤と担当メンバーが
 直接ご対応します
@@ -949,6 +968,7 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 <details><summary>ページ内のリンク</summary>
 
 - [コンテンツへスキップ](https://uravation.com/)
+- [サービス](https://uravation.com/service/)
 - [AI社員構築代行](https://uravation.com/ai-shain-daiko/)
 - [AI検索対策（AIEO）実装代行](https://uravation.com/aieo-daiko/)
 - [生成AI研修](https://uravation.com/service/ai-training/)
@@ -957,7 +977,6 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [Claude Code 個別指導](https://uravation.com/claude-coaching/)
 - [Codex 個別指導](https://uravation.com/codex-coaching/)
 - [ローカルLLM導入支援](https://uravation.com/local-llm/)
-- [すべてのサービス](https://uravation.com/service/)
 - [メディア](https://uravation.com/media/)
 - [導入事例](https://uravation.com/works/)
 - [講演依頼](https://uravation.com/speaking/)
@@ -976,6 +995,7 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [無料相談](https://uravation.com/contact/)
 - [代表プロフィール](https://uravation.com/suguru-sato/)
 - [商談前リサーチAIを体験](https://uravation.com/service/sales-x-ray/)
+- [代表・佐藤傑の著書](https://uravation.com/books/)
 - [（文字なし）](https://uravation.com/case-study-ucb/)
 - [（文字なし）](https://uravation.com/case-study-sango/)
 - [（文字なし）](https://uravation.com/case-study-toyobi/)
@@ -998,32 +1018,34 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [調査研究機関（一般財団法人）/ AI活用セミナー 一般財団法人 国際臨海開発研究センター（OCDI） 海外の港湾開発や国際物流の調査研究を担う同財団で、所内向けの「AI活用セミナー」を会場＋オンラインの2時間で実施。すでに日常的にAIを使う職員の方が多いことを踏まえ、主要なAIの使い分け、セキュリティと社内ルール、同財団の業務に寄せた実演3本に時間を充てました。 事例の詳細を読む → 2時間 会場＋オンライン・講義と実演 実演3本 定型業務・会計経理・調査研究](https://uravation.com/case-study-ocdi/)
 - [日用品・コスメ / Claude Code 個別指導 株式会社TAITANS 代表取締役の嶋 真理さんと CFO の嶋 大介さんのお二人が、Claude Code 個別指導を全12回受講しました。最終回までに、売上と利益を毎朝 Chatwork に届ける仕組みや、発注の準備が要る商品を知らせる仕組み、話しかけると返事をする常駐型のAIエージェントを、自分たちで動かすところまで進みました。 事例の詳細を読む → 全12回 週1回60分 2名 代表取締役・CFO](https://uravation.com/case-study-taitans/)
 - [AIスクール運営 インタビュー全文あり AIスクールの運営企業が受講。削減効果は月間350万〜400万円規模 Claude Code 個別研修｜週1回・1時間｜イベント告知・ウェビナー企画・全国各地のリアルイベント運営までを自動化 インタビュー全文を読む → 月間350万〜400万円規模 削減効果（同社確認済み） 約5時間 → 約5分 ウェビナー準備（1本・スライド初稿まで） 10時間以上 → 30分以内 リアルイベント運営（1件・確認と承認が中心）](https://uravation.com/case-study-ai-community/)
-- [書籍の執筆・監修のご依頼はこちら](https://uravation.com/books/)
+- [法人営業（正社員） 年収500万円〜800万円。リモート可、法人営業の経験が3年以上ある方](https://uravation.com/recruit/corporate-sales/)
+- [在宅パートの法人営業（事業推進） 時給2,000円〜2,500円（目安）＋成果報酬。 月50時間前後、時間と曜日は自由](https://uravation.com/recruit/business-producer/)
+- [AI営業パートナー（業務委託） 法人営業の受注実績が3年以上ある方。受注に応じた報酬、副業可](https://uravation.com/recruit/ai-sales-partner/)
+- [Microsoft Copilot 講師（業務委託） 法人研修の登壇実績があり、Copilot を業務で日常的に使っている方。副業可](https://uravation.com/recruit/copilot-instructor/)
 - [（文字なし）](https://www.amazon.co.jp/dp/4815638497)
 - [（文字なし）](https://www.amazon.co.jp/dp/4815645302)
 - [（文字なし）](https://www.amazon.co.jp/dp/4479798579)
 - [NEW](https://www.amazon.co.jp/dp/4815647801)
 - [（文字なし）](https://www.amazon.co.jp/dp/B0HPNRBMLQ)
 - [（文字なし）](https://www.amazon.co.jp/dp/B0GZL5NSHL)
-- [NOW HIRING Claude Code 講師・個別指導コーチを募集しています 法人研修（2日間・12時間前後）の登壇と、週1回60分の1on1 伴走。Claude Code を業務で日常運用している実践者の方へ。業務委託・正社員、フルリモート可。 募集ページを見る →](https://uravation.com/recruit/claude-code-instructor/)
+- [2026.12.27 調査 【国の補助金3つの採択15,934件を調査】事業計画名にAIの語があるのは1,213件（7.6%）。AIの使い道は事務・管理が最多で、東京都は24.5%と東京都以外の4.9倍 詳しく見る](https://uravation.com/prtimes-315/)
+- [2026.12.26 調査 【敬語変換・文章校正の利用10,649回を調査・第2弾】敬語変換は31.6%が1回で終わらず続けて変換。次の変換までの間隔は中央値85秒で、42.5%は文字数の差が5字以内 詳しく見る](https://uravation.com/prtimes-312/)
+- [2026.12.25 調査 【「生成AI」を含む官公需の公告545件を調査】調達に関わって出た公告は前年同期の3.5倍の308件。その6割は受注者が生成AIを使う時の決まりでした 詳しく見る](https://uravation.com/prtimes-313/)
+- [2026.12.23 プレスリリース 【AI活用度診断1,088人を利用頻度別に分析】毎日1～2回使う人の70%は繰り返し作業をAI化しておらず、週に数回の人（76%）と大きくは変わらず。1日中使う人では47%に 詳しく見る](https://uravation.com/prtimes-311/)
+- [2026.12.21 調査 【地方銀行95行を調査】公式サイトでAIの方針を確かめられたのは23行（24.2%）。日付のある9行のうち7行は2026年の公表で、14行は体制まで記載 詳しく見る](https://uravation.com/prtimes-300/)
 - [2026.12.18 調査 【全国の中核市62市を調査】職員向けの生成AIの指針、公式サイトで本文を確認できたのは6市（9.7%）。策定の記載だけを確認できた13市を合わせると19市（30.6%） 詳しく見る](https://uravation.com/prtimes-287/)
 - [2026.12.17 調査 【47都道府県×5業種・Geminiの回答705件を調査】AIに地域の「おすすめの葬儀社・工務店」を3回聞くと、3回とも名前が挙がった事業者は25.9%。半分は1回しか挙がらず 詳しく見る](https://uravation.com/prtimes-307/)
 - [2026.12.16 調査 【AI資料を申し込んだ531人の回答を集計】「会社で導入・研修を検討中」は8%、65%は「個人の学習・調べもの」。経営層・部長級でも半数が「個人の学習」と回答 詳しく見る](https://uravation.com/prtimes-310/)
-- [2026.12.11 調査 【日本私立大学連盟の加盟大学115校を調査】生成AIの利用の指針の公開ページを確認できたのは81校（70.4%）。課題・レポートの扱いは71.3%が授業担当の教員に委ねる 詳しく見る](https://uravation.com/prtimes-295/)
-- [2026.12.09 調査 【AI画像チェッカーの判定約4.9万件を調査・第2弾】11月の判定は前月の1.8倍。来歴情報「C2PA」付きの画像は7.5%に増えた一方、85.6%は記録が無く見た目の分析だけで判定 詳しく見る](https://uravation.com/prtimes-309/)
-- [2026.12.07 調査 【日経225構成銘柄の公式サイトを定点調査・1か月後】llms.txtを新しく置いた社は0社、外した社も0社。AIクローラーを名指しする社は1社増えて1社減り、9社のまま 詳しく見る](https://uravation.com/prtimes-284/)
-- [2026.12.05 資料公開 【資料を無料公開】「画像生成AI 業務プロンプト集 50」を公開。バナー・資料の図・商品写真・SNS の画像を頼む50本のうち、10本は Gemini で実際に試した画像を載せました 詳しく見る](https://uravation.com/prtimes-286/)
-- [2026.12.04 調査 【47都道府県を調査】職員向けの生成AIの利用指針、公式サイトで本文を確認できたのは17都道府県（36.2%）。策定の記載だけの12都道府県を合わせると29都道府県（61.7%） 詳しく見る](https://uravation.com/prtimes-291/)
-- [Claudeの上限リセットとは｜リセット権の使い方・期限【2026年12月】](https://uravation.com/media/claude-limit-reset-guide-2026/)
-- [GitHub Copilot研修4社を比較｜単体テストとPRレビューを試す](https://uravation.com/media/github-copilot-training-unit-test-pr-review/)
-- [AIの利用料が膨らむ理由と上限設定｜月90万円の例【2026年12月】](https://uravation.com/media/ai-usage-cost-control-guide-2026-12/)
-- [Muse Video 2・Image 2とは｜料金と使える国【2026年12月】](https://uravation.com/media/meta-muse-video-2-image-2-2026-12/)
-- [Power AutomateでExcelが256行まで？改ページと月末集計の実習](https://uravation.com/media/power-automate-excel-256-rows-japan-time/)
-- [ChatGPT Intelligent UIの使い方｜2026年12月20日時点](https://uravation.com/media/chatgpt-built-intelligent-announcement-2026-12/)
-- [ClaudeとCopilotの法人研修｜同じ商談メモで比べる方法](https://uravation.com/media/claude-vs-copilot-corporate-training/)
-- [Copilot Studio研修4社を比較｜SharePointの規程で試す3問](https://uravation.com/media/copilot-studio-training-sharepoint-test/)
-- [Microsoft 365 Copilotの法人研修｜6社の費用と実習を比較](https://uravation.com/media/microsoft-365-copilot-training-comparison/)
-- [GPT-Live-1.2の動画活用｜使い方と料金【2026年12月19日】](https://uravation.com/media/openai-gpt-live-1-2-full-duplex-video-release-2026-12/)
+- [Power Automateを10人で使うといくら？手動・自動・無人の費用](https://uravation.com/media/power-automate-license-cost-ten-users/)
+- [NotebookLM（Gemini Notebook）の上限とリセット【2026年12月】](https://uravation.com/media/notebooklm-jougen-source-file-reset-2026-12/)
+- [SuperGrokとは｜料金・5プランの違いと上限【2026年12月】](https://uravation.com/media/supergrok-ryokin-lite-heavy-seigen-2026-12/)
+- [Power Automate DesktopでWebの表示を待つ｜在庫照会4例](https://uravation.com/media/power-automate-desktop-web-wait-stock/)
+- [Codexの持続モードで何が作れる？6時間任せた記録【2026年12月】](https://uravation.com/media/codex-persistent-mode-game-6h-2026-12/)
+- [Kling 4.5 Previewの値段と無料で作れる回数【2026年12月】](https://uravation.com/media/kling-4-5-preview-pricing-2026-12/)
+- [Claude APIの課金トリックとは｜同じ単価で4倍の理由【2026年12月】](https://uravation.com/media/claude-api-911th-lap-announcement-2026-12/)
+- [freeeとMuseの連携とは｜確定申告でできること・料金【2026年12月】](https://uravation.com/media/freee-muse-renkei-kakutei-shinkoku-2026-12/)
+- [OpenAI dotsの議事録機能が提供開始｜使い方と対象【2026年12月】](https://uravation.com/media/openai-chatgpt-dots-release-2026-12/)
+- [VOICEPEAKとは｜料金・商用利用・使い方【2026年12月】](https://uravation.com/media/voicepeak-toha-ryokin-shoyo-riyo-tsukaikata-2026/)
 - [資料ダウンロード](https://uravation.com/downloads/)
 - [X](https://x.com/SuguruKun_ai)
 - [YouTube](https://www.youtube.com/@SuguruKun_ai)
@@ -1031,8 +1053,6 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [研修支援事業（AI研修の立ち上げ伴走）](https://uravation.com/training-business-partner/)
 - [補助金AIデモ](https://uravation.com/service/hojokin-ai-agent/)
 - [メディア掲載](https://uravation.com/category/media-coverage/)
-- [在宅パートの営業募集](https://uravation.com/recruit/business-producer/)
-- [Copilot 講師募集](https://uravation.com/recruit/copilot-instructor/)
 - [メディア掲載・タイアップ広告](https://uravation.com/media-kit/)
 - [Claude Code × ビジネス活用 実践ガイド](https://uravation.com/downloads/claude-code-business-guide/)
 - [AI研修導入40項目チェックリスト](https://uravation.com/downloads/ai-training-checklist/)
@@ -1055,6 +1075,10 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [関西弁変換](https://uravation.com/tools/kansai-ben-henkan/)
 - [京都弁変換](https://uravation.com/tools/kyoto-ben-henkan/)
 - [博多弁変換](https://uravation.com/tools/hakata-ben-henkan/)
+- [広島弁変換](https://uravation.com/tools/hiroshima-ben-henkan/)
+- [土佐弁変換](https://uravation.com/tools/tosa-ben-henkan/)
+- [全国の方言変換](https://uravation.com/tools/hogen-henkan/)
+- [古文変換](https://uravation.com/tools/kobun-henkan/)
 - [AIgent Lab：AIエージェント・ツール情報メディア](https://aigentlab.tech/)
 - [補助金ナビ：AI導入・DX推進の補助金情報](https://hojokin-dx.com/)
 - [シニアAIガイド：シニア向けAI・ChatGPT活用情報](https://senior-ai-guide.com/)
@@ -1095,7 +1119,7 @@ BEFORE YOU ASK
 法人研修 ライトコース（6時間）
 200,000円／名
 生成AI顧問
-月額 50,000円から
+月額 150,000円から
 AIエージェント構築代行
 1式 50万〜300万円
 5名以上・10名以上・30名以上の一括申込で標準コースの単価が下がります。
@@ -1103,13 +1127,11 @@ AIエージェント構築代行
 出てくる人
 佐藤 傑
 設計・監修
-河原 将太
-法人研修・講師
 川島 陸
 カリキュラム・講師
 和田 歩純
 開発（CTO）
-設計・監修は代表の佐藤。研修当日は河原・川島のプロ講師チーム、開発は CTO の和田が統括します。
+設計・監修は代表の佐藤。研修当日は川島らのプロ講師チーム、開発は CTO の和田が統括します。
 メンバー紹介を見る →
 研修・顧問・開発で、上場企業を含む100社以上を支援しています
 TRUSTED BY — 実績・取引・登壇先等企業
@@ -1190,11 +1212,28 @@ SUPPORT TEAM / 一部メンバー
 全体設計 / AIエージェント実装
 和田 歩純
 CTO / AIエージェント開発・マーケティング統括
+永嶋 梓
+研修・仕組みづくり
+中村 尚真
+研修・業務の自動化
 川島 陸
 カリキュラム設計 / 現場定着
-河原 将太
-法人研修 / アライアンス
+澁江 周真
+研修支援
 メンバー紹介を見る →
+一緒に働く
+営業メンバーを探しています
+Copilot や Claude Code の研修とAI社員の構築を、企業の経営者や部門の責任者に提案する仕事です。正社員は、お問い合わせやご紹介から始まる商談を担当します。提案の土台になる資料と事例は用意しています。
+法人営業（正社員）
+年収500万円〜800万円。リモート可、法人営業の経験が3年以上ある方
+在宅パートの法人営業（事業推進）
+時給2,000円〜2,500円（目安）＋成果報酬。
+月50時間前後、時間と曜日は自由
+AI営業パートナー（業務委託）
+法人営業の受注実績が3年以上ある方。受注に応じた報酬、副業可
+Microsoft Copilot 講師（業務委託）
+法人研修の登壇実績があり、Copilot を業務で日常的に使っている方。副業可
+募集中の職種を見る
 実績数値
 6,000
 名以上
@@ -1262,7 +1301,8 @@ SNS運用支援
 大阪府行政AIエージェントコンソーシアム 参画
 参画のお知らせ
 メディア掲載
-現代ビジネス（講談社）、日経、天秤AI byGMO ほか
+テレビ朝日「スーパーJチャンネル」
+（2026年11月19日放送）、現代ビジネス（講談社）、日経、天秤AI byGMO ほか
 メディア掲載のお知らせ一覧
 プレスリリース
 PR TIMES のプレスリリース一覧
@@ -1279,8 +1319,6 @@ Google mapで見る
 CTO / AIエージェント開発・マーケティング統括
 川島 陸
 カリキュラム設計
-河原 将太
-法人研修 / アライアンス
 TALK TO US
 私たちと、
 AI活用を始めませんか。
@@ -1309,6 +1347,7 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 
 - [コンテンツへスキップ](https://uravation.com/about/)
 - [（文字なし）](https://uravation.com/)
+- [サービス](https://uravation.com/service/)
 - [AI社員構築代行](https://uravation.com/ai-shain-daiko/)
 - [AI検索対策（AIEO）実装代行](https://uravation.com/aieo-daiko/)
 - [生成AI研修](https://uravation.com/service/ai-training/)
@@ -1317,7 +1356,6 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [Claude Code 個別指導](https://uravation.com/claude-coaching/)
 - [Codex 個別指導](https://uravation.com/codex-coaching/)
 - [ローカルLLM導入支援](https://uravation.com/local-llm/)
-- [すべてのサービス](https://uravation.com/service/)
 - [メディア](https://uravation.com/media/)
 - [導入事例](https://uravation.com/works/)
 - [講演依頼](https://uravation.com/speaking/)
@@ -1342,11 +1380,16 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [AI推進担当になったら読む本 大和書房（2026年）](https://www.amazon.co.jp/dp/4479798579)
 - [AI分身仕事術 SBクリエイティブ（2026年）](https://www.amazon.co.jp/dp/4815647801)
 - [実績数値の算定基準](https://uravation.com/track-record-definitions/)
+- [法人営業（正社員） 年収500万円〜800万円。リモート可、法人営業の経験が3年以上ある方](https://uravation.com/recruit/corporate-sales/)
+- [在宅パートの法人営業（事業推進） 時給2,000円〜2,500円（目安）＋成果報酬。 月50時間前後、時間と曜日は自由](https://uravation.com/recruit/business-producer/)
+- [AI営業パートナー（業務委託） 法人営業の受注実績が3年以上ある方。受注に応じた報酬、副業可](https://uravation.com/recruit/ai-sales-partner/)
+- [Microsoft Copilot 講師（業務委託） 法人研修の登壇実績があり、Copilot を業務で日常的に使っている方。副業可](https://uravation.com/recruit/copilot-instructor/)
 - [新潟県DXパートナー一覧](https://www.nico.or.jp/sien/senmonka/73917/)
 - [当社の紹介ページ](https://www.saitamadx.com/dx-partner/solution/503/)
 - [参画のお知らせ](https://uravation.com/prtimes-278/)
+- [テレビ朝日「スーパーJチャンネル」](https://uravation.com/tv-asahi-super-j-channel-2026-11-19-coverage/)
 - [メディア掲載のお知らせ一覧](https://uravation.com/category/media-coverage/)
-- [PR TIMES のプレスリリース一覧](https://prtimes.jp/main/html/searchrlp/company_id/137731)
+- [PR TIMES のプレスリリース一覧](https://prtimes.com/main/html/searchrlp/company_id/137731)
 - [会社紹介資料（Web版）を見る](https://uravation.com/company-deck/)
 - [会社情報の詳細（実績表・よくある質問）→](https://uravation.com/about-uravation/)
 - [Google mapで見る](https://maps.google.com/?q=東京都文京区本郷6-25-14)
@@ -1360,9 +1403,6 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [研修支援事業（AI研修の立ち上げ伴走）](https://uravation.com/training-business-partner/)
 - [補助金AIデモ](https://uravation.com/service/hojokin-ai-agent/)
 - [営業先リサーチAI（無料体験）](https://uravation.com/service/sales-x-ray/)
-- [Claude Code 講師募集](https://uravation.com/recruit/claude-code-instructor/)
-- [在宅パートの営業募集](https://uravation.com/recruit/business-producer/)
-- [Copilot 講師募集](https://uravation.com/recruit/copilot-instructor/)
 - [メディア掲載・タイアップ広告](https://uravation.com/media-kit/)
 - [Claude Code × ビジネス活用 実践ガイド](https://uravation.com/downloads/claude-code-business-guide/)
 - [AI研修導入40項目チェックリスト](https://uravation.com/downloads/ai-training-checklist/)
@@ -1386,6 +1426,10 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [関西弁変換](https://uravation.com/tools/kansai-ben-henkan/)
 - [京都弁変換](https://uravation.com/tools/kyoto-ben-henkan/)
 - [博多弁変換](https://uravation.com/tools/hakata-ben-henkan/)
+- [広島弁変換](https://uravation.com/tools/hiroshima-ben-henkan/)
+- [土佐弁変換](https://uravation.com/tools/tosa-ben-henkan/)
+- [全国の方言変換](https://uravation.com/tools/hogen-henkan/)
+- [古文変換](https://uravation.com/tools/kobun-henkan/)
 - [AIgent Lab：AIエージェント・ツール情報メディア](https://aigentlab.tech/)
 - [補助金ナビ：AI導入・DX推進の補助金情報](https://hojokin-dx.com/)
 - [シニアAIガイド：シニア向けAI・ChatGPT活用情報](https://senior-ai-guide.com/)
@@ -1528,7 +1572,7 @@ PostHog：ブラウザの「トラッキング拒否（Do Not Track）」を有�
 これらを止めても、当社ウェブサイトの閲覧やお問い合わせはできます。
 8. アクセスログについて
 当社のウェブサイトおよび当社が提供する無料ツール（営業先リサーチAI等）では、不正利用の防止、サービスの改善、および法人のお客様へのご案内のため、IPアドレス、ブラウザの種類、アクセス日時等のアクセスログを取得し、IPアドレスから接続元の組織名を推定する場合があります。これらの情報は、個人を特定する目的では利用しません。
-当社の無料ツールのうち、AIチェッカー（文章のAI判定）では、判定の品質を改善するため、入力された文章を暗号化して当社のサーバーに保存します。保存した文章は60日以内に自動で削除し、第三者への提供や、AIの学習データとしての外部への提供はしません。また、判定のため、入力された文章を当社が業務を委託するAIの事業者（Google LLC など）へ送ります。保存した文章の削除をご希望の場合は、第10条の窓口までご連絡ください。
+当社の無料ツールのうち、AIチェッカー（文章のAI判定）では、判定の品質を改善するため、入力された文章を暗号化して当社のサーバーに保存します。保存した文章は60日以内に自動で削除し、第三者への提供や、AIの学習データとしての外部への提供はしません。また、判定のため、入力された文章を当社が業務を委託するAIの事業者（Google LLC、Anthropic, PBC など）へ送ります。保存した文章の削除をご希望の場合は、第10条の窓口までご連絡ください。
 9. プライバシーポリシーの変更
 当社は、必要に応じて、本ポリシーを変更することがあります。変更後のプライバシーポリシーは、当社ウェブサイトに掲載した時点から効力を生じるものとします。
 10. お問い合わせ窓口
@@ -1560,6 +1604,7 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 
 - [コンテンツへスキップ](https://uravation.com/privacypolicy/)
 - [（文字なし）](https://uravation.com/)
+- [サービス](https://uravation.com/service/)
 - [AI社員構築代行](https://uravation.com/ai-shain-daiko/)
 - [AI検索対策（AIEO）実装代行](https://uravation.com/aieo-daiko/)
 - [生成AI研修](https://uravation.com/service/ai-training/)
@@ -1568,7 +1613,6 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [Claude Code 個別指導](https://uravation.com/claude-coaching/)
 - [Codex 個別指導](https://uravation.com/codex-coaching/)
 - [ローカルLLM導入支援](https://uravation.com/local-llm/)
-- [すべてのサービス](https://uravation.com/service/)
 - [メディア](https://uravation.com/media/)
 - [導入事例](https://uravation.com/works/)
 - [講演依頼](https://uravation.com/speaking/)
@@ -1605,7 +1649,7 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [補助金AIデモ](https://uravation.com/service/hojokin-ai-agent/)
 - [営業先リサーチAI（無料体験）](https://uravation.com/service/sales-x-ray/)
 - [メディア掲載](https://uravation.com/category/media-coverage/)
-- [Claude Code 講師募集](https://uravation.com/recruit/claude-code-instructor/)
+- [法人営業（正社員）募集](https://uravation.com/recruit/corporate-sales/)
 - [在宅パートの営業募集](https://uravation.com/recruit/business-producer/)
 - [Copilot 講師募集](https://uravation.com/recruit/copilot-instructor/)
 - [メディア掲載・タイアップ広告](https://uravation.com/media-kit/)
@@ -1631,6 +1675,10 @@ Claude Code 個別指導（1対1・12セッション）をご希望の方は
 - [関西弁変換](https://uravation.com/tools/kansai-ben-henkan/)
 - [京都弁変換](https://uravation.com/tools/kyoto-ben-henkan/)
 - [博多弁変換](https://uravation.com/tools/hakata-ben-henkan/)
+- [広島弁変換](https://uravation.com/tools/hiroshima-ben-henkan/)
+- [土佐弁変換](https://uravation.com/tools/tosa-ben-henkan/)
+- [全国の方言変換](https://uravation.com/tools/hogen-henkan/)
+- [古文変換](https://uravation.com/tools/kobun-henkan/)
 - [AIgent Lab：AIエージェント・ツール情報メディア](https://aigentlab.tech/)
 - [補助金ナビ：AI導入・DX推進の補助金情報](https://hojokin-dx.com/)
 - [シニアAIガイド：シニア向けAI・ChatGPT活用情報](https://senior-ai-guide.com/)

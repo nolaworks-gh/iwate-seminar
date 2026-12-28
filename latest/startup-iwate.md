@@ -1,6 +1,6 @@
 # スタートアップいわて（イベント・セミナー一覧）
 
-取得日時：2026-12-21 09:18 JST
+取得日時：2026-12-28 09:49 JST
 一覧URL：https://www.startup-iwate.pref.iwate.jp/support_list/?f=&support-area=&support-town=&support-cat%5B%5D=cat-03
 
 ## 一覧ページ
@@ -89,8 +89,15 @@ SUPPORT LIST
 リセット
 カテゴリ：セミナー・イベント
 表示件数　全
-112
+113
 件
+NEW
+2026.12.24
+全域
+【オンライン視聴募集】令和８年度いわてビジネスイノベーションアワード開催のご案内
+主催：
+セミナー・イベント
+経営知識
 2026.11.13
 県南エリア
 北上市
@@ -177,12 +184,6 @@ SUPPORT LIST
 主催：
 セミナー・イベント
 スキルアップ
-2026.05.28
-全域
-【受講生募集！】岩手県南技術研究センター　ものづくり産業振興事業　品質管理検定３級取得支援講座（2回目）の募集
-主催：
-セミナー・イベント
-スキルアップ
 1
 2
 3
@@ -207,6 +208,7 @@ SUPPORT LIST
 - [起業家交流会](https://www.startup-iwate.pref.iwate.jp/activity/exchange)
 - [SUPPORT 支援策](https://www.startup-iwate.pref.iwate.jp/support)
 - [INTERVIEW インタビュー](https://www.startup-iwate.pref.iwate.jp/interview)
+- [NEW 2026.12.24 全域 【オンライン視聴募集】令和８年度いわてビジネスイノベーションアワード開催のご案内 主催： セミナー・イベント 経営知識](https://www.startup-iwate.pref.iwate.jp/support_list/3810)
 - [2026.11.13 県南エリア 北上市 西和賀町 【北上市産業支援センター】 Instagram（インスタグラム）リール動画作成セミナー！募集開始11月20日 (金)～ 主催： セミナー・イベント 女性の起業 若者の起業 経営知識 起業相談](https://www.startup-iwate.pref.iwate.jp/support_list/3771)
 - [2026.10.13 県央エリア 盛岡市 滝沢市 紫波町 矢巾町 ≪NEW≫盛岡市産業支援センター：セミナーを開催いたします『起業家としてこれだけは知っておきたい！～起業を明るくする！知的財産～』 11/17(火) 18:30～ 主催： セミナー・イベント 起業相談](https://www.startup-iwate.pref.iwate.jp/support_list/3740)
 - [2026.09.24 【矢巾町商工会・紫波町商工会】矢巾・紫波「創業セミナー」開催のお知らせ（令和8年11月25日(水)開講） 主催：矢巾町商工会・紫波町商工会 セミナー・イベント 女性の起業 若者の起業 経営知識](https://www.startup-iwate.pref.iwate.jp/support_list/3727)
@@ -216,7 +218,6 @@ SUPPORT LIST
 - [2026.06.22 県南エリア 北上市 「チラシを作ったのに反応がない…」そんな方へセミナーのご案内 【北上市産業支援センター】 主催： セミナー・イベント 経営知識 起業相談](https://www.startup-iwate.pref.iwate.jp/support_list/3556)
 - [2026.06.03 県央エリア 盛岡市 滝沢市 紫波町 矢巾町 【盛岡市産業支援センター】6月25日(木)開催：先輩起業家に学ぶ「自分流ビジネス」のレシピ のご案内 主催： セミナー・イベント 起業相談](https://www.startup-iwate.pref.iwate.jp/support_list/3537)
 - [2026.05.28 全域 【受講生募集！】岩手県南技術研究センター 一関市ものづくり人材育成事業 粒子測定装置習得講座の募集 主催： セミナー・イベント スキルアップ](https://www.startup-iwate.pref.iwate.jp/support_list/3535)
-- [2026.05.28 全域 【受講生募集！】岩手県南技術研究センター ものづくり産業振興事業 品質管理検定３級取得支援講座（2回目）の募集 主催： セミナー・イベント スキルアップ](https://www.startup-iwate.pref.iwate.jp/support_list/2225)
 - [2](https://www.startup-iwate.pref.iwate.jp/support_list/page/2/?f&support-area&support-town&support-cat%5B0%5D=cat-03)
 - [3](https://www.startup-iwate.pref.iwate.jp/support_list/page/3/?f&support-area&support-town&support-cat%5B0%5D=cat-03)
 - [12](https://www.startup-iwate.pref.iwate.jp/support_list/page/12/?f&support-area&support-town&support-cat%5B0%5D=cat-03)
@@ -385,6 +386,71 @@ PDFをご覧いただくには、「Adobe（R）Reader（R）」が必要です�
 - [（文字なし）](https://www.startup-iwate.pref.iwate.jp/isup_wp/wp-content/uploads/2024/01/20230810_143957.jpg)
 - [いわてスタートアップ推進プラットフォームキックオフミーティングを開催しました](https://www.startup-iwate.pref.iwate.jp/1165/)
 - [Page Top](https://www.startup-iwate.pref.iwate.jp/activity/exchange/)
+- [サイトのご利用について](https://www.startup-iwate.pref.iwate.jp/usage)
+- [プライバシーポリシー](https://www.startup-iwate.pref.iwate.jp/privacy)
+- [（文字なし）](https://www.pref.iwate.jp/)
+
+</details>
+
+### 【オンライン視聴募集】令和８年度いわてビジネスイノベーションアワード開催のご案内 – スタートアップいわて
+URL: https://www.startup-iwate.pref.iwate.jp/support_list/3810/
+
+```text
+SUPPORT
+支援策
+ホーム
+/
+支援策
+/
+【オンライン視聴募集】令和８年度いわてビジネスイノベーションアワード開催のご案内
+facebook
+X
+LINE
+全域
+【オンライン視聴募集】令和８年度いわてビジネスイノベーションアワード開催のご案内
+2026.12.24
+セミナー・イベント
+経営知識
+この度、岩手県内の企業の戦略的なビジネスプランに基づく取組成果を表彰する「いわてビジネスイノベーションアワード」を開催いたします。
+本アワードは、「他社の成功事例を自社の経営に活かすヒント」や「新たなビジネスモデルの着想」を得られる貴重な機会になると考えております。
+当日のライブ配信に加え、お申し込みいただいた方限定でアーカイブ配信も予定しております。ご都合に合わせてご視聴いただけますので、ぜひお気軽にお申し込みください。
+開催概要
+１　日時： 令和９年２月４日（木）13:30 ～ 17:00
+２　内容：
+・優良企業事例発表　大賞、優秀賞を受賞した企業による取り組み事例の発表
+・優良職員事例発表　事前審査を通過した商工会及び商工会議所職員による支援事例発表
+３　視聴方法： オンライン（Zoom等）
+※当日ご都合が悪い場合も、事前申込により後日アーカイブ視聴が可能です。
+・お申し込み方法
+以下のURLより、必要事項のご入力をお願いいたします。
+https://forms.gle/joiEnaoCMEZrxYoDA
+４　申込締切： 令和９年１月18日（月）
+５　お問い合わせ先
+岩手県商工会連合会　企業支援グループ
+電話　019-662-4165　e-mail shinko@shokokai.com
+```
+
+<details><summary>ページ内のリンク</summary>
+
+- [（文字なし）](https://www.startup-iwate.pref.iwate.jp)
+- [X](https://twitter.com/managementiwate)
+- [メルマガ登録](https://www.startup-iwate.pref.iwate.jp/melmaga)
+- [相談・お問い合わせ](https://www.startup-iwate.pref.iwate.jp/contact)
+- [ABOUT US プラットフォーム](https://www.startup-iwate.pref.iwate.jp/about)
+- [設立趣旨・目的](https://www.startup-iwate.pref.iwate.jp/about/purpose)
+- [支援機関一覧](https://www.startup-iwate.pref.iwate.jp/about/organization)
+- [お知らせ](https://www.startup-iwate.pref.iwate.jp/category/news)
+- [ACTIVITIES 活動状況](https://www.startup-iwate.pref.iwate.jp/activity)
+- [分科会](https://www.startup-iwate.pref.iwate.jp/activity/committee)
+- [連絡会議](https://www.startup-iwate.pref.iwate.jp/activity/meeting)
+- [起業家交流会](https://www.startup-iwate.pref.iwate.jp/activity/exchange)
+- [SUPPORT 支援策](https://www.startup-iwate.pref.iwate.jp/support)
+- [INTERVIEW インタビュー](https://www.startup-iwate.pref.iwate.jp/interview)
+- [facebook](http://www.facebook.com/share.php?u=https://www.startup-iwate.pref.iwate.jp/support_list/3810)
+- [X](https://twitter.com/share?url=https://www.startup-iwate.pref.iwate.jp/support_list/3810&text=【オンライン視聴募集】令和８年度いわてビジネスイノベーションアワード開催のご案内)
+- [LINE](https://social-plugins.line.me/lineit/share?url=https://www.startup-iwate.pref.iwate.jp/support_list/3810)
+- [https://forms.gle/joiEnaoCMEZrxYoDA](https://forms.gle/joiEnaoCMEZrxYoDA)
+- [Page Top](https://www.startup-iwate.pref.iwate.jp/support_list/3810/)
 - [サイトのご利用について](https://www.startup-iwate.pref.iwate.jp/usage)
 - [プライバシーポリシー](https://www.startup-iwate.pref.iwate.jp/privacy)
 - [（文字なし）](https://www.pref.iwate.jp/)
@@ -953,69 +1019,6 @@ LINE
 - [LINE](https://social-plugins.line.me/lineit/share?url=https://www.startup-iwate.pref.iwate.jp/support_list/3535)
 - [お申込み・詳細はこちら](http://www.sirc.or.jp/workshop/pdf/R8jinzai/R08_Analysis_particle.pdf)
 - [Page Top](https://www.startup-iwate.pref.iwate.jp/support_list/3535/)
-- [サイトのご利用について](https://www.startup-iwate.pref.iwate.jp/usage)
-- [プライバシーポリシー](https://www.startup-iwate.pref.iwate.jp/privacy)
-- [（文字なし）](https://www.pref.iwate.jp/)
-
-</details>
-
-### 【受講生募集！】岩手県南技術研究センター　ものづくり産業振興事業　品質管理検定３級取得支援講座（2回目）の募集 – スタートアップいわて
-URL: https://www.startup-iwate.pref.iwate.jp/support_list/2225/
-
-```text
-SUPPORT
-支援策
-ホーム
-/
-支援策
-/
-【受講生募集！】岩手県南技術研究センター　ものづくり産業振興事業　品質管理検定３級取得支援講座（2回目）の募集
-facebook
-X
-LINE
-全域
-【受講生募集！】岩手県南技術研究センター　ものづくり産業振興事業　品質管理検定３級取得支援講座（2回目）の募集
-2026.05.28
-セミナー・イベント
-スキルアップ
-●日時
-令和９年１月15日、22日、29日（金）9：00～17：00
-●会場
-（公財）岩手県南技術研究センター　2階会議室
-●講師
-小野寺　信一　氏（Locate QMS/EMSコンサルタント　代表）
-●講座内容
-1日目
-品質の概念、管理の方法、QC的ものの見方・考え方、データのまとめ方、QC７つ道具①
-2日目
-品質保証、QC７つ道具②、管理図、演習
-3日目
-新QC７つ道具、統計的方法の基礎、演習
-主催：（公財）岩手県南技術研究センター
-お申込み・詳細はこちら
-```
-
-<details><summary>ページ内のリンク</summary>
-
-- [（文字なし）](https://www.startup-iwate.pref.iwate.jp)
-- [X](https://twitter.com/managementiwate)
-- [メルマガ登録](https://www.startup-iwate.pref.iwate.jp/melmaga)
-- [相談・お問い合わせ](https://www.startup-iwate.pref.iwate.jp/contact)
-- [ABOUT US プラットフォーム](https://www.startup-iwate.pref.iwate.jp/about)
-- [設立趣旨・目的](https://www.startup-iwate.pref.iwate.jp/about/purpose)
-- [支援機関一覧](https://www.startup-iwate.pref.iwate.jp/about/organization)
-- [お知らせ](https://www.startup-iwate.pref.iwate.jp/category/news)
-- [ACTIVITIES 活動状況](https://www.startup-iwate.pref.iwate.jp/activity)
-- [分科会](https://www.startup-iwate.pref.iwate.jp/activity/committee)
-- [連絡会議](https://www.startup-iwate.pref.iwate.jp/activity/meeting)
-- [起業家交流会](https://www.startup-iwate.pref.iwate.jp/activity/exchange)
-- [SUPPORT 支援策](https://www.startup-iwate.pref.iwate.jp/support)
-- [INTERVIEW インタビュー](https://www.startup-iwate.pref.iwate.jp/interview)
-- [facebook](http://www.facebook.com/share.php?u=https://www.startup-iwate.pref.iwate.jp/support_list/2225)
-- [X](https://twitter.com/share?url=https://www.startup-iwate.pref.iwate.jp/support_list/2225&text=【受講生募集！】岩手県南技術研究センター　ものづくり産業振興事業　品質管理検定３級取得支援講座（2回目）の募集)
-- [LINE](https://social-plugins.line.me/lineit/share?url=https://www.startup-iwate.pref.iwate.jp/support_list/2225)
-- [お申込み・詳細はこちら](http://www.sirc.or.jp/workshop/pdf/R8jinzai/R08_QC_Grade_3_2nd.pdf)
-- [Page Top](https://www.startup-iwate.pref.iwate.jp/support_list/2225/)
 - [サイトのご利用について](https://www.startup-iwate.pref.iwate.jp/usage)
 - [プライバシーポリシー](https://www.startup-iwate.pref.iwate.jp/privacy)
 - [（文字なし）](https://www.pref.iwate.jp/)

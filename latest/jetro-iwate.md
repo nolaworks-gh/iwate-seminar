@@ -1,6 +1,6 @@
 # ジェトロ岩手
 
-取得日時：2026-12-21 09:18 JST
+取得日時：2026-12-28 09:49 JST
 一覧URL：https://www.jetro.go.jp/jetro/japan/iwate/
 
 ## 一覧ページ
@@ -40,8 +40,6 @@ Global Site
 統計ナビ
 イベント情報
 イベント一覧
-見本市・展示会情報
-世界の見本市・展示会情報(J-messe)
 引き合い案件情報
 e-Venue（国際ビジネスマッチングサイト)
 政府公共調達データベース
@@ -287,11 +285,10 @@ Copyright (C) 1995-2026 Japan External Trade Organization(JETRO). All rights res
 - [投資コスト比較](https://www.jetro.go.jp/world/search/cost.html)
 - [統計ナビ](https://www.jetro.go.jp/world/statistics.html)
 - [イベント一覧](https://www.jetro.go.jp/events/)
-- [世界の見本市・展示会情報(J-messe)](https://www.jetro.go.jp/j-messe/)
 - [e-Venue（国際ビジネスマッチングサイト)](https://e-venue.jetro.go.jp/bizportal/s/?language=jp)
 - [政府公共調達データベース](https://www.jetro.go.jp/gov_procurement/)
-- [米国関税措置への対応](https://www.jetro.go.jp/world/us_tariff.html)
-- [ウクライナ情勢に係る各国・地域の見方とビジネスに関する相談窓口](https://www.jetro.go.jp/biznews/feature/ukraine2022.html)
+- [米国関税措置への対応](https://www.jetro.go.jp/world/us_tariff/)
+- [ウクライナ情勢に係る各国・地域の見方とビジネスに関する相談窓口](https://www.jetro.go.jp/biznews/feature/ukraine2022/)
 - [ジェトロのサービストップ](https://www.jetro.go.jp/services/)
 - [相談・調査](https://www.jetro.go.jp/services/consultation/)
 - [輸出支援](https://www.jetro.go.jp/services/export/)
